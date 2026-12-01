@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>PublicDocket Flagler: Search Flagler County Meetings, Agendas &amp; Notices</title>
+<title>PublicDocket: Search Flagler &amp; Volusia County Meetings, Agendas &amp; Notices</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="canonical" href="https://publicdocket.coastalenterprises386.workers.dev/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="PublicDocket">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://publicdocket.coastalenterprises386.workers.dev/">
-<meta property="og:title" content="PublicDocket Flagler: Search Flagler County Meetings, Agendas &amp; Notices">
+<meta property="og:title" content="PublicDocket: Search Flagler &amp; Volusia County Meetings, Agendas &amp; Notices">
 <meta property="og:description" content="Search public meetings, agendas and notices from Flagler County, Palm Coast, Flagler Beach, Bunnell, the Flagler County School Board and the Volusia County Council in one place.">
 <meta property="og:image" content="https://publicdocket.coastalenterprises386.workers.dev/logo-full.png">
 <meta property="og:image:alt" content="PublicDocket logo">
@@ -338,7 +338,7 @@ body{font-size:15px}
     <div class="row1 gut pubfoot"><img src="/logo-mark.png" width="160" height="108" alt=""><span>Published by Flagler Coastal Enterprises LLC · Palm Coast, Florida · Searching 6 government bodies + public records contacts</span></div>
     <div class="row2 gut">
       <div><a href="#" data-info="about">About</a><a href="/subscribe/">Weekly digest</a><a href="/archive/">Archive</a><a href="https://x.com/FCEpublicdocket" rel="noopener me">Follow on X</a><a href="#" data-info="sponsor">Advertise</a><a href="#" data-info="corrections">Corrections</a></div>
-      <div><span>Updated <time datetime="2026-11-30">Nov 30, 2026</time></span><a href="#" data-info="sources">Sources</a></div>
+      <div><span>Updated <time datetime="2026-12-01">Dec 1, 2026</time></span><a href="#" data-info="sources">Sources</a></div>
     </div>
   </footer>
 </div>
@@ -585,8 +585,9 @@ function run(q,push){
   if(push){try{history.pushState({q:cur},"","?q="+encodeURIComponent(cur))}catch(e){}}
   scrollTo(0,0);
 }
+const HOME_TITLE=document.title;
 function showHome(push){
-  $("results").style.display="none";$("home").style.display="flex";$("q1").value="";document.title="PublicDocket Flagler";
+  $("results").style.display="none";$("home").style.display="flex";$("q1").value="";document.title=HOME_TITLE;
   if(push){try{history.pushState({q:""},"",location.pathname)}catch(e){}}
 }
 const INFO={

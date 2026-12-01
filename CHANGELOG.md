@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-01 (daily run): SEO: homepage <title> and og:title now name Flagler & Volusia; fixed the home view resetting the browser title to the short "PublicDocket Flagler" (now restores the full title). Sitemap/footer dates. No new or changed meetings or agendas found (County Dec. 7 agenda not posted yet).
 - 2026-11-30 (daily run): llms.txt gains two longer-lived search examples (County Commission Dec. 14; Flagler Beach election/qualifying) for AI assistants; sitemap lastmod and footer date updated. No new or changed meetings or agendas found (Palm Coast Dec. 1 and County Dec. 7 agendas not yet readable).
 - 2026-11-29 (daily run): Bug fix: the body info panel on search results said "Flagler County, Florida" for every body, including the Volusia County Council; it now uses a new optional BODY field `area` (set to "Volusia County" for `vol`; others default to Flagler County). Additive field only. Sitemap and footer dates. No new or changed meetings or agendas found (Palm Coast Dec. 1, County Dec. 7 and Volusia Dec. 1 agendas not found).
 - 2026-11-28 (daily run): County Dec. 7 meeting note adds the official agenda contact (Agendas@FlaglerCounty.gov, 386-313-4001, from the county event page). Sitemap and footer dates. No new or changed meetings or agendas found (Palm Coast Dec. 1 and County Dec. 7 agendas not yet posted).
