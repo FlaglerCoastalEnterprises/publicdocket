@@ -338,7 +338,7 @@ body{font-size:15px}
     <div class="row1 gut pubfoot"><img src="/logo-mark.png" width="160" height="108" alt=""><span>Published by Flagler Coastal Enterprises LLC · Palm Coast, Florida · Searching 6 government bodies + public records contacts</span></div>
     <div class="row2 gut">
       <div><a href="#" data-info="about">About</a><a href="/subscribe/">Weekly digest</a><a href="/archive/">Archive</a><a href="https://x.com/FCEpublicdocket" rel="noopener me">Follow on X</a><a href="#" data-info="sponsor">Advertise</a><a href="#" data-info="corrections">Corrections</a></div>
-      <div><span>Updated <time datetime="2026-12-01">Dec 1, 2026</time></span><a href="#" data-info="sources">Sources</a></div>
+      <div><span>Updated <time datetime="2026-12-02">Dec 2, 2026</time></span><a href="#" data-info="sources">Sources</a></div>
     </div>
   </footer>
 </div>
@@ -609,14 +609,12 @@ $("f1").addEventListener("submit",e=>{e.preventDefault();run($("q1").value,true)
 $("f2").addEventListener("submit",e=>{e.preventDefault();run($("q2").value,true)});
 $("homebtn").addEventListener("click",()=>showHome(true));
 $("clr").addEventListener("click",()=>{$("q2").value="";$("q2").focus()});
-$("nextbtn").addEventListener("click",()=>{const m=MEET.find(m=>m[5]!=="x"&&dt(m[0])>=TODAY);run(BODY[m[2]].short+" "+MOL[dt(m[0]).getMonth()]+" "+dt(m[0]).getDate(),true)});
+$("nextbtn").addEventListener("click",()=>{const m=MEET.find(m=>m[5]!=="x"&&dt(m[0])>=TODAY);if(!m){run("meeting",true);return}run(BODY[m[2]].short+" "+MOL[dt(m[0]).getMonth()]+" "+dt(m[0]).getDate(),true)});
 document.querySelectorAll("[data-q]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();run(a.dataset.q,true)}));
 document.querySelectorAll("[data-info]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();showInfo(a.dataset.info)}));
 document.querySelectorAll("[data-t]").forEach(b=>b.addEventListener("click",()=>{tab=b.dataset.t;run(cur,false)}));
 addEventListener("popstate",e=>{const q=(e.state&&e.state.q)||"";q?run(q,false):showHome(false)});
 const HEAD=[
- {d:"2026-12-01",b:"vol",tag:"New",t:"Now covering Volusia County Council: meets Dec. 1 in DeLand",w:"9 a.m. regular session at the County Council Chambers, 123 W. Indiana Ave. Next: Dec. 15, 4 p.m. Listed on the council's official calendar.",q:"Volusia County Council"},
- {d:"2026-12-01",b:"pc",tag:"",t:"Palm Coast City Council evening business meeting Dec. 1",w:"6 p.m. at City Hall. Listed on the city's 2026 City Council meetings page.",q:"Palm Coast December 1"},
  {d:"2026-12-07",b:"county",tag:"",t:"County Commission first December meeting Dec. 7",w:"Regular meeting, 9 a.m. Listed on the county's 2026 meeting calendar; streams on YouTube.",q:"county commission December 7"},
  {d:"2026-12-08",b:"sb",tag:"",t:"School Board agenda workshop Dec. 8",w:"3 p.m. The only December date on the School Board's official calendar so far.",q:"school board December 8"},
  {d:"2026-12-10",b:"fb",tag:"",t:"Flagler Beach City Commission meets Dec. 10",w:"5:30 p.m. at City Hall. Its only December meeting, per the city's 2026 meeting schedule.",q:"Flagler Beach December 10"},
