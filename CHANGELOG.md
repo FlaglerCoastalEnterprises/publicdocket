@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-03 (daily run): Added Volusia County Council Jan. 7, 2027 headline (7 upcoming). Updated stale "remaining dates" text in the County and Flagler Beach 2026 schedule entries. No new meetings or agendas found (County Dec. 7 event page still has no agenda). Sitemap and footer dates.
 - 2026-12-02 (daily run): Removed the two past Dec. 1 headlines (6 upcoming remain). Bug fix: the "Next meeting" button no longer throws an error when no upcoming meeting is listed (it now falls back to a general meeting search). llms.txt: replaced the past Dec. 1 search examples (Volusia example now points to Dec. 15). Sitemap/footer dates. No new or changed meetings or agendas found (County Dec. 7 event page still has no agenda).
 - 2026-12-01 (daily run): SEO: homepage <title> and og:title now name Flagler & Volusia; fixed the home view resetting the browser title to the short "PublicDocket Flagler" (now restores the full title). Sitemap/footer dates. No new or changed meetings or agendas found (County Dec. 7 agenda not posted yet).
 - 2026-11-30 (daily run): llms.txt gains two longer-lived search examples (County Commission Dec. 14; Flagler Beach election/qualifying) for AI assistants; sitemap lastmod and footer date updated. No new or changed meetings or agendas found (Palm Coast Dec. 1 and County Dec. 7 agendas not yet readable).

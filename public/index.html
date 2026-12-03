@@ -338,7 +338,7 @@ body{font-size:15px}
     <div class="row1 gut pubfoot"><img src="/logo-mark.png" width="160" height="108" alt=""><span>Published by Flagler Coastal Enterprises LLC · Palm Coast, Florida · Searching 6 government bodies + public records contacts</span></div>
     <div class="row2 gut">
       <div><a href="#" data-info="about">About</a><a href="/subscribe/">Weekly digest</a><a href="/archive/">Archive</a><a href="https://x.com/FCEpublicdocket" rel="noopener me">Follow on X</a><a href="#" data-info="sponsor">Advertise</a><a href="#" data-info="corrections">Corrections</a></div>
-      <div><span>Updated <time datetime="2026-12-02">Dec 2, 2026</time></span><a href="#" data-info="sources">Sources</a></div>
+      <div><span>Updated <time datetime="2026-12-03">Dec 3, 2026</time></span><a href="#" data-info="sources">Sources</a></div>
     </div>
   </footer>
 </div>
@@ -462,7 +462,7 @@ const DOCS=[
  {b:"county",date:"",title:"BOCC agenda archive (before Aug. 17, 2026)",url:"https://www.flaglercounty.gov/Government/Board-of-County-Commissioners/Meetings-Agendas-Summaries/BOCC-Agendas/Agendas",path:"Government › BOCC Agendas",
   snip:"Archived agendas and summaries for Board of County Commissioners meetings held before Aug. 17, 2026.",kw:"agenda archive summaries 2025 2026"},
  {b:"county",date:"",title:"2026 Board of County Commissioners meeting schedule (PDF)",url:"https://www.flaglercounty.gov/files/assets/county/v/4/admin/documents/bocc-agenda-documents/2026-bocc-documents/2026-meeting-schedule-update-approved-08-04-2025-updated.pdf",path:"BOCC Documents › 2026 Meeting Schedule",
-  snip:"Adopted 2026 calendar. Remaining dates: Nov. 2 (9 a.m.), Nov. 16 (5 p.m.), Dec. 7 (9 a.m.) and Dec. 14 (5 p.m.), each with a possible 1 p.m. workshop that is added or canceled as needed.",kw:"schedule calendar 2026 dates workshop"},
+  snip:"Adopted 2026 calendar. The last two 2026 meetings are Dec. 7 (9 a.m.) and Dec. 14 (5 p.m.), each with a possible 1 p.m. workshop that is added or canceled as needed.",kw:"schedule calendar 2026 dates workshop"},
  {b:"county",date:"",title:"Watch Board of County Commissioners meetings live",url:"https://www.youtube.com/@FlaglerCounty/live",path:"YouTube › @FlaglerCounty",
   snip:"County Commission meetings stream live on YouTube and air on Spectrum channel 492.",kw:"video livestream watch youtube"},
  {b:"pc",date:"2026-10-20",title:"City Council Business Meeting agenda, Oct. 20, 2026",url:"https://www.palmcoast.gov/agendas/details/city-council/17845/City%20Council%20Business%20Meeting/",path:"Agendas › City Council › Oct. 20 Business Meeting",
@@ -470,7 +470,7 @@ const DOCS=[
  {b:"pc",date:"",title:"Agenda & Minutes | City of Palm Coast",url:"https://www.palmcoast.gov/agendas",path:"Agendas",
   snip:"Agendas, minutes, video and downloadable MP3 audio for Palm Coast City Council business meetings and workshops.",kw:"agenda minutes audio mp3 video workshop"},
  {b:"fb",date:"",title:"Flagler Beach 2026 regular commission meeting schedule",url:"https://cityofflaglerbeach.com/DocumentCenter/View/6796/2026-Regular-Commission-Meeting-Schedule",site:"cityofflaglerbeach.com",path:"Document Center › 2026 Regular Commission Meeting Schedule",
-  snip:"Official list of 2026 City Commission meeting dates and agenda cut-off dates. Meetings start at 5:30 p.m. The rest of 2026 has one meeting a month: Nov. 12 and Dec. 10 (no meeting on Thanksgiving, Nov. 26). Agenda items are due by 4:30 p.m. on the Tuesday three weeks before each meeting.",kw:"schedule calendar dates 2026 thanksgiving agenda deadline cut-off cutoff"},
+  snip:"Official list of 2026 City Commission meeting dates and agenda cut-off dates. Meetings start at 5:30 p.m. The last 2026 meeting is Dec. 10 (November and December have one meeting each; none on Thanksgiving, Nov. 26). Agenda items are due by 4:30 p.m. on the Tuesday three weeks before each meeting.",kw:"schedule calendar dates 2026 thanksgiving agenda deadline cut-off cutoff"},
  {b:"fb",date:"",title:"Flagler Beach meetings, agendas and packets",url:"https://flaglerbeach-fl.municodemeetings.com/",path:"Municode Meetings",
   snip:"City Commission agendas, agenda packets, minutes and meeting video for the City of Flagler Beach.",kw:"agenda packet minutes video municode"},
  {b:"sb",date:"",title:"Flagler Schools board meeting calendar (add to your calendar)",url:"https://www.flaglerschools.com/sndreq/generateCalendarICS.php?calendar_id=146564",path:"Board calendar › Calendar file (.ics)",
@@ -620,6 +620,7 @@ const HEAD=[
  {d:"2026-12-10",b:"fb",tag:"",t:"Flagler Beach City Commission meets Dec. 10",w:"5:30 p.m. at City Hall. Its only December meeting, per the city's 2026 meeting schedule.",q:"Flagler Beach December 10"},
  {d:"2026-12-14",b:"county",tag:"",t:"County Commission's last 2026 meeting Dec. 14",w:"Regular meeting, 5 p.m., on the county's adopted 2026 schedule. A 1 p.m. workshop may be added if needed.",q:"county commission December 14"},
  {d:"2026-12-15",b:"vol",tag:"",t:"Volusia County Council evening session Dec. 15",w:"4 p.m. regular session at the County Council Chambers, 123 W. Indiana Ave., DeLand. Listed on the council's official calendar.",q:"Volusia County Council"},
+ {d:"2027-01-07",b:"vol",tag:"",t:"Volusia County Council's first 2027 meeting is a Thursday, Jan. 7",w:"9 a.m. regular session at the County Council Chambers, DeLand. Listed on the council's official calendar.",q:"Volusia County Council January 7"},
  {d:"2026-12-22",b:"fb",tag:"",t:"Flagler Beach candidate qualifying opens Dec. 22",w:"Qualifying for mayor and one commission seat runs Dec. 22–28, 9 a.m. to 5 p.m., with the City Clerk. Election is March 2, 2027.",q:"Flagler Beach election"}
 ];
 $("hlist").innerHTML=HEAD.filter(h=>dt(h.d)>=TODAY).sort((a,b)=>a.d<b.d?-1:1).sort((a,b)=>(b.tag==="Hearing")-(a.tag==="Hearing")).map((h,i)=>{const d=dt(h.d),rd=Math.floor((d-TODAY)/864e5),rel=rd===0?"Today":rd===1?"Tomorrow":rd<7?`In ${rd} days`:"";
