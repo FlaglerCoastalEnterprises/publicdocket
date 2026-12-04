@@ -79,3 +79,4 @@
 - 2026-10-19: Connected Cloudflare to GitHub for automatic publishing.
 - 2026-10-19: Newsletter sign-ups now go straight to Kit (form 10069452), with email backup.
 - 2026-10-19: Added /subscribe page (shareable newsletter sign-up, feeds Kit); footer "Weekly digest" links to it.
+- 2026-12-04: Newsletter moved from Kit to Substack (flaglercoastalenterprises.substack.com); sign-up boxes now use Substack's embed. Kit and FormSubmit removed.

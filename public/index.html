@@ -649,48 +649,14 @@ document.querySelectorAll("[data-hq]").forEach(b=>b.addEventListener("click",()=
  if(!ev.length)return;const el=document.createElement("script");el.type="application/ld+json";el.textContent=JSON.stringify({"@context":"https://schema.org","@graph":ev});document.head.appendChild(el);
 }catch(e){}})();
 
-/* ---------- newsletter signup ---------- */
-const SIGNUP_URL="https://formsubmit.co/ajax/coastalenterprises386@gmail.com";
-const KIT_FORM_URL="https://app.kit.com/forms/10069452/subscriptions";
+/* ---------- newsletter signup (Substack) ---------- */
+const SUBSTACK="https://flaglercoastalenterprises.substack.com";
 function mountForms(root){
   (root||document).querySelectorAll(".suform:not([data-ready])").forEach(box=>{
-    box.dataset.ready="1";const k=box.dataset.form;
-    box.innerHTML=`<form class="su" novalidate>
-      <div class="row"><input type="email" id="su-email-${k}" name="email" required placeholder="Your email" aria-label="Email address" autocomplete="email">
-      <input type="text" id="su-name-${k}" name="name" placeholder="First name (optional)" aria-label="First name" autocomplete="given-name"></div>
-      <fieldset><legend>I care most about (optional):</legend>
-      ${Object.entries(BODY).filter(([b,B])=>!B.rec).map(([b,B])=>`<label><input type="checkbox" name="topics" value="${esc(B.short)}" id="su-${b}-${k}"> ${esc(B.short.replace(" City Commission","").replace(" City Council","").replace("Flagler County ",""))}</label>`).join("")}</fieldset>
-      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <div class="row"><button class="go" type="submit">Subscribe free</button></div>
-      <p class="msg" role="status" aria-live="polite"></p>
-      <p class="fine">Free. One email a week. Unsubscribe anytime by replying "stop". We never sell or share your email.</p></form>`;
-    const f=box.querySelector("form"),msg=f.querySelector(".msg"),btn=f.querySelector(".go");
-    f.addEventListener("submit",async e=>{
-      e.preventDefault();
-      const email=f.email.value.trim();
-      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.className="msg err";msg.textContent="Enter a valid email address, like name@example.com.";f.email.focus();return}
-      if(f._honey.value)return;
-      const topics=[...f.querySelectorAll("input[name=topics]:checked")].map(x=>x.value).join(", ")||"All";
-      btn.disabled=true;btn.textContent="Signing up…";msg.className="msg";msg.textContent="";
-      try{
-        let ok=false;
-        try{ /* primary: Kit form */
-          const fd=new FormData();fd.append("email_address",email);fd.append("fields[first_name]",f.name.value.trim());
-          const k=await fetch(KIT_FORM_URL,{method:"POST",headers:{"Accept":"application/json"},body:fd});
-          if(k.ok){const j=await k.json().catch(()=>({}));ok=!j.status||j.status==="success"||j.status==="quarantined"}
-        }catch(e){}
-        if(!ok){ /* backup: email notice */
-          const r=await fetch(SIGNUP_URL,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},
-            body:JSON.stringify({email,name:f.name.value.trim(),topics,location:`${loc.co} County, ${loc.st}`,_subject:"New PublicDocket digest signup (add to Kit)",_template:"table",_captcha:"false"})});
-          if(!r.ok)throw new Error(r.status);
-        }
-        msg.className="msg ok";msg.textContent="One more step: check your email (and your spam folder) and tap Confirm. Your first digest arrives Sunday morning.";
-        f.reset();store("pd-subscribed",true);btn.textContent="Subscribed ✓";
-      }catch(err){
-        msg.className="msg err";msg.textContent="Sign-up didn't go through. Try again, or email coastalenterprises386@gmail.com and we'll add you.";
-        btn.disabled=false;btn.textContent="Subscribe free";
-      }
-    });
+    box.dataset.ready="1";
+    box.innerHTML=`<div class="su">
+      <iframe src="${SUBSTACK}/embed" title="Subscribe to the PublicDocket weekly digest on Substack" loading="lazy" style="width:100%;height:150px;border:0;border-radius:10px;background:#fff" scrolling="no"></iframe>
+      <p class="fine">Free. One email a week. Unsubscribe anytime. Box not loading? <a href="${SUBSTACK}/subscribe" target="_blank" rel="noopener">Subscribe on Substack →</a></p></div>`;
   });
 }
 mountForms();

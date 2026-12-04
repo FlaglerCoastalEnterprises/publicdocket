@@ -50,14 +50,10 @@ h1,h2,.stats b{font-family:"Nunito Sans",system-ui,sans-serif!important;font-wei
   <p class="eyebrow">Free weekly digest</p>
   <h1>Know what Flagler County is deciding before it's decided.</h1>
   <p class="lede">Every Sunday morning: the coming week's meetings, new agendas and public hearings, with links to the official records.</p>
-  <form class="card" id="f" novalidate>
-    <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
-    <div><label for="name">First name (optional)</label><input id="name" name="name" type="text" autocomplete="given-name"></div>
-    <input class="hp" id="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <button type="submit" id="go">Subscribe free</button>
-    <p class="msg" id="msg" role="status" aria-live="polite"></p>
-    <p class="fine">One email a week. Unsubscribe anytime. We never sell or share your email.</p>
-  </form>
+  <div class="card">
+    <iframe src="https://flaglercoastalenterprises.substack.com/embed" title="Subscribe to the PublicDocket weekly digest on Substack" style="width:100%;height:150px;border:0;border-radius:10px;background:#fff" scrolling="no"></iframe>
+    <p class="fine">One email a week. Unsubscribe anytime. We never sell or share your email. Box not loading? <a href="https://flaglercoastalenterprises.substack.com/subscribe" target="_blank" rel="noopener">Subscribe on Substack →</a></p>
+  </div>
   <div>
     <p class="eyebrow">What's covered</p>
     <ul>
@@ -70,24 +66,5 @@ h1,h2,.stats b{font-family:"Nunito Sans",system-ui,sans-serif!important;font-wei
   </div>
   <p class="fine">Public meetings are public. Finding them shouldn't be hard. <a href="/">Search meetings now →</a> · <a href="https://x.com/FCEpublicdocket" rel="noopener me">Follow us on X</a></p>
 </div>
-<script>
-const KIT="https://app.kit.com/forms/10069452/subscriptions",BACKUP="https://formsubmit.co/ajax/coastalenterprises386@gmail.com";
-const f=document.getElementById("f"),msg=document.getElementById("msg"),go=document.getElementById("go");
-f.addEventListener("submit",async e=>{
-  e.preventDefault();
-  const email=f.email.value.trim(),name=f.name.value.trim();
-  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.className="msg err";msg.textContent="Enter a valid email address, like name@example.com.";f.email.focus();return}
-  if(document.getElementById("hp").value)return;
-  go.disabled=true;go.textContent="Signing up…";msg.className="msg";msg.textContent="";
-  let ok=false;
-  try{const fd=new FormData();fd.append("email_address",email);fd.append("fields[first_name]",name);
-    const r=await fetch(KIT,{method:"POST",headers:{Accept:"application/json"},body:fd});
-    if(r.ok){const j=await r.json().catch(()=>({}));ok=!j.status||j.status==="success"||j.status==="quarantined"}}catch(err){}
-  if(!ok){try{const r=await fetch(BACKUP,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},
-    body:JSON.stringify({email,name,source:"subscribe page",_subject:"New PublicDocket digest signup (add to Kit)",_captcha:"false"})});ok=r.ok}catch(err){}}
-  if(ok){msg.className="msg ok";msg.textContent="One more step: check your email (and your spam folder) and tap Confirm. Your first digest arrives Sunday morning.";f.reset();go.textContent="Subscribed ✓"}
-  else{msg.className="msg err";msg.textContent="Sign-up didn't go through. Try again, or email coastalenterprises386@gmail.com and we'll add you.";go.disabled=false;go.textContent="Subscribe free"}
-});
-</script>
 </body>
 </html>
