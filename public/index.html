@@ -293,7 +293,7 @@ body{font-size:15px}
         <button type="button" id="nextbtn">Next meeting</button>
       </div>
     </form>
-    <div class="tryline">Try: <a href="#" data-q="Project Butterfly">Project Butterfly</a><a href="#" data-q="school board">school board</a><a href="#" data-q="Palm Coast council">Palm Coast council</a><a href="#" data-q="November">November</a></div>
+    <div class="tryline">Try: <a href="#" data-q="Project Butterfly">Project Butterfly</a><a href="#" data-q="school board">school board</a><a href="#" data-q="Palm Coast council">Palm Coast council</a><a href="#" data-q="" id="monthEx"></a></div>
     <section class="heads" aria-labelledby="hh">
       <h2 id="hh">Coming up in Flagler</h2>
       <div class="hlist" id="hlist"></div>
@@ -321,14 +321,14 @@ body{font-size:15px}
     <section class="spons" aria-labelledby="sh">
       <h2 id="sh">Local sponsors</h2>
       <div class="sgrid">
-        <button type="button" class="slot one" data-info="sponsor"><b>Founding sponsor spots are open</b><span>Put your business in front of Flagler residents who follow local government. Your logo on every page and in the weekly digest. See rates and how to apply →</span></button>
+        <button type="button" class="slot one" data-info="sponsor"><b>Founding sponsor spots are open</b><span>Sponsor the Flagler Coastal Enterprises Sunday newsletter and this site. See rates and how to apply →</span></button>
       </div>
     </section>
   </main>
   <footer class="foot">
     <div class="row1 gut pubfoot"><img src="/logo-mark.png" width="160" height="108" alt=""><span>Published by Flagler Coastal Enterprises LLC · Palm Coast, Florida · Searching Flagler County's government bodies + public records contacts</span></div>
     <div class="row2 gut">
-      <div><a href="#" data-info="about">About</a><a href="https://on-the-record.coastalenterprises386.workers.dev/">On The Record</a><a href="/subscribe/">Weekly digest</a><a href="/archive/">Archive</a><a href="https://x.com/FCEpublicdocket" rel="noopener me">Follow on X</a><a href="#" data-info="sponsor">Advertise</a><a href="#" data-info="corrections">Corrections</a></div>
+      <div><a href="#" data-info="about">About</a><a href="https://on-the-record.coastalenterprises386.workers.dev/">On The Record</a><a href="/subscribe/">Weekly digest</a><a href="/archive/">Archive</a><a href="https://x.com/FCEpublicdocket" rel="noopener me">Follow on X</a><a href="#" data-info="sponsor">Advertise</a><a href="#" data-info="corrections">Corrections</a><a href="#" data-info="terms">Terms</a></div>
       <div><span>Updated <time datetime="2026-12-04">Dec 4, 2026</time></span><a href="#" data-info="sources">Sources</a></div>
     </div>
   </footer>
@@ -360,12 +360,12 @@ body{font-size:15px}
     <div class="list" id="list"></div>
     <div class="side">
       <aside class="panel" id="panel" hidden></aside>
-      <aside class="sponcard" aria-label="Sponsorship"><span class="lbl">Sponsor spot</span><div>Reach Flagler residents, builders and professionals who follow local government.</div><button type="button" data-info="sponsor">Become a sponsor</button></aside>
+      <aside class="sponcard" aria-label="Sponsorship"><span class="lbl">Sponsor spot</span><div>Your business in the Sunday newsletter and on this site.</div><button type="button" data-info="sponsor">Become a sponsor</button></aside>
     </div>
   </div>
   <footer class="foot">
     <div class="row2 gut">
-      <div><a href="#" data-info="about">About</a><a href="/subscribe/">Weekly digest</a><a href="/archive/">Archive</a><a href="https://x.com/FCEpublicdocket" rel="noopener me">Follow on X</a><a href="#" data-info="sponsor">Advertise</a><a href="#" data-info="corrections">Corrections</a><a href="#" data-info="sources">Sources</a><a href="https://on-the-record.coastalenterprises386.workers.dev/">Stories behind these meetings: On The Record</a></div>
+      <div><a href="#" data-info="about">About</a><a href="/subscribe/">Weekly digest</a><a href="/archive/">Archive</a><a href="https://x.com/FCEpublicdocket" rel="noopener me">Follow on X</a><a href="#" data-info="sponsor">Advertise</a><a href="#" data-info="corrections">Corrections</a><a href="#" data-info="terms">Terms</a><a href="#" data-info="sources">Sources</a><a href="https://on-the-record.coastalenterprises386.workers.dev/">Stories behind these meetings: On The Record</a></div>
       <span>PublicDocket is an independent index. The linked government sites are the official record.</span>
     </div>
   </footer>
@@ -592,14 +592,23 @@ const INFO={
  about:["About PublicDocket","<img class='biglogo' src='/logo-full.png' alt='PublicDocket logo'><p>PublicDocket searches public meetings, agendas and notices from the Flagler County Commission and its Planning and Development Board, Palm Coast, Flagler Beach, Bunnell, the Flagler County School Board in one place. Every result links to the government's own page.</p><p><b>Confirmed</b> meetings appear on the government's posted calendar. <b>On regular schedule</b> meetings follow the body's adopted schedule but aren't posted yet. Published by Flagler Coastal Enterprises LLC, Palm Coast, FL.</p><p><a href='https://on-the-record.coastalenterprises386.workers.dev/' target='_blank' rel='noopener'>Stories behind these meetings: On The Record</a></p>"],
  digest:["Weekly digest","<p>A free Sunday email with the coming week's meetings, new agendas and deadlines in Flagler County, sent every Sunday.</p><div class='suform' data-form='page'></div>"],
 
- sponsor:["Sponsor PublicDocket","<p>Put your business in front of Flagler residents, builders, real estate pros and local leaders who follow what's happening at City Hall and the County Commission.</p><table class='ratecard'><tr><th>Package</th><th>Includes</th><th>Price</th></tr><tr><td><b>Founding Sponsor</b><br>3 months · 3 spots</td><td>Logo on the homepage and every results page, plus a mention in every weekly digest. Rate locked for renewal.</td><td>$150</td></tr><tr><td><b>Digest sponsor</b><br>1 month</td><td>Featured message in 4 weekly digest emails.</td><td>$75</td></tr><tr><td><b>Single issue</b></td><td>Featured message in one weekly digest.</td><td>$25</td></tr></table><p>Sponsors never influence what we publish. Every sponsored spot is labeled. To reserve a spot, email:</p><div class='copy'><code id='addr'>coastalenterprises386@gmail.com</code><button type='button' id='cp'>Copy</button></div>"],
- corrections:["Corrections","<p>If a date, time or link is wrong, email coastalenterprises386@gmail.com. Errors are fixed within 24 hours and noted here.</p><p>No corrections yet.</p>"],
+ sponsor:["Sponsor PublicDocket","<p>Sponsor the Flagler Coastal Enterprises newsletter — PublicDocket Weekly and On The Record — and PublicDocket itself. One sponsorship program covers both.</p><table class='ratecard'><tr><th>Package</th><th>Includes</th><th>Price</th></tr><tr><td><b>Founding Sponsor</b></td><td>Both sponsor slots in four Sunday editions of the Flagler Coastal Enterprises newsletter (PublicDocket Weekly and On The Record), plus your logo on the PublicDocket homepage and results pages during those four weeks. First sponsor only — this rate is locked for your first three months.</td><td>$150</td></tr><tr><td><b>Presented by</b></td><td>Your business named as the presenter of one Sunday edition, on both newsletter sections and the PublicDocket sponsor spot for that week.</td><td>$50</td></tr><tr><td><b>Mid-edition break</b></td><td>A featured sponsor message inside one Sunday edition.</td><td>$25</td></tr></table><p><b>What you get</b></p><ul><li>Your logo and link on PublicDocket's homepage and results pages while your sponsorship runs</li><li>Your slot in the Sunday newsletter, labeled as sponsorship</li><li>A short sponsor mention you approve before it runs</li><li>No surprises: sponsorship never buys coverage, placement in results, or influence</li></ul><p>Sponsors never influence what we publish. Every sponsored spot is labeled. To reserve a spot, email:</p><div class='copy'><code id='addr'>coastalenterprises386@gmail.com</code><button type='button' id='cp'>Copy</button></div>"],
+ corrections:["Corrections","<p>If a date, time or link is wrong, email coastalenterprises386@gmail.com. Errors are fixed within 24 hours and noted here.</p><div id='corrlog'></div>"],
+ terms:["Terms of use & public records","<p>PublicDocket is an independent index published by Flagler Coastal Enterprises LLC. Meeting dates, times, agendas and summaries here are provided for general information. They are not the official record. The official record is the document published by the government body itself — the city, county, school district or court — and every listing here links to it. Always confirm a meeting's date, time and agenda with the body before relying on it. PublicDocket may correct or update listings at any time as official sources change; corrections are noted in the corrections log.</p>"],
  sources:["Sources","<p>"+Object.values(BODY).filter(B=>!B.rec).map(B=>`<a href="${B.url}" target="_blank" rel="noopener">${esc(B.name)}</a>`).join("<br>")+"</p>"]
 };
+function loadCorr(){
+  const el=$("corrlog");if(!el)return;
+  fetch("/data/corrections-log.json").then(r=>r.json()).then(rows=>{
+    if(!Array.isArray(rows)||!rows.length){el.innerHTML="<p>No corrections logged yet.</p>";return}
+    el.innerHTML="<ul>"+rows.slice().sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0).map(c=>"<li><b>"+esc(c.date)+"</b> — "+esc(c.item)+" — "+esc(c.change)+"</li>").join("")+"</ul>";
+  }).catch(()=>{el.innerHTML="<p>No corrections logged yet.</p>"});
+}
 function showInfo(k){
   $("home").style.display="none";$("results").style.display="block";$("q2").value="";$("stats").textContent="";
   $("panel").hidden=true;$("list").innerHTML=`<div class="info"><h2>${INFO[k][0]}</h2>${INFO[k][1]}</div>`;
   mountForms($("list"));
+  if(k==="corrections")loadCorr();
   const cp=$("cp");if(cp)cp.onclick=()=>{navigator.clipboard.writeText($("addr").textContent).then(()=>cp.textContent="Copied",()=>{const r=document.createRange();r.selectNodeContents($("addr"));const s=getSelection();s.removeAllRanges();s.addRange(r);cp.textContent="Selected"})};
   scrollTo(0,0);
 }
@@ -608,6 +617,7 @@ $("f2").addEventListener("submit",e=>{e.preventDefault();run($("q2").value,true)
 $("homebtn").addEventListener("click",()=>showHome(true));
 $("clr").addEventListener("click",()=>{$("q2").value="";$("q2").focus()});
 $("nextbtn").addEventListener("click",()=>{const m=MEET.find(m=>m[5]!=="x"&&dt(m[0])>=TODAY);if(!m){run("meeting",true);return}run(BODY[m[2]].short+" "+MOL[dt(m[0]).getMonth()]+" "+dt(m[0]).getDate(),true)});
+const mEx=$("monthEx");if(mEx){const mName=new Date().toLocaleString("en-US",{month:"long"});mEx.textContent=mName;mEx.dataset.q=mName}
 document.querySelectorAll("[data-q]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();run(a.dataset.q,true)}));
 document.querySelectorAll("[data-info]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();showInfo(a.dataset.info)}));
 document.querySelectorAll("[data-t]").forEach(b=>b.addEventListener("click",()=>{tab=b.dataset.t;run(cur,false)}));
