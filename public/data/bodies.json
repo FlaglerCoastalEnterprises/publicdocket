@@ -1,9 +1,9 @@
 {
  "publisher": "PublicDocket by Flagler Coastal Enterprises LLC",
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "license": "Public government information. Summaries by PublicDocket; free to reuse with credit.",
  "note": "Links point to the official government record, which governs. 'No longer listed' means the item was removed before its date (often rescheduled or canceled).",
- "count": 9,
+ "count": 10,
  "bodies": [
   {
    "key": "county",
@@ -84,6 +84,15 @@
    "schedule": "Usually 1st & 3rd Tuesday (see the council calendar for exact dates and times)",
    "location": "Frank T. Bruno Jr. County Council Chambers, Rooms 204/207, 123 W. Indiana Ave., DeLand",
    "official_site": "https://www.volusia.org/government/county-council/county-council-meetings/county-council-calendar.stml",
+   "phone": ""
+  },
+  {
+   "key": "pdb",
+   "name": "Flagler County Planning and Development Board",
+   "type": "County advisory board · land use",
+   "schedule": "2nd Tuesday, 6 p.m.",
+   "location": "Board Chambers, Government Services Bldg. 2, 1769 E. Moody Blvd., Bunnell",
+   "official_site": "https://www.flaglercounty.gov/Government/Boards-and-Committees/Planning-and-Development-Board/Planning-and-Development-Board-Documents",
    "phone": ""
   }
  ]
