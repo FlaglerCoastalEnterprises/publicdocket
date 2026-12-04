@@ -1,8 +1,10 @@
 {
  "updated": "2026-12-03",
  "publisher": "Flagler Coastal Enterprises LLC",
- "home": "https://publicdocket.coastalenterprises386.workers.dev/data/sources.json",
- "maintained_by": "Flagler Coastal Enterprises source scout (daily). This is the one shared source list for PublicDocket and On The Record. Other sites read it here; they don't edit it.",
+ "home": "https://github.com/FlaglerCoastalEnterprises/sources",
+ "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
+ "published_copy": "https://publicdocket.coastalenterprises386.workers.dev/data/sources.json",
+ "maintained_by": "Flagler Coastal Enterprises source scout (daily). This is the one shared source list for PublicDocket and On The Record. Muse suggests sources in suggestions.json; only the scout edits this file. Entries are never deleted.",
  "optional_fields": {
   "meetings_url": "Official page or calendar where this body posts meeting dates",
   "agenda_url": "Where agendas and minutes are posted",
