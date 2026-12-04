@@ -3,8 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f6fbf9" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0f1b1a" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FFFFFF">
 <title>PublicDocket Weekly Digest</title>
 <meta name="description" content="Free Sunday email with Flagler County public meetings, agendas and hearings.">
 <meta property="og:title" content="PublicDocket Weekly Digest">
@@ -17,23 +16,23 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:site" content="@FCEpublicdocket">
 <link rel="canonical" href="https://publicdocket.coastalenterprises386.workers.dev/subscribe/">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;0,8..60,900;1,8..60,500;1,8..60,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6fbf9;--card:#fff;--fg:#1b2e2b;--muted:#536b66;--line:#d3e5e0;--brand:#1a7d71;--on-brand:#fff;--gold:#a8823c;--navy:#173f3a;--warn:#a65a00;--ok:#1e6b3a;--soft:#e9f5f1;--font:"Nunito Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1b1a;--card:#152522;--fg:#e2f1ed;--muted:#9bb7b1;--line:#2a3f3c;--brand:#5cc7b2;--on-brand:#0f1b1a;--gold:#d9b56e;--navy:#e2f1ed;--warn:#f2b266;--ok:#7fd19b;--soft:#172826;color-scheme:dark}}
+:root{--bg:#FFFFFF;--card:#fff;--fg:#1A2332;--muted:#5B6577;--line:#E4E6EA;--brand:#0A2342;--on-brand:#fff;--gold:#B28D57;--navy:#0A2342;--warn:#a65a00;--ok:#1e6b3a;--soft:#FAF9F6;--font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--serif:"Source Serif 4",Georgia,serif}
+
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);line-height:1.55;font-size:16px}
 .wrap{max-width:560px;margin:0 auto;padding-block:40px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:22px}
 .logo{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:13px;text-decoration:none}
-.logo img{height:40px;background:#fff;border-radius:8px;padding:3px 5px}
-.eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0}
-h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(30px,7vw,42px);line-height:1.1;margin:0;color:var(--navy);text-wrap:balance}
+.logo img{height:40px;background:#fff;border-radius:0;padding:3px 5px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.02em;color:var(--muted);margin:0}
+h1{font-family:var(--serif);font-size:clamp(30px,7vw,42px);line-height:1.1;margin:0;color:var(--navy);text-wrap:balance}
 p{margin:0}
 .lede{color:var(--muted);font-size:17px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:12px;box-shadow:0 2px 12px rgba(15,35,64,.08)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:0;padding:20px;display:grid;gap:12px;}
 label{font-size:13px;color:var(--muted)}
-input{font:inherit;font-size:16px;width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
-button{font:inherit;font-weight:700;background:var(--brand);color:var(--on-brand);border:0;border-radius:8px;padding:13px;cursor:pointer}
+input{font:inherit;font-size:16px;width:100%;padding:12px;border:1px solid var(--line);border-radius:0;background:var(--bg);color:var(--fg)}
+button{font:inherit;font-weight:700;background:var(--brand);color:var(--on-brand);border:0;border-radius:0;padding:13px;cursor:pointer}
 button:disabled{opacity:.6}
 :focus-visible{outline:2px solid var(--brand);outline-offset:2px}
 .msg{font-size:15px;min-height:1.2em}.ok{color:var(--brand);font-weight:700}.err{color:var(--warn)}
@@ -41,30 +40,31 @@ button:disabled{opacity:.6}
 ul{margin:0;padding-left:20px;display:grid;gap:6px}
 .hp{position:absolute;left:-9999px}
 a{color:var(--brand)}
-h1,h2,.stats b{font-family:"Nunito Sans",system-ui,sans-serif!important;font-weight:800}
+h1,h2,.stats b{font-family:var(--serif)!important;font-weight:600}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <a class="logo" href="/"><img src="/logo-mark.png" alt="Flagler Coastal Enterprises logo"><span>PublicDocket · by Flagler Coastal Enterprises</span></a>
+  <a class="logo" href="/"><img src="/logo-mark.png" alt="PublicDocket logo"><span>PublicDocket · by Flagler Coastal Enterprises</span></a>
   <p class="eyebrow">Free weekly digest</p>
   <h1>Know what Flagler County is deciding before it's decided.</h1>
   <p class="lede">Every Sunday morning: the coming week's meetings, new agendas and public hearings, with links to the official records.</p>
   <div class="card">
-    <iframe src="https://flaglercoastalenterprises.substack.com/embed" title="Subscribe to the PublicDocket weekly digest on Substack" style="width:100%;height:150px;border:0;border-radius:10px;background:#fff" scrolling="no"></iframe>
+    <iframe src="https://flaglercoastalenterprises.substack.com/embed" title="Subscribe to the PublicDocket weekly digest on Substack" style="width:100%;height:150px;border:0;border-radius:0;background:#fff" scrolling="no"></iframe>
     <p class="fine">One email a week. Unsubscribe anytime. We never sell or share your email. Box not loading? <a href="https://flaglercoastalenterprises.substack.com/subscribe" target="_blank" rel="noopener">Subscribe on Substack →</a></p>
   </div>
   <div>
     <p class="eyebrow">What's covered</p>
     <ul>
       <li>Flagler County Commission</li>
+      <li>Flagler County Planning and Development Board</li>
       <li>Palm Coast City Council</li>
       <li>Flagler Beach City Commission</li>
       <li>Bunnell City Commission</li>
       <li>Flagler County School Board</li>
     </ul>
   </div>
-  <p class="fine">Public meetings are public. Finding them shouldn't be hard. <a href="/">Search meetings now →</a> · <a href="https://x.com/FCEpublicdocket" rel="noopener me">Follow us on X</a></p>
+  <p class="fine">Public meetings are public. Finding them shouldn't be hard. <a href="/">Search meetings now →</a> · <a href="https://x.com/FCEpublicdocket" rel="noopener me">Follow us on X</a> · <a href="https://on-the-record.coastalenterprises386.workers.dev/">Stories behind these meetings: On The Record</a></p>
 </div>
 </body>
 </html>
