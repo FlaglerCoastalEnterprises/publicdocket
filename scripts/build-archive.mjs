@@ -50,16 +50,18 @@ for (const [k, m] of meets) if (!curKeys.has(k) && m.date > m.last_seen) m.statu
 const curDocs = new Set(current.DOCS.map(d => d.url + "|" + (d.date || "")));
 
 const B = k => bodies[k] || { name: k, short: k, url: "" };
+// Area (county) a body covers; BODY entries without `area` are in Flagler County.
+const AREA = k => B(k).area || "Flagler County";
 const meetings = [...meets.values()].map(m => ({
   date: m.date, time: m.time, body: B(m.body_key).name, body_key: m.body_key, title: m.title,
   status: ST[m.status] || m.status, note: m.note, official_source: B(m.body_key).url,
-  first_seen: m.first_seen, last_seen: m.last_seen
+  first_seen: m.first_seen, last_seen: m.last_seen, area: AREA(m.body_key)
 })).sort((a, b) => a.date < b.date ? 1 : a.date > b.date ? -1 : a.body.localeCompare(b.body));
 const documents = [...docs.entries()].map(([k, d]) => ({
   date: d.date, body: B(d.body_key).name, body_key: d.body_key, title: d.title, url: d.url, summary: d.summary,
-  first_seen: d.first_seen, last_seen: curDocs.has(k) ? today : d.last_seen
+  first_seen: d.first_seen, last_seen: curDocs.has(k) ? today : d.last_seen, area: AREA(d.body_key)
 })).sort((a, b) => (b.date || b.first_seen).localeCompare(a.date || a.first_seen));
-const bodyList = Object.entries(bodies).map(([k, b]) => ({ key: k, name: b.name, type: b.type, schedule: b.sched, location: b.where, official_site: b.url, phone: b.phone || "" }));
+const bodyList = Object.entries(bodies).map(([k, b]) => ({ key: k, name: b.name, type: b.type, schedule: b.sched, location: b.where, official_site: b.url, phone: b.phone || "", area: AREA(k) }));
 
 // ---------- data files ----------
 mkdirSync("public/data", { recursive: true });
