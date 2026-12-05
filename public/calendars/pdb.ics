@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flagler Coastal Enterprises//PublicDocket//EN
+X-WR-CALNAME:PublicDocket — Flagler County Planning and Development Board
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pdb-2026-12-08-1800@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261205T154451Z
+DTSTART;TZID=America/New_York:20261208T180000
+DURATION:PT2H
+SUMMARY:Flagler County Planning and Development Board — Regular meeting
+LOCATION:Board Chambers\, Government Services Bldg. 2\, 1769 E. Moody Blvd
+ .\, Bunnell
+DESCRIPTION:The board meets the second Tuesday of each month at 6 p.m.\, p
+ er the county's Planning & Zoning page. Not yet posted as a county event\
+ ; check the board's documents page for the agenda.\nExpected: this meetin
+ g is on the body's regular schedule and has not yet been confirmed on the
+  official calendar.\nLength is approximate (about two hours) unless the o
+ fficial source says otherwise.\nOfficial source: https://www.flaglercount
+ y.gov/Government/Boards-and-Committees/Planning-and-Development-Board/Pla
+ nning-and-Development-Board-Documents
+URL:https://www.flaglercounty.gov/Government/Boards-and-Committees/Plannin
+ g-and-Development-Board/Planning-and-Development-Board-Documents
+END:VEVENT
+END:VCALENDAR

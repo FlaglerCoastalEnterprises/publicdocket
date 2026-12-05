@@ -1,0 +1,35 @@
+{
+ "generated": "2026-12-05",
+ "changes": [
+  {
+   "type": "new",
+   "detected": "2026-12-05",
+   "body": "Palm Coast City Council",
+   "body_key": "pc",
+   "title": "Business meeting",
+   "date": "2026-12-15",
+   "time": "9:00 a.m.",
+   "official_source": "https://www.palmcoast.gov/agendas"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-05",
+   "body": "Flagler County School Board",
+   "body_key": "sb",
+   "title": "Regular meeting",
+   "date": "2026-12-14",
+   "time": "6:00 p.m.",
+   "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-05",
+   "body": "Palm Coast City Council",
+   "body_key": "pc",
+   "title": "Workshop",
+   "date": "2026-12-08",
+   "time": "9:00 a.m.",
+   "official_source": "https://www.palmcoast.gov/agendas"
+  }
+ ]
+}

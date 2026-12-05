@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flagler Coastal Enterprises//PublicDocket//EN
+X-WR-CALNAME:PublicDocket — Bunnell City Commission
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bun-2026-12-14-1900@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261205T154451Z
+DTSTART;TZID=America/New_York:20261214T190000
+DURATION:PT2H
+SUMMARY:Bunnell City Commission — Regular meeting
+LOCATION:City Chambers\, 2400 Commerce Pkwy\, Bunnell
+DESCRIPTION:Expected: this meeting is on the body's regular schedule and h
+ as not yet been confirmed on the official calendar.\nLength is approximat
+ e (about two hours) unless the official source says otherwise.\nOfficial 
+ source: https://www.bunnellcity.us/1479/Agendas-Minutes
+URL:https://www.bunnellcity.us/1479/Agendas-Minutes
+END:VEVENT
+END:VCALENDAR
