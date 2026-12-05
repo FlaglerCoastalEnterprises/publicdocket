@@ -52,10 +52,15 @@ const curDocs = new Set(current.DOCS.map(d => d.url + "|" + (d.date || "")));
 const B = k => bodies[k] || { name: k, short: k, url: "" };
 // Area (county) a body covers; BODY entries without `area` are in Flagler County.
 const AREA = k => B(k).area || "Flagler County";
+// Stable meeting id: body_key-YYYY-MM-DD-HHMM (24-hour). Built only from the row's own key
+// (date|time|body), so it never changes once published. "tbd" when the time isn't a clock time.
+const hhmm = t => { const x = /^(\d{1,2}):(\d{2})\s*([ap])\.?m\.?/i.exec(String(t || "").trim()); if (!x) return "tbd";
+  let h = +x[1] % 12; if (x[3].toLowerCase() === "p") h += 12; return String(h).padStart(2, "0") + x[2]; };
 const meetings = [...meets.values()].map(m => ({
   date: m.date, time: m.time, body: B(m.body_key).name, body_key: m.body_key, title: m.title,
   status: ST[m.status] || m.status, note: m.note, official_source: B(m.body_key).url,
-  first_seen: m.first_seen, last_seen: m.last_seen, area: AREA(m.body_key)
+  first_seen: m.first_seen, last_seen: m.last_seen, area: AREA(m.body_key),
+  id: `${m.body_key}-${m.date}-${hhmm(m.time)}`
 })).sort((a, b) => a.date < b.date ? 1 : a.date > b.date ? -1 : a.body.localeCompare(b.body));
 const documents = [...docs.entries()].map(([k, d]) => ({
   date: d.date, body: B(d.body_key).name, body_key: d.body_key, title: d.title, url: d.url, summary: d.summary,
@@ -108,76 +113,78 @@ const page = `<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f6fbf9" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0f1b1a" media="(prefers-color-scheme: dark)">
-<title>Flagler &amp; Volusia Public Meetings Archive | PublicDocket</title>
-<meta name="description" content="Highlights and full archive of Flagler County and Volusia County Council public meetings, agendas and notices indexed by PublicDocket, with links to official sources. Free CSV and JSON downloads.">
+<meta name="theme-color" content="#FFFFFF">
+<title>Flagler Public Meetings Archive | PublicDocket</title>
+<meta name="description" content="Highlights and full archive of Flagler County public meetings, agendas and notices indexed by PublicDocket, with links to official sources. Free CSV and JSON downloads.">
 <link rel="canonical" href="${SITE}/archive/">
-<meta property="og:title" content="Flagler &amp; Volusia Public Meetings Archive">
-<meta property="og:description" content="Archive of Flagler County and Volusia County Council public meetings, agendas and notices, with links to official sources and free CSV/JSON downloads.">
-<meta property="og:image" content="${SITE}/logo-full.png">
+<meta property="og:url" content="${SITE}/archive/">
+<meta property="og:title" content="Flagler Public Meetings Archive">
+<meta property="og:description" content="Archive of Flagler County public meetings, agendas and notices, with links to official sources and free CSV/JSON downloads.">
+<meta property="og:image" content="${SITE}/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="${SITE}/og-card.png">
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;0,8..60,900;1,8..60,500;1,8..60,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6fbf9;--card:#fff;--fg:#1b2e2b;--muted:#536b66;--line:#d3e5e0;--brand:#1a7d71;--on-brand:#fff;--gold:#a8823c;--navy:#173f3a;--warn:#a65a00;--ok:#1e6b3a;--soft:#e9f5f1;--font:"Nunito Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1b1a;--card:#152522;--fg:#e2f1ed;--muted:#9bb7b1;--line:#2a3f3c;--brand:#5cc7b2;--on-brand:#0f1b1a;--gold:#d9b56e;--navy:#e2f1ed;--warn:#f2b266;--ok:#7fd19b;--soft:#172826;color-scheme:dark}}
+:root{--bg:#FFFFFF;--card:#fff;--fg:#1A2332;--muted:#5B6577;--line:#E4E6EA;--brand:#0A2342;--on-brand:#fff;--gold:#B28D57;--navy:#0A2342;--warn:#a65a00;--ok:#1e6b3a;--soft:#FAF9F6;--font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--serif:"Source Serif 4",Georgia,serif}
+
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);line-height:1.5;font-size:15px}
 .wrap{max-width:860px;margin:0 auto;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:28px}
 .wrap>*{min-width:0}
 a{color:var(--brand)}
 .logo{display:flex;align-items:center;gap:10px;color:var(--navy);text-decoration:none;font-weight:700;font-size:14px}
-.logo img{height:36px;background:#fff;border-radius:8px;padding:3px 5px}
-.eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
-h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(28px,6vw,38px);line-height:1.1;margin:0;color:var(--navy);text-wrap:balance}
-h2{font-family:Georgia,"Times New Roman",serif;font-size:21px;margin:0 0 12px;color:var(--navy)}
+.logo img{height:36px;background:#fff;border-radius:0;padding:3px 5px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.02em;color:var(--muted);margin:0 0 6px}
+h1{font-family:var(--serif);font-size:clamp(28px,6vw,38px);line-height:1.1;margin:0;color:var(--navy);text-wrap:balance}
+h2{font-family:var(--serif);font-size:21px;margin:0 0 12px;color:var(--navy)}
 p{margin:0}.lede{color:var(--muted);font-size:16px;margin-top:8px;max-width:620px}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.stats div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
-.stats b{display:block;font-size:24px;color:var(--navy);font-family:Georgia,serif}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:0;padding:12px;text-align:center}
+.stats b{display:block;font-size:24px;color:var(--navy);font-family:var(--serif)}
 .stats span{font-size:12px;color:var(--muted)}
 @media (max-width:520px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .hgrid{display:grid;gap:10px}
-.hc{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-decoration:none;color:var(--fg)}
+.hc{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:0;padding:14px;text-decoration:none;color:var(--fg)}
 .hc:hover{border-color:var(--brand)}
 .dd{flex:none;width:52px;text-align:center;border-right:1px solid var(--line);padding-right:12px;display:grid}
-.dd b{font-size:24px;line-height:1.1;color:var(--gold);font-family:Georgia,serif}
-.dd small{font-size:11px;text-transform:uppercase;color:var(--muted);letter-spacing:.05em}
+.dd b{font-size:24px;line-height:1.1;color:var(--navy);font-family:var(--serif)}
+.dd small{font-size:11px;color:var(--muted);letter-spacing:.05em}
 .tx{display:grid;gap:2px}.tx strong{color:var(--brand);font-size:16px;line-height:1.3}
 .src{font-size:12px;color:var(--muted)}.src em{font-style:normal;font-weight:700;color:var(--warn)}
 .mut{color:var(--muted);font-size:13px}
 ul.docs{list-style:none;margin:0;padding:0;display:grid;gap:14px}
 ul.docs p{font-size:14px;margin-top:2px}
-.recent li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.recent li{background:var(--card);border:1px solid var(--line);border-radius:0;padding:14px}
 .full{display:grid;gap:10px}
 .full>*{min-width:0}
-details{background:var(--card);border:1px solid var(--line);border-radius:12px}
+details{background:var(--card);border:1px solid var(--line);border-radius:0}
 summary{cursor:pointer;padding:14px 16px;font-weight:700;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:10px}
 summary::-webkit-details-marker{display:none}
 summary::after{content:"+";color:var(--muted);font-weight:400;font-size:18px;line-height:1}
 details[open] summary::after{content:"–"}
 summary .mut{font-weight:400;margin-left:auto}
 .inner{padding:0 16px 16px}
-input[type=search]{font:inherit;font-size:16px;width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
-.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+input[type=search]{font:inherit;font-size:16px;width:100%;padding:12px;border:1px solid var(--line);border-radius:0;background:var(--card);color:var(--fg)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:0}
 table{border-collapse:collapse;width:100%;min-width:600px}
 th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
-th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+th{font-size:12px;letter-spacing:.06em;color:var(--muted)}
 tr:last-child td{border-bottom:0}
 .nw{white-space:nowrap}
 .st{font-size:12px;font-weight:700;white-space:nowrap}.st-c{color:var(--ok)}.st-s{color:var(--muted)}.st-x{color:var(--warn)}
-.dl{font-size:14px;color:var(--muted);background:var(--soft);border-radius:12px;padding:14px 16px}
+.dl{font-size:14px;color:var(--muted);background:var(--soft);border-radius:0;padding:14px 16px}
 .dl b{color:var(--navy)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 :focus-visible{outline:2px solid var(--brand);outline-offset:2px}
 footer{font-size:13px;color:var(--muted)}
-h1,h2,.stats b{font-family:"Nunito Sans",system-ui,sans-serif!important;font-weight:800}
+h1,h2,.stats b{font-family:var(--serif)!important;font-weight:600}
 </style>
 </head>
 <body>
 <div class="wrap">
-<a class="logo" href="/"><img src="/logo-mark.png" alt="Flagler Coastal Enterprises logo"><span>PublicDocket · by Flagler Coastal Enterprises</span></a>
-<header><p class="eyebrow">Archive · Updated ${fmt(today)}</p><h1>Flagler &amp; Volusia public meetings at a glance</h1>
+<a class="logo" href="/"><img src="/logo-mark.png" alt="PublicDocket logo"><span>PublicDocket · by Flagler Coastal Enterprises</span></a>
+<header><p class="eyebrow">Archive · Updated ${fmt(today)}</p><h1>Flagler public meetings at a glance</h1>
 <p class="lede">The highlights first. Every record we've collected is below, each linked to the official government source.</p></header>
 <div class="stats" aria-label="Archive totals">
 <div><b>${up.length}</b><span>upcoming meetings</span></div><div><b>${past.length}</b><span>past meetings</span></div><div><b>${documents.length}</b><span>documents</span></div><div><b>${Object.values(current.BODY).filter(b => !b.rec).length}</b><span>boards covered</span></div>
@@ -194,7 +201,8 @@ ${recentDocs.length ? `<section aria-labelledby="rdh"><h2 id="rdh">Recently post
 </section>
 <p class="dl"><b>Download the data:</b> meetings (<a href="/data/meetings.csv">CSV</a>, <a href="/data/meetings.json">JSON</a>) · documents (<a href="/data/documents.csv">CSV</a>, <a href="/data/documents.json">JSON</a>) · boards (<a href="/data/bodies.csv">CSV</a>, <a href="/data/bodies.json">JSON</a>). Free to use with credit to PublicDocket. CSV files open in Excel or Google Sheets.</p>
 <footer><p>"Confirmed" means an official source listed the meeting. "On regular schedule" means it follows the board's normal calendar but wasn't individually confirmed. "No longer listed" means it was removed before its date, often because it was rescheduled or canceled. Spot an error? Email <a href="mailto:coastalenterprises386@gmail.com">coastalenterprises386@gmail.com</a>.</p>
-<p style="margin-top:8px"><a href="/">Search PublicDocket</a> · <a href="/subscribe/">Weekly digest</a> · <a href="https://x.com/FCEpublicdocket" rel="noopener me">Follow on X</a></p></footer>
+<p style="margin-top:8px"><a href="/">Search PublicDocket</a> · <a href="/subscribe/">Weekly digest</a> · <a href="https://x.com/FCEpublicdocket" rel="noopener me">Follow on X</a> · <a href="https://on-the-record.coastalenterprises386.workers.dev/">Stories behind these meetings: On The Record</a></p>
+<details style="margin-top:8px"><summary>Terms of use &amp; public records</summary><p style="margin-top:8px">PublicDocket is an independent index published by Flagler Coastal Enterprises LLC. Meeting dates, times, agendas and summaries here are provided for general information. They are not the official record. The official record is the document published by the government body itself — the city, county, school district or court — and every listing here links to it. Always confirm a meeting's date, time and agenda with the body before relying on it. PublicDocket may correct or update listings at any time as official sources change; corrections are noted in the corrections log.</p></details></footer>
 </div>
 <script>
 const f=document.getElementById("flt"),rows=[...document.querySelectorAll(".full [data-s]")],ds=[...document.querySelectorAll(".full details")];

@@ -332,7 +332,7 @@ body{font-size:15px}
     <div class="row1 gut pubfoot"><img src="/logo-mark.png" width="160" height="108" alt=""><span>Published by Flagler Coastal Enterprises LLC · Palm Coast, Florida · Searching Flagler County's government bodies + public records contacts</span></div>
     <div class="row2 gut">
       <div><a href="#" data-info="about">About</a><a href="https://on-the-record.coastalenterprises386.workers.dev/">On The Record</a><a href="/subscribe/">Weekly digest</a><a href="/archive/">Archive</a><a href="https://x.com/FCEpublicdocket" rel="noopener me">Follow on X</a><a href="#" data-info="sponsor">Advertise</a><a href="#" data-info="corrections">Corrections</a><a href="#" data-info="terms">Terms</a></div>
-      <div><span>Updated <time datetime="2026-12-04">Dec 4, 2026</time></span><a href="#" data-info="sources">Sources</a></div>
+      <div><span>Updated <time datetime="2026-12-05">Dec 5, 2026</time></span><a href="#" data-info="sources">Sources</a></div>
     </div>
   </footer>
 </div>
@@ -436,11 +436,14 @@ const MEET=[
  ["2026-12-01","9:00 a.m.","vol","Regular session","Frank T. Bruno Jr. County Council Chambers, 123 W. Indiana Ave., DeLand","c","Listed on the Volusia County Council calendar (volusia.org). Public participation welcome."],
  ["2026-12-01","6:00 p.m.","pc","Business meeting","City Hall","c","Listed on the city's 2026 City Council meetings page."],
  ["2026-12-07","9:00 a.m.","county","Regular meeting","Board Chambers, Government Services Bldg. 2, 1769 E. Moody Blvd., Bunnell","c","Listed on the county's 2026 BOCC meeting calendar (9 to 11 a.m.). The county's Planning & Zoning page lists the adoption hearing for the draft Flagler 2050 Comprehensive Plan on Dec. 7. Open to the public; streams on YouTube. Agenda questions: Agendas@FlaglerCounty.gov, 386-313-4001."],
+ ["2026-12-08","9:00 a.m.","pc","Workshop","","c","Listed on the city's 2026 City Council meetings page."],
  ["2026-12-08","3:00 p.m.","sb","Agenda workshop","","c","On the School Board's official calendar (flaglerschools.com)."],
  ["2026-12-08","6:00 p.m.","pdb","Regular meeting","","s","The board meets the second Tuesday of each month at 6 p.m., per the county's Planning & Zoning page. Not yet posted as a county event; check the board's documents page for the agenda."],
  ["2026-12-10","5:30 p.m.","fb","Regular meeting","City Hall, Flagler Beach","c","On the city's 2026 Regular Commission Meeting Schedule (cityofflaglerbeach.com). The only meeting listed for December."],
  ["2026-12-14","5:00 p.m.","county","Regular meeting","","c","On the county's adopted 2026 meeting schedule. A 1 p.m. workshop may be added if needed."],
+ ["2026-12-14","6:00 p.m.","sb","Regular meeting","","c","On the district's School Board Meeting Dates document for 2026-2027 (flaglerschools.com)."],
  ["2026-12-14","7:00 p.m.","bun","Regular meeting","","s",""],
+ ["2026-12-15","9:00 a.m.","pc","Business meeting","","c","Listed on the city's 2026 City Council meetings page."],
  ["2026-12-15","4:00 p.m.","vol","Regular session","Frank T. Bruno Jr. County Council Chambers, 123 W. Indiana Ave., DeLand","c","Listed on the Volusia County Council calendar (volusia.org). Public participation welcome."],
  ["2027-01-07","9:00 a.m.","vol","Regular session","Frank T. Bruno Jr. County Council Chambers, 123 W. Indiana Ave., DeLand","c","Listed on the Volusia County Council calendar (volusia.org). A Thursday meeting. Public participation welcome."],
  ["2027-01-19","4:00 p.m.","vol","Regular session","Frank T. Bruno Jr. County Council Chambers, 123 W. Indiana Ave., DeLand","c","Listed on the Volusia County Council calendar (volusia.org). Public participation welcome."]
@@ -627,9 +630,11 @@ document.querySelectorAll("[data-t]").forEach(b=>b.addEventListener("click",()=>
 addEventListener("popstate",e=>{const q=(e.state&&e.state.q)||"";q?run(q,false):showHome(false)});
 const HEAD=[
  {d:"2026-12-07",b:"county",tag:"Hearing",t:"Flagler 2050 Comprehensive Plan up for adoption Dec. 7",w:"The county lists the plan's adoption hearing for Dec. 7; the County Commission meets at 9 a.m. in Bunnell and streams on YouTube.",q:"comprehensive plan"},
- {d:"2026-12-08",b:"sb",tag:"",t:"School Board agenda workshop Dec. 8",w:"3 p.m. The only December date on the School Board's official calendar so far.",q:"school board December 8"},
+ {d:"2026-12-08",b:"sb",tag:"",t:"School Board agenda workshop Dec. 8",w:"3 p.m., on the School Board's official calendar. The December regular meeting follows Mon., Dec. 14, at 6 p.m.",q:"school board December 8"},
  {d:"2026-12-10",b:"fb",tag:"",t:"Flagler Beach City Commission meets Dec. 10",w:"5:30 p.m. at City Hall. Its only December meeting, per the city's 2026 meeting schedule.",q:"Flagler Beach December 10"},
  {d:"2026-12-14",b:"county",tag:"",t:"County Commission's last 2026 meeting Dec. 14",w:"Regular meeting, 5 p.m., on the county's adopted 2026 schedule. A 1 p.m. workshop may be added if needed.",q:"county commission December 14"},
+ {d:"2026-12-14",b:"sb",tag:"",t:"School Board's December regular meeting is Monday, Dec. 14",w:"6 p.m., per the district's 2026-2027 School Board Meeting Dates document.",q:"school board December 14"},
+ {d:"2026-12-15",b:"pc",tag:"",t:"Palm Coast City Council business meeting Dec. 15",w:"9 a.m., listed on the city's 2026 City Council meetings page. A 9 a.m. workshop is Dec. 8.",q:"Palm Coast December"},
  {d:"2026-12-15",b:"vol",tag:"",t:"Volusia County Council evening session Dec. 15",w:"4 p.m. regular session at the County Council Chambers, 123 W. Indiana Ave., DeLand. Listed on the council's official calendar.",q:"Volusia County Council"},
  {d:"2027-01-07",b:"vol",tag:"",t:"Volusia County Council's first 2027 meeting is a Thursday, Jan. 7",w:"9 a.m. regular session at the County Council Chambers, DeLand. Listed on the council's official calendar.",q:"Volusia County Council January 7"},
  {d:"2027-01-19",b:"vol",tag:"",t:"Volusia County Council meets Jan. 19 at 4 p.m.",w:"Evening regular session at the County Council Chambers, 123 W. Indiana Ave., DeLand. Listed on the council's official calendar.",q:"Volusia County Council January 19"},
