@@ -29,12 +29,12 @@
 {"@context":"https://schema.org","@type":"WebSite","name":"PublicDocket","url":"https://publicdocket.coastalenterprises386.workers.dev/","potentialAction":{"@type":"SearchAction","target":"https://publicdocket.coastalenterprises386.workers.dev/?q={search_term_string}","query-input":"required name=search_term_string"},"publisher":{"@type":"Organization","name":"Flagler Coastal Enterprises LLC","email":"coastalenterprises386@gmail.com","sameAs":["https://x.com/FCEpublicdocket"]}}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;0,8..60,900;1,8..60,500;1,8..60,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;1,8..60,500;1,8..60,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* Layout: search-engine pattern — centered home box; results view with top bar, tabs, result list and a side panel */
 :root{
   --bg:#FFFFFF; --fg:#1A2332; --muted:#5B6577; --line:#E4E6EA; --soft:#FAF9F6;
-  --link:#0A2342; --visited:#5a4a8a; --crumb:#5B6577; --brand:#0A2342; --hl:#E8EDF3; --warn:#a65a00; --hl-fg:#1A2332;
+  --link:#0A2342; --visited:#5B6577; --crumb:#5B6577; --brand:#0A2342; --hl:#E4E6EA; --warn:#a65a00; --hl-fg:#1A2332;
   --navy:#0A2342; --gold:#B28D57; --sky:#FAF9F6; --sand:#FAF9F6; --card:#ffffff; --on-brand:#ffffff; --sea:#0A2342;
   
   --font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--serif:"Source Serif 4",Georgia,serif;
@@ -75,13 +75,13 @@ button,input{font:inherit;color:inherit}
 .tryline{font-size:13px;color:var(--muted);text-align:center;max-width:584px}
 .tryline a{margin:0 4px}
 .heads{width:100%;max-width:584px;display:grid;gap:4px;margin-top:6px}
-.heads h2,.spons h2{font-size:13px;font-weight:700;color:var(--gold);margin:0 0 4px;letter-spacing:.06em}
+.heads h2,.spons h2{font-size:13px;font-weight:600;color:var(--gold);margin:0 0 4px;letter-spacing:.06em}
 .hlist{display:grid;border:1px solid var(--line);border-radius:0;overflow:hidden;}
 .hl{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:center;padding:12px 16px;background:var(--card);border:0;border-top:1px solid var(--line);text-align:left;cursor:pointer;width:100%}
 .hl:first-child{border-top:0}
 .hl:hover{background:var(--soft)}
 .hl .dd{text-align:center;line-height:1.1}
-.hl .dd b{display:block;font-size:24px;font-weight:700;color:var(--gold);font-family:var(--serif)}
+.hl .dd b{display:block;font-size:24px;font-weight:600;color:var(--gold);font-family:var(--serif)}
 .hl .dd span{font-size:11px;color:var(--muted);letter-spacing:.05em}
 .hl .tx{display:grid;gap:2px;min-width:0}
 .hl .src{font-size:12px;color:var(--muted)}
@@ -94,7 +94,7 @@ button,input{font:inherit;color:inherit}
 .pub img,.pubfoot img,.mark img{background:#fff;border-radius:0;padding:3px 5px}
 .pub img{height:34px;width:auto}
 .signup{width:100%;max-width:584px;box-sizing:border-box;background:var(--card);border:1px solid var(--line);border-radius:0;padding:18px;display:grid;gap:8px;}
-.signup h2{font-family:var(--serif);font-size:20px;color:var(--navy);margin:0;text-transform:none;letter-spacing:0;font-weight:700}
+.signup h2{font-family:var(--serif);font-size:20px;color:var(--navy);margin:0;text-transform:none;letter-spacing:0;font-weight:600}
 .signup p{margin:0;color:var(--muted)}
 .su{display:grid;gap:10px}
 .su .row{display:flex;gap:8px;flex-wrap:wrap}
@@ -187,7 +187,7 @@ button,input{font:inherit;color:inherit}
 .snip mark,.panel mark{background:transparent;color:inherit;font-weight:700}
 .chipline{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
 .chip{font-size:12px;border:1px solid var(--line);border-radius:0;padding:1px 8px;color:var(--muted)}
-.chip.warn{border-color:#e37400;color:var(--warn)}
+.chip.warn{border-color:var(--warn);color:var(--warn)}
 .none p{margin:0 0 12px}
 .none ul{margin:0;padding-left:22px}
 
@@ -238,10 +238,10 @@ body{font-size:15px}
 .res h3 mark{background:var(--hl);color:inherit;border-radius:0;padding:0 2px}
 .fav{background:var(--sky);border-color:transparent;color:var(--navy)}
 .panel{background:var(--card)}
-.panel h2{font-weight:700;color:var(--navy)}
+.panel h2{font-weight:600;color:var(--navy)}
 .tabs button[aria-selected="true"]{font-weight:700}
 /* calmer results (Oct 22) */
-.res h3{font-size:18px;font-weight:700;line-height:1.35;margin:2px 0 4px}
+.res h3{font-size:18px;font-weight:600;line-height:1.35;margin:2px 0 4px}
 .res h3 mark{background:none;padding:0}
 .snip{color:var(--muted);font-size:14.5px}
 .snip mark{color:var(--fg);font-weight:700;background:none}
@@ -257,7 +257,7 @@ body{font-size:15px}
 .tabs{scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
 @media (max-width:520px){.tabs button{padding:10px 9px 8px}.res h3{font-size:17px}}
 .recs{width:100%;max-width:584px;display:grid;gap:8px}
-.recs h2{font-size:13px;font-weight:700;margin:0;letter-spacing:.06em}
+.recs h2{font-size:13px;font-weight:600;margin:0;letter-spacing:.06em}
 .recs p{margin:0;color:var(--muted);font-size:14px}
 .rgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 @media (max-width:560px){.rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -269,6 +269,9 @@ body{font-size:15px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 .skip{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--navy);color:#fff;padding:8px 14px;border-radius:0;font-weight:700}
 .skip:focus{left:16px}
+/* canonical token cap: every headline at weight 600 or less (matches archive/subscribe) */
+h1,h2,h3{font-weight:600!important}
+h1,h2,h3{font-family:var(--serif)}
 </style>
 </head>
 <body>
