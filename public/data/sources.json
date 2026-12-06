@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-05",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -38,7 +38,7 @@
    "tier_label": "Official record",
    "covers": "County services, news releases, budgets",
    "watch": "News releases, budget documents",
-   "verified": "2026-11-29"
+   "verified": "2026-12-05"
   },
   {
    "name": "Flagler County Emergency Management",
@@ -60,7 +60,11 @@
    "tier_label": "Official record",
    "covers": "Board of County Commissioners meetings",
    "watch": "New agendas, minutes, votes",
-   "verified": "2026-12-03"
+   "verified": "2026-12-05",
+   "meetings_url": "https://www.flaglercounty.gov/Government/Board-of-County-Commissioners/Meetings-Agendas-Summaries",
+   "agenda_url": "https://flaglercofl.portal.civicclerk.com/",
+   "platform": "CivicClerk",
+   "bot_access": "blocked"
   },
   {
    "name": "Flagler County Clerk of Court and Comptroller",
@@ -126,7 +130,8 @@
    "tier_label": "Official record",
    "covers": "School district news and operations",
    "watch": "District announcements",
-   "verified": "2026-11-28"
+   "verified": "2026-12-05",
+   "meetings_url": "https://www.flaglerschools.com/364476_2"
   },
   {
    "name": "Flagler County School Board (BoardDocs)",
@@ -148,7 +153,9 @@
    "tier_label": "Official record",
    "covers": "City Council and board meetings",
    "watch": "New agendas, minutes",
-   "verified": "2026-12-03"
+   "verified": "2026-12-05",
+   "meetings_url": "https://www.palmcoast.gov/agendas/meetings/city-council/2026",
+   "bot_access": "open"
   },
   {
    "name": "City of Palm Coast",
@@ -159,7 +166,7 @@
    "tier_label": "Official record",
    "covers": "City news, projects, budget",
    "watch": "News releases, project updates",
-   "verified": "2026-11-29"
+   "verified": "2026-12-05"
   },
   {
    "name": "City of Bunnell agendas and minutes",
@@ -170,7 +177,7 @@
    "tier_label": "Official record",
    "covers": "City Commission meetings",
    "watch": "New agendas, minutes",
-   "verified": "2026-12-03"
+   "verified": "2026-12-05"
   },
   {
    "name": "City of Flagler Beach",
@@ -181,7 +188,10 @@
    "tier_label": "Official record",
    "covers": "City news and services",
    "watch": "News, notices",
-   "verified": "2026-11-29"
+   "verified": "2026-12-05",
+   "meetings_url": "https://www.cityofflaglerbeach.com/Calendar.aspx",
+   "agenda_url": "https://www.cityofflaglerbeach.com/139/Agendas-Minutes",
+   "platform": "CivicClerk"
   },
   {
    "name": "Flagler Beach meeting portal",
@@ -192,7 +202,8 @@
    "tier_label": "Official record",
    "covers": "City Commission and board meetings",
    "watch": "New agendas, minutes",
-   "verified": "2026-11-26"
+   "verified": "2026-11-26",
+   "note": "As of Dec 2026 the city calendar links commission agendas to flaglerbeachfl.portal.civicclerk.com; this Municode portal may hold older meetings."
   },
   {
    "name": "Town of Beverly Beach",
@@ -247,7 +258,7 @@
    "tier_label": "Established newsroom",
    "covers": "Daily local news across the county",
    "watch": "Use as a lead; confirm with the official record",
-   "verified": "2026-11-29"
+   "verified": "2026-12-05"
   },
   {
    "name": "Palm Coast Observer",
@@ -1227,7 +1238,7 @@
    "tier_label": "Official record",
    "covers": "Dates, times and places of County Commission meetings, workshops, advisory boards and hearings, including cancellations",
    "watch": "New and canceled meetings in the next 14 days",
-   "verified": "2026-12-03"
+   "verified": "2026-12-05"
   }
  ],
  "perspectives": "We read newsrooms from across the political spectrum. A fact is a fact wherever it is reported; opinion is never published as fact, and every lead is confirmed against the official record.",

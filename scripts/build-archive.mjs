@@ -66,7 +66,9 @@ const documents = [...docs.entries()].map(([k, d]) => ({
   date: d.date, body: B(d.body_key).name, body_key: d.body_key, title: d.title, url: d.url, summary: d.summary,
   first_seen: d.first_seen, last_seen: curDocs.has(k) ? today : d.last_seen, area: AREA(d.body_key)
 })).sort((a, b) => (b.date || b.first_seen).localeCompare(a.date || a.first_seen));
-const bodyList = Object.entries(bodies).map(([k, b]) => ({ key: k, name: b.name, type: b.type, schedule: b.sched, location: b.where, official_site: b.url, phone: b.phone || "", area: AREA(k) }));
+const bodyList = Object.entries(bodies).map(([k, b]) => ({ key: k, name: b.name, type: b.type, schedule: b.sched, location: b.where, official_site: b.url, phone: b.phone || "", area: AREA(k),
+  // On The Record facility (data/facilities.json slug) for the building where the body meets; "" if none.
+  otr_facility: b.otr || "" }));
 
 // ---------- data files ----------
 mkdirSync("public/data", { recursive: true });

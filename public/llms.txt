@@ -21,6 +21,8 @@
 ## Open data (updated with each site update)
 - Meetings: https://publicdocket.coastalenterprises386.workers.dev/data/meetings.json (CSV: /data/meetings.csv)
 - Documents and agendas: https://publicdocket.coastalenterprises386.workers.dev/data/documents.json (CSV: /data/documents.csv)
+- Calendar feeds (.ics, subscribable in Google/Apple/Outlook calendars): all Flagler bodies https://publicdocket.coastalenterprises386.workers.dev/calendars/all-flagler.ics, or one per body at /calendars/<body_key>.ics (county, pdb, pc, fb, bun, sb, fcso, fbpd, clerk). Each event links the official source.
 - Government bodies, schedules and official sites: https://publicdocket.coastalenterprises386.workers.dev/data/bodies.json (CSV: /data/bodies.csv)
 - Every meeting, document and body row has an `area` field (the county it covers, e.g. "Flagler County" or "Volusia County").
 - Every meeting row has a stable `id` (body_key-YYYY-MM-DD-HHMM, 24-hour time, e.g. "pc-2026-12-15-0900"). It never changes once published; a changed date or time appears as a new row, and the old one shows "No longer listed".
+- Every body row has an `otr_facility` field: the On The Record facility slug (its data/facilities.json `slug`) for the building where the body meets or works, e.g. "palm-coast-city-hall"; empty when there is none.
