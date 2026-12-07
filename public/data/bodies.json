@@ -1,6 +1,6 @@
 {
  "publisher": "PublicDocket by Flagler Coastal Enterprises LLC",
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "license": "Public government information. Summaries by PublicDocket; free to reuse with credit.",
  "note": "Links point to the official government record, which governs. 'No longer listed' means the item was removed before its date (often rescheduled or canceled).",
  "count": 10,
@@ -14,7 +14,8 @@
    "official_site": "https://flaglercofl.portal.civicclerk.com/",
    "phone": "(386) 313-4000",
    "area": "Flagler County",
-   "otr_facility": "government-services-building"
+   "otr_facility": "government-services-building",
+   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/county.ics"
   },
   {
    "key": "pc",
@@ -25,7 +26,8 @@
    "official_site": "https://www.palmcoast.gov/agendas",
    "phone": "(386) 986-2360",
    "area": "Flagler County",
-   "otr_facility": "palm-coast-city-hall"
+   "otr_facility": "palm-coast-city-hall",
+   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/pc.ics"
   },
   {
    "key": "fb",
@@ -36,7 +38,8 @@
    "official_site": "https://flaglerbeach-fl.municodemeetings.com/",
    "phone": "",
    "area": "Flagler County",
-   "otr_facility": "flagler-beach-city-hall"
+   "otr_facility": "flagler-beach-city-hall",
+   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/fb.ics"
   },
   {
    "key": "bun",
@@ -47,7 +50,8 @@
    "official_site": "https://www.bunnellcity.us/1479/Agendas-Minutes",
    "phone": "(386) 437-7500, option 5",
    "area": "Flagler County",
-   "otr_facility": "bunnell-commission-chambers"
+   "otr_facility": "bunnell-commission-chambers",
+   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/bun.ics"
   },
   {
    "key": "sb",
@@ -58,7 +62,8 @@
    "official_site": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public",
    "phone": "(386) 437-7526 x1104",
    "area": "Flagler County",
-   "otr_facility": "flagler-county-school-board"
+   "otr_facility": "flagler-county-school-board",
+   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/sb.ics"
   },
   {
    "key": "clerk",
@@ -69,7 +74,8 @@
    "official_site": "https://flaglerclerk.gov/docket/",
    "phone": "(386) 313-4400",
    "area": "Flagler County",
-   "otr_facility": "kim-c-hammond-justice-center"
+   "otr_facility": "kim-c-hammond-justice-center",
+   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/clerk.ics"
   },
   {
    "key": "fcso",
@@ -80,7 +86,8 @@
    "official_site": "https://flaglersheriff.com/public-interest/records",
    "phone": "(386) 437-4116",
    "area": "Flagler County",
-   "otr_facility": "flagler-county-sheriffs-office"
+   "otr_facility": "flagler-county-sheriffs-office",
+   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/fcso.ics"
   },
   {
    "key": "fbpd",
@@ -91,7 +98,8 @@
    "official_site": "https://www.fbpd.org/public-records",
    "phone": "(386) 517-2020",
    "area": "Flagler County",
-   "otr_facility": "flagler-beach-police-department"
+   "otr_facility": "flagler-beach-police-department",
+   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/fbpd.ics"
   },
   {
    "key": "vol",
@@ -102,7 +110,8 @@
    "official_site": "https://www.volusia.org/government/county-council/county-council-meetings/county-council-calendar.stml",
    "phone": "",
    "area": "Volusia County",
-   "otr_facility": ""
+   "otr_facility": "",
+   "calendar_url": ""
   },
   {
    "key": "pdb",
@@ -113,7 +122,8 @@
    "official_site": "https://www.flaglercounty.gov/Government/Boards-and-Committees/Planning-and-Development-Board/Planning-and-Development-Board-Documents",
    "phone": "",
    "area": "Flagler County",
-   "otr_facility": "government-services-building"
+   "otr_facility": "government-services-building",
+   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/pdb.ics"
   }
  ]
 }

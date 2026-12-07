@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sb-2026-12-08-1500@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261206T105223Z
+DTSTAMP:20261207T105150Z
 DTSTART;TZID=America/New_York:20261208T150000
 DURATION:PT2H
 SUMMARY:Flagler County School Board — Agenda workshop
@@ -36,7 +36,7 @@ URL:https://go.boarddocs.com/fla/flcsd/Board.nsf/Public
 END:VEVENT
 BEGIN:VEVENT
 UID:sb-2026-12-14-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261206T105223Z
+DTSTAMP:20261207T105150Z
 DTSTART;TZID=America/New_York:20261214T180000
 DURATION:PT2H
 SUMMARY:Flagler County School Board — Regular meeting
