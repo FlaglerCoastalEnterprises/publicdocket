@@ -68,7 +68,9 @@ const documents = [...docs.entries()].map(([k, d]) => ({
 })).sort((a, b) => (b.date || b.first_seen).localeCompare(a.date || a.first_seen));
 const bodyList = Object.entries(bodies).map(([k, b]) => ({ key: k, name: b.name, type: b.type, schedule: b.sched, location: b.where, official_site: b.url, phone: b.phone || "", area: AREA(k),
   // On The Record facility (data/facilities.json slug) for the building where the body meets; "" if none.
-  otr_facility: b.otr || "" }));
+  otr_facility: b.otr || "",
+  // Subscribable calendar feed for this body (written by scripts/generate-calendars.mjs, Flagler bodies only); "" if none.
+  calendar_url: AREA(k) === "Flagler County" && k !== "vol" ? `${SITE}/calendars/${k}.ics` : "" }));
 
 // ---------- data files ----------
 mkdirSync("public/data", { recursive: true });

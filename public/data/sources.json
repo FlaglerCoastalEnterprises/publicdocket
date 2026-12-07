@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -60,11 +60,12 @@
    "tier_label": "Official record",
    "covers": "Board of County Commissioners meetings",
    "watch": "New agendas, minutes, votes",
-   "verified": "2026-12-05",
+   "verified": "2026-12-06",
    "meetings_url": "https://www.flaglercounty.gov/Government/Board-of-County-Commissioners/Meetings-Agendas-Summaries",
    "agenda_url": "https://flaglercofl.portal.civicclerk.com/",
    "platform": "CivicClerk",
-   "bot_access": "blocked"
+   "bot_access": "blocked",
+   "note": "The portal is a JavaScript app, but its public API answered on 2026-12-06: https://flaglercofl.api.civicclerk.com/v1/Events lists meetings and agenda files."
   },
   {
    "name": "Flagler County Clerk of Court and Comptroller",
@@ -142,7 +143,9 @@
    "tier_label": "Official record",
    "covers": "School Board agendas, minutes, votes",
    "watch": "New agendas and votes",
-   "verified": "2026-11-26"
+   "verified": "2026-12-06",
+   "platform": "BoardDocs",
+   "bot_access": "blocked"
   },
   {
    "name": "City of Palm Coast agendas",
@@ -202,8 +205,9 @@
    "tier_label": "Official record",
    "covers": "City Commission and board meetings",
    "watch": "New agendas, minutes",
-   "verified": "2026-11-26",
-   "note": "As of Dec 2026 the city calendar links commission agendas to flaglerbeachfl.portal.civicclerk.com; this Municode portal may hold older meetings."
+   "verified": "2026-12-06",
+   "note": "As of Dec 2026 the city calendar links commission agendas to flaglerbeachfl.portal.civicclerk.com; this Municode portal may hold older meetings.",
+   "bot_access": "blocked"
   },
   {
    "name": "Town of Beverly Beach",
@@ -291,7 +295,7 @@
    "tier_label": "Official record",
    "covers": "County Council meetings, news",
    "watch": "Council agendas and actions",
-   "verified": "2026-11-26"
+   "verified": "2026-12-06"
   },
   {
    "name": "City of Daytona Beach",
@@ -302,7 +306,7 @@
    "tier_label": "Official record",
    "covers": "City Commission agendas and news",
    "watch": "New agendas",
-   "verified": "2026-11-26"
+   "verified": "2026-12-06"
   },
   {
    "name": "City of Ormond Beach",
@@ -313,7 +317,7 @@
    "tier_label": "Official record",
    "covers": "City Commission agendas and news",
    "watch": "Items touching Flagler (Hunter's Ridge, roads)",
-   "verified": "2026-11-26"
+   "verified": "2026-12-06"
   },
   {
    "name": "St. Johns County Government",
@@ -324,7 +328,7 @@
    "tier_label": "Official record",
    "covers": "County services, news, transparency data",
    "watch": "News releases",
-   "verified": "2026-11-26"
+   "verified": "2026-12-06"
   },
   {
    "name": "St. Johns County Commission agendas",
@@ -335,7 +339,8 @@
    "tier_label": "Official record",
    "covers": "Board of County Commissioners agendas and minutes",
    "watch": "Items near the Flagler line",
-   "verified": "2026-11-26"
+   "verified": "2026-12-06",
+   "note": "Page now gives only the meeting schedule (1st and 3rd Tuesdays) and a records phone number; agendas are not listed inline."
   },
   {
    "name": "City of St. Augustine",
@@ -346,7 +351,7 @@
    "tier_label": "Official record",
    "covers": "City Commission and news",
    "watch": "Regional items",
-   "verified": "2026-11-26"
+   "verified": "2026-12-06"
   },
   {
    "name": "Putnam County Government",
@@ -357,7 +362,7 @@
    "tier_label": "Official record",
    "covers": "County Commission meetings and news",
    "watch": "SR 100 corridor, shared issues",
-   "verified": "2026-11-26"
+   "verified": "2026-12-06"
   },
   {
    "name": "FDOT District 5 road projects",
@@ -379,7 +384,8 @@
    "tier_label": "Official data and notices",
    "covers": "Public hearings on state road projects",
    "watch": "New hearings",
-   "verified": "2026-11-26"
+   "verified": "2026-12-06",
+   "note": "This legacy feed still loads but showed only 2024 notices on 2026-12-06. Current District Five work-program hearings are posted at https://www.fdot.gov/topics/fdot-work-program/district-5-wp-public-hearings (verified 2026-12-06). URL kept because check.mjs blocks removing a URL."
   },
   {
    "name": "River to Sea TPO (Volusia-Flagler transportation planning)",
