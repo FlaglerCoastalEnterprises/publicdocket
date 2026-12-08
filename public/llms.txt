@@ -6,8 +6,8 @@
 - Search example: https://publicdocket.coastalenterprises386.workers.dev/?q=Project%20Butterfly
 - Search example (Volusia County Council Dec. 15, 2026, 4 p.m.): https://publicdocket.coastalenterprises386.workers.dev/?q=Volusia%20County%20Council
 - Search example (Flagler Beach City Commission Dec. 10, 2026, 5:30 p.m.): https://publicdocket.coastalenterprises386.workers.dev/?q=Flagler%20Beach%20December%2010
-- Search example (County Commission regular meeting Dec. 7, 2026, 9 a.m., Bunnell): https://publicdocket.coastalenterprises386.workers.dev/?q=county%20commission%20December%207
-- Search example (Flagler 2050 Comprehensive Plan adoption hearing, Dec. 7, 2026): https://publicdocket.coastalenterprises386.workers.dev/?q=comprehensive%20plan
+- Search example (Volusia County Council first 2027 meeting, Thu., Jan. 7, 2027, 9 a.m.): https://publicdocket.coastalenterprises386.workers.dev/?q=Volusia%20County%20Council%20January%207
+- Search example (Flagler Beach candidate qualifying Dec. 22–28, 2026; election March 2, 2027): https://publicdocket.coastalenterprises386.workers.dev/?q=Flagler%20Beach%20election
 - Search example (School Board agenda workshop Dec. 8, 2026, 3 p.m.): https://publicdocket.coastalenterprises386.workers.dev/?q=school%20board%20December%208
 - Search example (School Board regular meeting Mon., Dec. 14, 2026, 6 p.m.): https://publicdocket.coastalenterprises386.workers.dev/?q=school%20board%20December%2014
 - Search example (Palm Coast City Council business meeting Dec. 15, 2026, 9 a.m.): https://publicdocket.coastalenterprises386.workers.dev/?q=Palm%20Coast%20December

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -109,7 +109,9 @@
    "tier_label": "Official record",
    "covers": "Property values, taxable value, exemptions",
    "watch": "Annual tax roll and value changes",
-   "verified": "2026-11-26"
+   "verified": "2026-11-26",
+   "bot_access": "blocked",
+   "note": "Automated fetch refused on 2026-12-07; check by hand."
   },
   {
    "name": "Flagler County Tax Collector",
@@ -284,7 +286,8 @@
    "tier_label": "Established newsroom",
    "covers": "Regional daily covering Flagler and Volusia",
    "watch": "Use as a lead; confirm with the official record",
-   "verified": "2026-11-26"
+   "verified": "2026-11-26",
+   "note": "Automated fetch blocked by the site on 2026-12-07; the newsroom is real, so check it by hand or through search results."
   },
   {
    "name": "Volusia County Government",
@@ -407,7 +410,7 @@
    "tier_label": "Official record",
    "covers": "Water permits, rules, flood projects",
    "watch": "Permits and rules affecting Flagler",
-   "verified": "2026-11-26"
+   "verified": "2026-12-07"
   },
   {
    "name": "Northeast Florida Regional Council",
@@ -418,7 +421,7 @@
    "tier_label": "Official record",
    "covers": "Regional planning, emergency planning",
    "watch": "Regional plans",
-   "verified": "2026-11-26"
+   "verified": "2026-12-07"
   },
   {
    "name": "National Weather Service Jacksonville",
@@ -429,7 +432,7 @@
    "tier_label": "Official data and notices",
    "covers": "Weather warnings for Flagler County",
    "watch": "Warnings, storm outlooks",
-   "verified": "2026-11-26"
+   "verified": "2026-12-07"
   },
   {
    "name": "News4JAX (WJXT)",
@@ -451,7 +454,8 @@
    "tier_label": "Established newsroom",
    "covers": "Jacksonville and Northeast Florida TV news",
    "watch": "Regional leads",
-   "verified": "2026-11-26"
+   "verified": "2026-11-26",
+   "note": "Automated reader got only an outdated cached copy on 2026-12-07; check the live site by hand."
   },
   {
    "name": "Jacksonville Today (WJCT)",
@@ -473,7 +477,7 @@
    "tier_label": "Established newsroom",
    "covers": "Public radio news for Northeast Florida",
    "watch": "Regional leads",
-   "verified": "2026-11-26"
+   "verified": "2026-12-07"
   },
   {
    "name": "The St. Augustine Record",
@@ -484,7 +488,8 @@
    "tier_label": "Established newsroom",
    "covers": "St. Johns County news",
    "watch": "Leads near the county line",
-   "verified": "2026-11-26"
+   "verified": "2026-11-26",
+   "note": "Automated fetch blocked by the site on 2026-12-07; the newsroom is real, so check it by hand or through search results."
   },
   {
    "name": "Central Florida Public Media",
@@ -495,7 +500,7 @@
    "tier_label": "Established newsroom",
    "covers": "Public radio news for Central Florida",
    "watch": "Regional leads",
-   "verified": "2026-11-26"
+   "verified": "2026-12-07"
   },
   {
    "name": "WESH 2",
@@ -561,7 +566,8 @@
    "tier_label": "Official record",
    "covers": "City Council, mayor, budget",
    "watch": "Decisions with regional reach",
-   "verified": "2026-11-26"
+   "verified": "2026-12-07",
+   "note": "coj.net now redirects to https://www.jacksonville.gov (checked 2026-12-07)."
   },
   {
    "name": "The Florida Times-Union",
@@ -572,7 +578,8 @@
    "tier_label": "Established newsroom",
    "covers": "Jacksonville daily newspaper",
    "watch": "Regional leads",
-   "verified": "2026-11-26"
+   "verified": "2026-11-26",
+   "note": "Automated fetch blocked by the site on 2026-12-07; the newsroom is real, so check it by hand or through search results."
   },
   {
    "name": "City of Orlando",
@@ -1244,7 +1251,20 @@
    "tier_label": "Official record",
    "covers": "Dates, times and places of County Commission meetings, workshops, advisory boards and hearings, including cancellations",
    "watch": "New and canceled meetings in the next 14 days",
-   "verified": "2026-12-05"
+   "verified": "2026-12-07",
+   "meetings_url": "https://www.flaglercounty.gov/Government/Board-of-County-Commissioners/Meetings-Agendas-Summaries",
+   "bot_access": "open"
+  },
+  {
+   "name": "Florida Department of Health in Flagler County",
+   "url": "https://flagler.floridahealth.gov",
+   "region": "flagler",
+   "area": "Flagler County",
+   "tier": 1,
+   "tier_label": "Official record",
+   "covers": "Public health notices, advisories, clinics and county health data",
+   "watch": "Health advisories (water, mosquito-borne illness, beach water quality) and news at https://flagler.floridahealth.gov/news/",
+   "verified": "2026-12-07"
   }
  ],
  "perspectives": "We read newsrooms from across the political spectrum. A fact is a fact wherever it is reported; opinion is never published as fact, and every lead is confirmed against the official record.",
