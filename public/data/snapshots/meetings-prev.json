@@ -3,8 +3,22 @@
  "generated": "2026-12-08",
  "license": "Public government information. Summaries by PublicDocket; free to reuse with credit.",
  "note": "Links point to the official government record, which governs. 'No longer listed' means the item was removed before its date (often rescheduled or canceled).",
- "count": 38,
+ "count": 42,
  "meetings": [
+  {
+   "date": "2027-02-15",
+   "time": "6:00 p.m.",
+   "body": "Flagler County School Board",
+   "body_key": "sb",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "note": "On the district's School Board Meeting Dates document for 2026-2027 (a Monday).",
+   "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "area": "Flagler County",
+   "id": "sb-2027-02-15-1800"
+  },
   {
    "date": "2027-01-19",
    "time": "4:00 p.m.",
@@ -18,6 +32,34 @@
    "last_seen": "2026-12-08",
    "area": "Volusia County",
    "id": "vol-2027-01-19-1600"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "6:00 p.m.",
+   "body": "Flagler County Planning and Development Board",
+   "body_key": "pdb",
+   "title": "Regular meeting",
+   "status": "On regular schedule",
+   "note": "The board meets the second Tuesday of each month at 6 p.m., per the county's 2026-2027 TRC/Planning Board schedule. Agenda not yet posted.",
+   "official_source": "https://www.flaglercounty.gov/Government/Boards-and-Committees/Planning-and-Development-Board/Planning-and-Development-Board-Documents",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "area": "Flagler County",
+   "id": "pdb-2027-01-12-1800"
+  },
+  {
+   "date": "2027-01-11",
+   "time": "6:00 p.m.",
+   "body": "Flagler County School Board",
+   "body_key": "sb",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "note": "On the district's School Board Meeting Dates document for 2026-2027.",
+   "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "area": "Flagler County",
+   "id": "sb-2027-01-11-1800"
   },
   {
    "date": "2027-01-07",
@@ -116,6 +158,20 @@
    "last_seen": "2026-12-08",
    "area": "Flagler County",
    "id": "fb-2026-12-10-1730"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "6:00 p.m.",
+   "body": "Bunnell Planning, Zoning and Appeals Board",
+   "body_key": "bunpza",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "note": "Listed on the City of Bunnell calendar (bunnellcity.us).",
+   "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "area": "Flagler County",
+   "id": "bunpza-2026-12-08-1800"
   },
   {
    "date": "2026-12-08",

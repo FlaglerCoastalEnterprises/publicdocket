@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:county-2026-12-14-1700@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261208T105132Z
+DTSTAMP:20261208T185931Z
 DTSTART;TZID=America/New_York:20261214T170000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Regular meeting

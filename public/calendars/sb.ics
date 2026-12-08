@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sb-2026-12-08-1500@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261208T105132Z
+DTSTAMP:20261208T185931Z
 DTSTART;TZID=America/New_York:20261208T150000
 DURATION:PT2H
 SUMMARY:Flagler County School Board — Agenda workshop
@@ -36,7 +36,7 @@ URL:https://go.boarddocs.com/fla/flcsd/Board.nsf/Public
 END:VEVENT
 BEGIN:VEVENT
 UID:sb-2026-12-14-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261208T105132Z
+DTSTAMP:20261208T185931Z
 DTSTART;TZID=America/New_York:20261214T180000
 DURATION:PT2H
 SUMMARY:Flagler County School Board — Regular meeting
@@ -45,6 +45,32 @@ DESCRIPTION:On the district's School Board Meeting Dates document for 2026
  -2027 (flaglerschools.com).\nLength is approximate (about two hours) unle
  ss the official source says otherwise.\nOfficial source: https://go.board
  docs.com/fla/flcsd/Board.nsf/Public
+URL:https://go.boarddocs.com/fla/flcsd/Board.nsf/Public
+END:VEVENT
+BEGIN:VEVENT
+UID:sb-2027-01-11-1800@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261208T185931Z
+DTSTART;TZID=America/New_York:20270111T180000
+DURATION:PT2H
+SUMMARY:Flagler County School Board — Regular meeting
+LOCATION:1769 E. Moody Blvd.\, Bldg. 2\, Bunnell
+DESCRIPTION:On the district's School Board Meeting Dates document for 2026
+ -2027.\nLength is approximate (about two hours) unless the official sourc
+ e says otherwise.\nOfficial source: https://go.boarddocs.com/fla/flcsd/Bo
+ ard.nsf/Public
+URL:https://go.boarddocs.com/fla/flcsd/Board.nsf/Public
+END:VEVENT
+BEGIN:VEVENT
+UID:sb-2027-02-15-1800@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261208T185931Z
+DTSTART;TZID=America/New_York:20270215T180000
+DURATION:PT2H
+SUMMARY:Flagler County School Board — Regular meeting
+LOCATION:1769 E. Moody Blvd.\, Bldg. 2\, Bunnell
+DESCRIPTION:On the district's School Board Meeting Dates document for 2026
+ -2027 (a Monday).\nLength is approximate (about two hours) unless the off
+ icial source says otherwise.\nOfficial source: https://go.boarddocs.com/f
+ la/flcsd/Board.nsf/Public
 URL:https://go.boarddocs.com/fla/flcsd/Board.nsf/Public
 END:VEVENT
 END:VCALENDAR

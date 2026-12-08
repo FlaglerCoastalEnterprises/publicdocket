@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdb-2026-12-08-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261208T105132Z
+DTSTAMP:20261208T185931Z
 DTSTART;TZID=America/New_York:20261208T180000
 DURATION:PT2H
 SUMMARY:Flagler County Planning and Development Board — Regular meeting
@@ -37,6 +37,24 @@ DESCRIPTION:The board meets the second Tuesday of each month at 6 p.m.\, p
  fficial source says otherwise.\nOfficial source: https://www.flaglercount
  y.gov/Government/Boards-and-Committees/Planning-and-Development-Board/Pla
  nning-and-Development-Board-Documents
+URL:https://www.flaglercounty.gov/Government/Boards-and-Committees/Plannin
+ g-and-Development-Board/Planning-and-Development-Board-Documents
+END:VEVENT
+BEGIN:VEVENT
+UID:pdb-2027-01-12-1800@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261208T185931Z
+DTSTART;TZID=America/New_York:20270112T180000
+DURATION:PT2H
+SUMMARY:Flagler County Planning and Development Board — Regular meeting
+LOCATION:Board Chambers\, Government Services Bldg. 2\, 1769 E. Moody Blvd
+ .\, Bunnell
+DESCRIPTION:The board meets the second Tuesday of each month at 6 p.m.\, p
+ er the county's 2026-2027 TRC/Planning Board schedule. Agenda not yet pos
+ ted.\nExpected: this meeting is on the body's regular schedule and has no
+ t yet been confirmed on the official calendar.\nLength is approximate (ab
+ out two hours) unless the official source says otherwise.\nOfficial sourc
+ e: https://www.flaglercounty.gov/Government/Boards-and-Committees/Plannin
+ g-and-Development-Board/Planning-and-Development-Board-Documents
 URL:https://www.flaglercounty.gov/Government/Boards-and-Committees/Plannin
  g-and-Development-Board/Planning-and-Development-Board-Documents
 END:VEVENT

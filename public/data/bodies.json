@@ -3,7 +3,7 @@
  "generated": "2026-12-08",
  "license": "Public government information. Summaries by PublicDocket; free to reuse with credit.",
  "note": "Links point to the official government record, which governs. 'No longer listed' means the item was removed before its date (often rescheduled or canceled).",
- "count": 10,
+ "count": 11,
  "bodies": [
   {
    "key": "county",
@@ -124,6 +124,18 @@
    "area": "Flagler County",
    "otr_facility": "government-services-building",
    "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/pdb.ics"
+  },
+  {
+   "key": "bunpza",
+   "name": "Bunnell Planning, Zoning and Appeals Board",
+   "type": "City advisory board · land use",
+   "schedule": "Meeting dates posted on the city calendar",
+   "location": "Board Chambers, 2400 Commerce Pkwy, Bunnell",
+   "official_site": "https://www.bunnellcity.us/1479/Agendas-Minutes",
+   "phone": "",
+   "area": "Flagler County",
+   "otr_facility": "bunnell-commission-chambers",
+   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/bunpza.ics"
   }
  ]
 }

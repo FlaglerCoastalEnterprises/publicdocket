@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sb-2026-12-08-1500@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261208T105132Z
+DTSTAMP:20261208T185931Z
 DTSTART;TZID=America/New_York:20261208T150000
 DURATION:PT2H
 SUMMARY:Flagler County School Board — Agenda workshop
@@ -35,8 +35,20 @@ DESCRIPTION:On the School Board's official calendar (flaglerschools.com).\
 URL:https://go.boarddocs.com/fla/flcsd/Board.nsf/Public
 END:VEVENT
 BEGIN:VEVENT
+UID:bunpza-2026-12-08-1800@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261208T185931Z
+DTSTART;TZID=America/New_York:20261208T180000
+DURATION:PT2H
+SUMMARY:Bunnell Planning\, Zoning and Appeals Board — Regular meeting
+LOCATION:Board Chambers\, 2400 Commerce Pkwy\, Bunnell
+DESCRIPTION:Listed on the City of Bunnell calendar (bunnellcity.us).\nLeng
+ th is approximate (about two hours) unless the official source says other
+ wise.\nOfficial source: https://www.bunnellcity.us/1479/Agendas-Minutes
+URL:https://www.bunnellcity.us/1479/Agendas-Minutes
+END:VEVENT
+BEGIN:VEVENT
 UID:pdb-2026-12-08-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261208T105132Z
+DTSTAMP:20261208T185931Z
 DTSTART;TZID=America/New_York:20261208T180000
 DURATION:PT2H
 SUMMARY:Flagler County Planning and Development Board — Regular meeting
@@ -55,7 +67,7 @@ URL:https://www.flaglercounty.gov/Government/Boards-and-Committees/Plannin
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2026-12-08-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261208T105132Z
+DTSTAMP:20261208T185931Z
 DTSTART;TZID=America/New_York:20261208T090000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Workshop
@@ -67,7 +79,7 @@ URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:fb-2026-12-10-1730@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261208T105132Z
+DTSTAMP:20261208T185931Z
 DTSTART;TZID=America/New_York:20261210T173000
 DURATION:PT2H
 SUMMARY:Flagler Beach City Commission — Regular meeting
@@ -80,7 +92,7 @@ URL:https://flaglerbeach-fl.municodemeetings.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:county-2026-12-14-1700@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261208T105132Z
+DTSTAMP:20261208T185931Z
 DTSTART;TZID=America/New_York:20261214T170000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Regular meeting
@@ -93,7 +105,7 @@ URL:https://flaglercofl.portal.civicclerk.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sb-2026-12-14-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261208T105132Z
+DTSTAMP:20261208T185931Z
 DTSTART;TZID=America/New_York:20261214T180000
 DURATION:PT2H
 SUMMARY:Flagler County School Board — Regular meeting
@@ -106,7 +118,7 @@ URL:https://go.boarddocs.com/fla/flcsd/Board.nsf/Public
 END:VEVENT
 BEGIN:VEVENT
 UID:bun-2026-12-14-1900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261208T105132Z
+DTSTAMP:20261208T185931Z
 DTSTART;TZID=America/New_York:20261214T190000
 DURATION:PT2H
 SUMMARY:Bunnell City Commission — Regular meeting
@@ -119,7 +131,7 @@ URL:https://www.bunnellcity.us/1479/Agendas-Minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2026-12-15-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261208T105132Z
+DTSTAMP:20261208T185931Z
 DTSTART;TZID=America/New_York:20261215T090000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Business meeting
@@ -128,5 +140,49 @@ DESCRIPTION:Listed on the city's 2026 City Council meetings page.\nLength
  is approximate (about two hours) unless the official source says otherwis
  e.\nOfficial source: https://www.palmcoast.gov/agendas
 URL:https://www.palmcoast.gov/agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:sb-2027-01-11-1800@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261208T185931Z
+DTSTART;TZID=America/New_York:20270111T180000
+DURATION:PT2H
+SUMMARY:Flagler County School Board — Regular meeting
+LOCATION:1769 E. Moody Blvd.\, Bldg. 2\, Bunnell
+DESCRIPTION:On the district's School Board Meeting Dates document for 2026
+ -2027.\nLength is approximate (about two hours) unless the official sourc
+ e says otherwise.\nOfficial source: https://go.boarddocs.com/fla/flcsd/Bo
+ ard.nsf/Public
+URL:https://go.boarddocs.com/fla/flcsd/Board.nsf/Public
+END:VEVENT
+BEGIN:VEVENT
+UID:pdb-2027-01-12-1800@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261208T185931Z
+DTSTART;TZID=America/New_York:20270112T180000
+DURATION:PT2H
+SUMMARY:Flagler County Planning and Development Board — Regular meeting
+LOCATION:Board Chambers\, Government Services Bldg. 2\, 1769 E. Moody Blvd
+ .\, Bunnell
+DESCRIPTION:The board meets the second Tuesday of each month at 6 p.m.\, p
+ er the county's 2026-2027 TRC/Planning Board schedule. Agenda not yet pos
+ ted.\nExpected: this meeting is on the body's regular schedule and has no
+ t yet been confirmed on the official calendar.\nLength is approximate (ab
+ out two hours) unless the official source says otherwise.\nOfficial sourc
+ e: https://www.flaglercounty.gov/Government/Boards-and-Committees/Plannin
+ g-and-Development-Board/Planning-and-Development-Board-Documents
+URL:https://www.flaglercounty.gov/Government/Boards-and-Committees/Plannin
+ g-and-Development-Board/Planning-and-Development-Board-Documents
+END:VEVENT
+BEGIN:VEVENT
+UID:sb-2027-02-15-1800@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261208T185931Z
+DTSTART;TZID=America/New_York:20270215T180000
+DURATION:PT2H
+SUMMARY:Flagler County School Board — Regular meeting
+LOCATION:1769 E. Moody Blvd.\, Bldg. 2\, Bunnell
+DESCRIPTION:On the district's School Board Meeting Dates document for 2026
+ -2027 (a Monday).\nLength is approximate (about two hours) unless the off
+ icial source says otherwise.\nOfficial source: https://go.boarddocs.com/f
+ la/flcsd/Board.nsf/Public
+URL:https://go.boarddocs.com/fla/flcsd/Board.nsf/Public
 END:VEVENT
 END:VCALENDAR
