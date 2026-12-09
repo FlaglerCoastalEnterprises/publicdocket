@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "changes": [
   {
    "type": "new",
@@ -30,6 +30,216 @@
    "date": "2026-12-08",
    "time": "9:00 a.m.",
    "official_source": "https://www.palmcoast.gov/agendas"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-09",
+   "body": "Flagler County School Board",
+   "body_key": "sb",
+   "title": "Information workshop",
+   "date": "2027-02-23",
+   "time": "1:00 p.m.",
+   "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-09",
+   "body": "Flagler County School Board",
+   "body_key": "sb",
+   "title": "Regular meeting",
+   "date": "2027-02-23",
+   "time": "6:00 p.m.",
+   "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-09",
+   "body": "Flagler County School Board",
+   "body_key": "sb",
+   "title": "Agenda workshop",
+   "date": "2027-02-16",
+   "time": "3:00 p.m.",
+   "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-09",
+   "body": "Flagler County Planning and Development Board",
+   "body_key": "pdb",
+   "title": "Regular meeting",
+   "date": "2027-02-09",
+   "time": "6:00 p.m.",
+   "official_source": "https://www.flaglercounty.gov/Government/Boards-and-Committees/Planning-and-Development-Board/Planning-and-Development-Board-Documents"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-09",
+   "body": "Flagler County School Board",
+   "body_key": "sb",
+   "title": "Information workshop",
+   "date": "2027-01-26",
+   "time": "1:00 p.m.",
+   "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-09",
+   "body": "Flagler County School Board",
+   "body_key": "sb",
+   "title": "Regular meeting",
+   "date": "2027-01-26",
+   "time": "6:00 p.m.",
+   "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-09",
+   "body": "Bunnell City Commission",
+   "body_key": "bun",
+   "title": "Regular meeting",
+   "date": "2027-01-25",
+   "time": "7:00 p.m.",
+   "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-09",
+   "body": "Flagler County Board of County Commissioners",
+   "body_key": "county",
+   "title": "Workshop",
+   "date": "2027-01-25",
+   "time": "3:00 p.m.",
+   "official_source": "https://flaglercofl.portal.civicclerk.com/"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-09",
+   "body": "Palm Coast City Council",
+   "body_key": "pc",
+   "title": "Business meeting",
+   "date": "2027-01-19",
+   "time": "9:00 a.m.",
+   "official_source": "https://www.palmcoast.gov/agendas"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-09",
+   "body": "Flagler County School Board",
+   "body_key": "sb",
+   "title": "Agenda workshop",
+   "date": "2027-01-12",
+   "time": "3:00 p.m.",
+   "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-09",
+   "body": "Palm Coast City Council",
+   "body_key": "pc",
+   "title": "Workshop",
+   "date": "2027-01-12",
+   "time": "9:00 a.m.",
+   "official_source": "https://www.palmcoast.gov/agendas"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-09",
+   "body": "Bunnell City Commission",
+   "body_key": "bun",
+   "title": "Regular meeting",
+   "date": "2027-01-11",
+   "time": "7:00 p.m.",
+   "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-09",
+   "body": "Flagler County Board of County Commissioners",
+   "body_key": "county",
+   "title": "Regular meeting",
+   "date": "2027-01-11",
+   "time": "5:00 p.m.",
+   "official_source": "https://flaglercofl.portal.civicclerk.com/"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-09",
+   "body": "Palm Coast City Council",
+   "body_key": "pc",
+   "title": "Business meeting",
+   "date": "2027-01-05",
+   "time": "6:00 p.m.",
+   "official_source": "https://www.palmcoast.gov/agendas"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-09",
+   "body": "Bunnell City Commission",
+   "body_key": "bun",
+   "title": "Regular meeting",
+   "date": "2026-12-28",
+   "time": "7:00 p.m.",
+   "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-09",
+   "body": "Palm Coast City Council",
+   "body_key": "pc",
+   "title": "Joint City/County workshop",
+   "date": "2026-12-18",
+   "time": "4:00 p.m.",
+   "official_source": "https://www.palmcoast.gov/agendas"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-09",
+   "body": "Flagler County School Board",
+   "body_key": "sb",
+   "title": "Agenda workshop",
+   "date": "2026-12-08",
+   "time": "1:00 p.m.",
+   "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-09",
+   "body": "Flagler County School Board",
+   "body_key": "sb",
+   "title": "Regular meeting",
+   "date": "2026-12-08",
+   "time": "6:00 p.m.",
+   "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "type": "canceled",
+   "detected": "2026-12-09",
+   "body": "Flagler County School Board",
+   "body_key": "sb",
+   "title": "Regular meeting",
+   "date": "2027-02-15",
+   "time": "6:00 p.m.",
+   "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "type": "canceled",
+   "detected": "2026-12-09",
+   "body": "Flagler County School Board",
+   "body_key": "sb",
+   "title": "Regular meeting",
+   "date": "2027-01-11",
+   "time": "6:00 p.m.",
+   "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "type": "canceled",
+   "detected": "2026-12-09",
+   "body": "Flagler County School Board",
+   "body_key": "sb",
+   "title": "Regular meeting",
+   "date": "2026-12-14",
+   "time": "6:00 p.m.",
+   "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
   }
  ]
 }

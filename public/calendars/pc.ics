@@ -22,20 +22,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:pc-2026-12-08-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261208T185931Z
-DTSTART;TZID=America/New_York:20261208T090000
-DURATION:PT2H
-SUMMARY:Palm Coast City Council — Workshop
-LOCATION:City Hall\, 160 Lake Ave.\, Palm Coast
-DESCRIPTION:Listed on the city's 2026 City Council meetings page.\nLength 
- is approximate (about two hours) unless the official source says otherwis
- e.\nOfficial source: https://www.palmcoast.gov/agendas
-URL:https://www.palmcoast.gov/agendas
-END:VEVENT
-BEGIN:VEVENT
 UID:pc-2026-12-15-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261208T185931Z
+DTSTAMP:20261209T104944Z
 DTSTART;TZID=America/New_York:20261215T090000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Business meeting
@@ -43,6 +31,62 @@ LOCATION:City Hall\, 160 Lake Ave.\, Palm Coast
 DESCRIPTION:Listed on the city's 2026 City Council meetings page.\nLength 
  is approximate (about two hours) unless the official source says otherwis
  e.\nOfficial source: https://www.palmcoast.gov/agendas
+URL:https://www.palmcoast.gov/agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:pc-2026-12-18-1600@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261209T104944Z
+DTSTART;TZID=America/New_York:20261218T160000
+DURATION:PT2H
+SUMMARY:Palm Coast City Council — Joint City/County workshop
+LOCATION:City Hall\, 160 Lake Ave.\, Palm Coast
+DESCRIPTION:Joint workshop of the Palm Coast City Council and Flagler Coun
+ ty Commission\, listed on the city's 2026 City Council meetings page. Age
+ nda not yet posted.\nLength is approximate (about two hours) unless the o
+ fficial source says otherwise.\nOfficial source: https://www.palmcoast.go
+ v/agendas
+URL:https://www.palmcoast.gov/agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:pc-2027-01-05-1800@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261209T104944Z
+DTSTART;TZID=America/New_York:20270105T180000
+DURATION:PT2H
+SUMMARY:Palm Coast City Council — Business meeting
+LOCATION:City Hall\, 160 Lake Ave.\, Palm Coast
+DESCRIPTION:Listed on the city's 2027 City Council meetings page.\nLength 
+ is approximate (about two hours) unless the official source says otherwis
+ e.\nOfficial source: https://www.palmcoast.gov/agendas
+URL:https://www.palmcoast.gov/agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:pc-2027-01-12-0900@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261209T104944Z
+DTSTART;TZID=America/New_York:20270112T090000
+DURATION:PT2H
+SUMMARY:Palm Coast City Council — Workshop
+LOCATION:City Hall\, 160 Lake Ave.\, Palm Coast
+DESCRIPTION:The council's regular schedule is a 9 a.m. workshop on the sec
+ ond Tuesday\, per the city's meetings page. Not yet posted.\nExpected: th
+ is meeting is on the body's regular schedule and has not yet been confirm
+ ed on the official calendar.\nLength is approximate (about two hours) unl
+ ess the official source says otherwise.\nOfficial source: https://www.pal
+ mcoast.gov/agendas
+URL:https://www.palmcoast.gov/agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:pc-2027-01-19-0900@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261209T104944Z
+DTSTART;TZID=America/New_York:20270119T090000
+DURATION:PT2H
+SUMMARY:Palm Coast City Council — Business meeting
+LOCATION:City Hall\, 160 Lake Ave.\, Palm Coast
+DESCRIPTION:The council's regular schedule is a 9 a.m. business meeting on
+  the third Tuesday\, per the city's meetings page. Not yet posted.\nExpec
+ ted: this meeting is on the body's regular schedule and has not yet been 
+ confirmed on the official calendar.\nLength is approximate (about two hou
+ rs) unless the official source says otherwise.\nOfficial source: https://
+ www.palmcoast.gov/agendas
 URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 END:VCALENDAR

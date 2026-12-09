@@ -21,16 +21,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:bunpza-2026-12-08-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261208T185931Z
-DTSTART;TZID=America/New_York:20261208T180000
-DURATION:PT2H
-SUMMARY:Bunnell Planning\, Zoning and Appeals Board — Regular meeting
-LOCATION:Board Chambers\, 2400 Commerce Pkwy\, Bunnell
-DESCRIPTION:Listed on the City of Bunnell calendar (bunnellcity.us).\nLeng
- th is approximate (about two hours) unless the official source says other
- wise.\nOfficial source: https://www.bunnellcity.us/1479/Agendas-Minutes
-URL:https://www.bunnellcity.us/1479/Agendas-Minutes
-END:VEVENT
 END:VCALENDAR

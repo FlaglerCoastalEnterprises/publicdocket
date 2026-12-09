@@ -22,39 +22,35 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:pdb-2026-12-08-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261208T185931Z
-DTSTART;TZID=America/New_York:20261208T180000
-DURATION:PT2H
-SUMMARY:Flagler County Planning and Development Board — Regular meeting
-LOCATION:Board Chambers\, Government Services Bldg. 2\, 1769 E. Moody Blvd
- .\, Bunnell
-DESCRIPTION:The board meets the second Tuesday of each month at 6 p.m.\, p
- er the county's Planning & Zoning page. Not yet posted as a county event\
- ; check the board's documents page for the agenda.\nExpected: this meetin
- g is on the body's regular schedule and has not yet been confirmed on the
-  official calendar.\nLength is approximate (about two hours) unless the o
- fficial source says otherwise.\nOfficial source: https://www.flaglercount
- y.gov/Government/Boards-and-Committees/Planning-and-Development-Board/Pla
- nning-and-Development-Board-Documents
-URL:https://www.flaglercounty.gov/Government/Boards-and-Committees/Plannin
- g-and-Development-Board/Planning-and-Development-Board-Documents
-END:VEVENT
-BEGIN:VEVENT
 UID:pdb-2027-01-12-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261208T185931Z
+DTSTAMP:20261209T104944Z
 DTSTART;TZID=America/New_York:20270112T180000
 DURATION:PT2H
 SUMMARY:Flagler County Planning and Development Board — Regular meeting
 LOCATION:Board Chambers\, Government Services Bldg. 2\, 1769 E. Moody Blvd
  .\, Bunnell
-DESCRIPTION:The board meets the second Tuesday of each month at 6 p.m.\, p
- er the county's 2026-2027 TRC/Planning Board schedule. Agenda not yet pos
- ted.\nExpected: this meeting is on the body's regular schedule and has no
- t yet been confirmed on the official calendar.\nLength is approximate (ab
- out two hours) unless the official source says otherwise.\nOfficial sourc
- e: https://www.flaglercounty.gov/Government/Boards-and-Committees/Plannin
+DESCRIPTION:Listed on the county's CivicClerk meeting calendar and its 202
+ 6-2027 TRC/Planning Board schedule. Agenda not yet posted.\nLength is app
+ roximate (about two hours) unless the official source says otherwise.\nOf
+ ficial source: https://www.flaglercounty.gov/Government/Boards-and-Commit
+ tees/Planning-and-Development-Board/Planning-and-Development-Board-Docume
+ nts
+URL:https://www.flaglercounty.gov/Government/Boards-and-Committees/Plannin
  g-and-Development-Board/Planning-and-Development-Board-Documents
+END:VEVENT
+BEGIN:VEVENT
+UID:pdb-2027-02-09-1800@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261209T104944Z
+DTSTART;TZID=America/New_York:20270209T180000
+DURATION:PT2H
+SUMMARY:Flagler County Planning and Development Board — Regular meeting
+LOCATION:Board Chambers\, Government Services Bldg. 2\, 1769 E. Moody Blvd
+ .\, Bunnell
+DESCRIPTION:Listed on the county's CivicClerk meeting calendar.\nLength is
+  approximate (about two hours) unless the official source says otherwise.
+ \nOfficial source: https://www.flaglercounty.gov/Government/Boards-and-Co
+ mmittees/Planning-and-Development-Board/Planning-and-Development-Board-Do
+ cuments
 URL:https://www.flaglercounty.gov/Government/Boards-and-Committees/Plannin
  g-and-Development-Board/Planning-and-Development-Board-Documents
 END:VEVENT
