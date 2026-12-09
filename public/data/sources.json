@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -60,12 +60,13 @@
    "tier_label": "Official record",
    "covers": "Board of County Commissioners meetings",
    "watch": "New agendas, minutes, votes",
-   "verified": "2026-12-06",
+   "verified": "2026-12-08",
    "meetings_url": "https://www.flaglercounty.gov/Government/Board-of-County-Commissioners/Meetings-Agendas-Summaries",
    "agenda_url": "https://flaglercofl.portal.civicclerk.com/",
    "platform": "CivicClerk",
    "bot_access": "blocked",
-   "note": "The portal is a JavaScript app, but its public API answered on 2026-12-06: https://flaglercofl.api.civicclerk.com/v1/Events lists meetings and agenda files."
+   "note": "The portal is a JavaScript app, but its public API answered on 2026-12-08: https://flaglercofl.api.civicclerk.com/v1/Events lists meetings, agenda files and video. Individual file downloads did not fetch for an automated reader.",
+   "publicdocket_body": "county"
   },
   {
    "name": "Flagler County Clerk of Court and Comptroller",
@@ -147,7 +148,8 @@
    "watch": "New agendas and votes",
    "verified": "2026-12-06",
    "platform": "BoardDocs",
-   "bot_access": "blocked"
+   "bot_access": "blocked",
+   "publicdocket_body": "sb"
   },
   {
    "name": "City of Palm Coast agendas",
@@ -160,7 +162,8 @@
    "watch": "New agendas, minutes",
    "verified": "2026-12-05",
    "meetings_url": "https://www.palmcoast.gov/agendas/meetings/city-council/2026",
-   "bot_access": "open"
+   "bot_access": "open",
+   "publicdocket_body": "pc"
   },
   {
    "name": "City of Palm Coast",
@@ -182,7 +185,8 @@
    "tier_label": "Official record",
    "covers": "City Commission meetings",
    "watch": "New agendas, minutes",
-   "verified": "2026-12-05"
+   "verified": "2026-12-05",
+   "publicdocket_body": "bun"
   },
   {
    "name": "City of Flagler Beach",
@@ -209,7 +213,8 @@
    "watch": "New agendas, minutes",
    "verified": "2026-12-06",
    "note": "As of Dec 2026 the city calendar links commission agendas to flaglerbeachfl.portal.civicclerk.com; this Municode portal may hold older meetings.",
-   "bot_access": "blocked"
+   "bot_access": "blocked",
+   "publicdocket_body": "fb"
   },
   {
    "name": "Town of Beverly Beach",
@@ -590,7 +595,7 @@
    "tier_label": "Official record",
    "covers": "City Council and news",
    "watch": "Regional reach",
-   "verified": "2026-11-26"
+   "verified": "2026-12-08"
   },
   {
    "name": "Orlando Sentinel",
@@ -601,7 +606,8 @@
    "tier_label": "Established newsroom",
    "covers": "Central Florida daily newspaper",
    "watch": "State and regional leads",
-   "verified": "2026-11-26"
+   "verified": "2026-11-26",
+   "note": "Automated fetch blocked by the site on 2026-12-08; the newsroom is real, so check by hand."
   },
   {
    "name": "City of Tampa",
@@ -612,7 +618,7 @@
    "tier_label": "Official record",
    "covers": "City Council and news",
    "watch": "Statewide trends",
-   "verified": "2026-11-26"
+   "verified": "2026-12-08"
   },
   {
    "name": "Tampa Bay Times",
@@ -623,7 +629,7 @@
    "tier_label": "Established newsroom",
    "covers": "Florida daily with statewide coverage",
    "watch": "State government leads",
-   "verified": "2026-11-26"
+   "verified": "2026-12-08"
   },
   {
    "name": "WUSF Public Media",
@@ -634,7 +640,7 @@
    "tier_label": "Established newsroom",
    "covers": "Public radio news, statewide reporting",
    "watch": "State leads",
-   "verified": "2026-11-26"
+   "verified": "2026-12-08"
   },
   {
    "name": "Miami-Dade County",
@@ -645,7 +651,8 @@
    "tier_label": "Official record",
    "covers": "County Commission and news",
    "watch": "Statewide trends",
-   "verified": "2026-11-26"
+   "verified": "2026-11-26",
+   "note": "Automated fetch refused on 2026-12-08; check by hand."
   },
   {
    "name": "City of Miami",
@@ -656,7 +663,7 @@
    "tier_label": "Official record",
    "covers": "City Commission meetings",
    "watch": "Statewide trends",
-   "verified": "2026-11-26"
+   "verified": "2026-12-08"
   },
   {
    "name": "Miami Herald",
@@ -667,7 +674,8 @@
    "tier_label": "Established newsroom",
    "covers": "Florida daily with statewide coverage",
    "watch": "State government leads",
-   "verified": "2026-11-26"
+   "verified": "2026-11-26",
+   "note": "Automated fetch blocked by the site on 2026-12-08; the newsroom is real, so check by hand."
   },
   {
    "name": "WLRN Public Media",
@@ -700,7 +708,7 @@
    "tier_label": "Official record",
    "covers": "Bills, votes, Florida Statutes",
    "watch": "Bills affecting local governments",
-   "verified": "2026-11-26"
+   "verified": "2026-12-08"
   },
   {
    "name": "Florida House of Representatives",
@@ -711,7 +719,8 @@
    "tier_label": "Official record",
    "covers": "Bills, votes, appropriations",
    "watch": "Local projects in the budget",
-   "verified": "2026-11-26"
+   "verified": "2026-12-08",
+   "note": "myfloridahouse.gov now redirects to https://www.flhouse.gov (checked 2026-12-08)."
   },
   {
    "name": "Florida Division of Elections",
@@ -1265,6 +1274,31 @@
    "covers": "Public health notices, advisories, clinics and county health data",
    "watch": "Health advisories (water, mosquito-borne illness, beach water quality) and news at https://flagler.floridahealth.gov/news/",
    "verified": "2026-12-07"
+  },
+  {
+   "name": "East Flagler Mosquito Control District",
+   "url": "https://flaglermosquito.gov",
+   "region": "flagler",
+   "area": "Flagler County",
+   "tier": 1,
+   "tier_label": "Official record",
+   "covers": "Mosquito control special district (Palm Coast, Bunnell, barrier island): spraying, treatments, budget",
+   "watch": "Treatment notices, aerial spraying, board meetings, annual reports",
+   "verified": "2026-12-08",
+   "meetings_url": "https://flaglermosquito.gov/about/meeting-information/",
+   "bot_access": "open"
+  },
+  {
+   "name": "The Florida Trib",
+   "url": "https://floridatrib.org",
+   "region": "state",
+   "area": "Florida",
+   "tier": 3,
+   "tier_label": "Established newsroom",
+   "covers": "Nonprofit statewide newsroom: state government, accountability and investigative reporting",
+   "watch": "State government and property-tax (Amendment 3) coverage",
+   "verified": "2026-12-08",
+   "note": "Named editors (Executive Editor Nate Monroe) and a published corrections policy. We use reported facts only."
   }
  ],
  "perspectives": "We read newsrooms from across the political spectrum. A fact is a fact wherever it is reported; opinion is never published as fact, and every lead is confirmed against the official record.",
