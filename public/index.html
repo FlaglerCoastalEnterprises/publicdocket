@@ -129,6 +129,18 @@ button,input{font:inherit;color:inherit}
 .ratecard{border-collapse:collapse;width:100%;font-size:15px}
 .ratecard td,.ratecard th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
 .ratecard th{font-size:12.5px;color:var(--muted);font-weight:400}
+/* Sponsor ratecard on phones (DQ-20): the three-column table becomes
+   stacked package cards — name, what is included, then the price —
+   so nothing renders in skinny wrapped columns. */
+@media (max-width:640px){
+.ratecard,.ratecard tbody,.ratecard tr,.ratecard td{display:block;width:auto}
+.ratecard tr:first-child{display:none}
+.ratecard tr{border:1px solid var(--line);background:var(--card);padding:14px 16px;margin:0 0 12px}
+.ratecard td{border-bottom:none;padding:0}
+.ratecard td:first-child{font-size:18px;margin-bottom:4px}
+.ratecard td:last-child{font-size:20px;font-weight:700;margin-top:8px}
+.info{scroll-margin-top:12px}
+}
 .biglogo{max-width:300px;background:#fff;border-radius:0;padding:10px}
 .pillbtn{background:var(--bg);border:1px solid var(--line);border-radius:0;padding:6px 12px;cursor:pointer;font-size:13px;white-space:nowrap}
 .pillbtn:hover{background:var(--soft)}
