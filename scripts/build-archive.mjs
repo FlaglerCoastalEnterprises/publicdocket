@@ -65,7 +65,9 @@ const meetings = [...meets.values()].map(m => ({
   first_seen: m.first_seen, last_seen: m.last_seen, area: AREA(m.body_key),
   id: `${m.body_key}-${m.date}-${hhmm(m.time)}`,
   // After the meeting: one neutral sentence and the official minutes link (both "" until known).
-  outcome: m.outcome || "", minutes_url: m.minutes_url || ""
+  outcome: m.outcome || "", minutes_url: m.minutes_url || "",
+  // Meeting place as listed for this meeting ("" = the body's usual location in bodies.json).
+  place: m.place || ""
 })).sort((a, b) => a.date < b.date ? 1 : a.date > b.date ? -1 : a.body.localeCompare(b.body));
 const documents = [...docs.entries()].map(([k, d]) => ({
   date: d.date, body: B(d.body_key).name, body_key: d.body_key, title: d.title, url: d.url, summary: d.summary,

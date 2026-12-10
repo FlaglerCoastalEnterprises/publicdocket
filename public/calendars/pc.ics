@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pc-2026-12-15-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104848Z
+DTSTAMP:20261210T104905Z
 DTSTART;TZID=America/New_York:20261215T090000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Business meeting
@@ -35,11 +35,12 @@ URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2026-12-18-1600@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104848Z
+DTSTAMP:20261210T104905Z
 DTSTART;TZID=America/New_York:20261218T160000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Joint City/County workshop
-LOCATION:City Hall\, 160 Lake Ave.\, Palm Coast
+LOCATION:Board Chambers\, Government Services Complex Bldg. 2\, 1769 E. Mo
+ ody Blvd.\, Bunnell
 DESCRIPTION:Joint workshop of the Palm Coast City Council and Flagler Coun
  ty Commission on animal control and other topics\, per the official publi
  c notice posted Dec. 10 on the city's agenda page. Location corrected Dec
@@ -51,11 +52,11 @@ URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2027-01-05-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104848Z
+DTSTAMP:20261210T104905Z
 DTSTART;TZID=America/New_York:20270105T180000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Business meeting
-LOCATION:City Hall\, 160 Lake Ave.\, Palm Coast
+LOCATION:City Hall
 DESCRIPTION:Listed on the city's 2027 City Council meetings page.\nLength 
  is approximate (about two hours) unless the official source says otherwis
  e.\nOfficial source: https://www.palmcoast.gov/agendas
@@ -63,11 +64,11 @@ URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2027-01-12-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104848Z
+DTSTAMP:20261210T104905Z
 DTSTART;TZID=America/New_York:20270112T090000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Workshop
-LOCATION:City Hall\, 160 Lake Ave.\, Palm Coast
+LOCATION:City Hall
 DESCRIPTION:The council's regular schedule is a 9 a.m. workshop on the sec
  ond Tuesday\, per the city's meetings page. Not yet posted.\nExpected: th
  is meeting is on the body's regular schedule and has not yet been confirm
@@ -78,11 +79,11 @@ URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2027-01-19-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104848Z
+DTSTAMP:20261210T104905Z
 DTSTART;TZID=America/New_York:20270119T090000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Business meeting
-LOCATION:City Hall\, 160 Lake Ave.\, Palm Coast
+LOCATION:City Hall
 DESCRIPTION:The council's regular schedule is a 9 a.m. business meeting on
   the third Tuesday\, per the city's meetings page. Not yet posted.\nExpec
  ted: this meeting is on the body's regular schedule and has not yet been 

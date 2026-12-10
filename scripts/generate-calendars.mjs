@@ -97,7 +97,8 @@ function eventFor(r) {
     "DURATION:PT2H",
     fold(`SUMMARY:${esc(`${r.body} — ${r.title}`)}`),
   ];
-  if (body && body.location) lines.push(fold(`LOCATION:${esc(body.location)}`));
+  const where = r.place || (body && body.location);
+  if (where) lines.push(fold(`LOCATION:${esc(where)}`));
   lines.push(fold(`DESCRIPTION:${esc(desc.join("\n"))}`));
   lines.push(fold(`URL:${r.official_source}`));
   lines.push("END:VEVENT");

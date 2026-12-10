@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:fb-2026-12-10-1730@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104848Z
+DTSTAMP:20261210T104905Z
 DTSTART;TZID=America/New_York:20261210T173000
 DURATION:PT2H
 SUMMARY:Flagler Beach City Commission — Regular meeting
@@ -36,7 +36,7 @@ URL:https://flaglerbeach-fl.municodemeetings.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:fb-2027-01-14-1730@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104848Z
+DTSTAMP:20261210T104905Z
 DTSTART;TZID=America/New_York:20270114T173000
 DURATION:PT2H
 SUMMARY:Flagler Beach City Commission — Regular meeting
@@ -49,7 +49,7 @@ URL:https://flaglerbeach-fl.municodemeetings.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:fb-2027-01-28-1730@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104848Z
+DTSTAMP:20261210T104905Z
 DTSTART;TZID=America/New_York:20270128T173000
 DURATION:PT2H
 SUMMARY:Flagler Beach City Commission — Regular meeting
@@ -62,7 +62,7 @@ URL:https://flaglerbeach-fl.municodemeetings.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:fb-2027-02-11-1730@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104848Z
+DTSTAMP:20261210T104905Z
 DTSTART;TZID=America/New_York:20270211T173000
 DURATION:PT2H
 SUMMARY:Flagler Beach City Commission — Regular meeting
