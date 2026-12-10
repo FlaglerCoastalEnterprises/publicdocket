@@ -295,6 +295,138 @@ button{min-height:48px}
 .lbl,.tag,.sponcard .lbl{text-transform:uppercase;letter-spacing:.08em}
 .heads h2,.spons h2,.sponcard .lbl,.hl .dd b{color:var(--navy)}
 </style>
+
+<style id="pd-polish-css">
+/* ===== PublicDocket polish pass (Dec 10, 2026) — OTR family treatment ===== */
+:root{--gold:#C9A227;--gold-deep:#8A6D1F;--cream:#FAF9F6;--warn:#8A6D1F;--hl:rgba(201,162,39,.28)}
+body{font-size:17px}
+.ico{flex:none;vertical-align:-3px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+button:active,a:active{background-color:#F3EFE3}
+::placeholder{color:#4A5568;opacity:1}
+
+/* one header, gold rule */
+.homebar{border-bottom:3px solid var(--gold);padding-block:12px}
+.pub img{height:30px;background:transparent;padding:0;mix-blend-mode:multiply}
+.top{border-bottom:3px solid var(--gold);padding-block:14px 12px}
+.pillbtn{display:inline-flex;align-items:center;gap:7px;min-height:48px;border-radius:999px;padding:0 16px;font-size:15px;font-weight:600;color:var(--navy);background:var(--cream)}
+.pillbtn .ico{color:var(--gold-deep)}
+
+/* search pill instrument */
+.box{border-radius:999px;height:58px;padding:0 8px 0 20px;gap:12px;border:1.5px solid var(--line);background:#fff}
+.box .ico{color:var(--muted)}
+.box:hover{border-color:#C9CFD8}
+.box:focus-within{border-color:transparent;box-shadow:0 0 0 2px var(--gold)}
+.box input{font-size:17px}
+.box .clear{flex:none;width:44px;height:44px;border:0;border-radius:50%;background:#EEF0F3;color:var(--navy);display:grid;place-items:center;cursor:pointer;padding:0}
+.box .clear:hover{background:#E2E6EC}
+.top form .box{height:54px}
+.btns button{height:54px;border-radius:999px;padding:0 28px;font-size:16px}
+.btns button[type=submit]{background:var(--navy)}
+.btns button#nextbtn{background:#fff;border:1.5px solid var(--navy);color:var(--navy)}
+
+/* try chips */
+.tryline{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;font-size:14px}
+.tryline a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;margin:0;border:1px solid var(--line);border-radius:999px;background:var(--cream);color:var(--navy);font-weight:600;white-space:nowrap}
+.tryline a:hover{border-color:var(--gold);text-decoration:none}
+
+/* coming up cards */
+.hlist{border-radius:16px;border-color:var(--line)}
+.hl{grid-template-columns:56px minmax(0,1fr) 24px;background:var(--cream);padding:16px 14px 16px 18px;min-height:48px}
+.hl:hover{background:#F3EFE3}
+.hl .dd{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 0}
+.hl .dd b{color:var(--navy)}
+.hl .src{font-size:13.5px}
+.hl .tag{color:var(--gold-deep);font-size:13px}
+.hl .meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:14px;font-weight:600;color:var(--navy)}
+.hl .meta .ico{color:var(--gold-deep)}
+.hl .why{font-size:14.5px}
+.hl .chev{color:var(--gold-deep);display:grid;place-items:center}
+.heads h2,.spons h2,.recs h2{font-size:13.5px;color:var(--gold-deep)}
+
+/* records tiles */
+.rgrid a{border-radius:16px;padding:16px;min-height:48px}
+.rgrid b{display:flex;align-items:center;gap:8px;font-size:16px}
+.rgrid b .ico{color:var(--gold-deep)}
+.rgrid span{font-size:13.5px}
+.rgrid span .ico{color:var(--gold-deep)}
+
+/* digest + sponsor frame */
+.signup{border-radius:16px;border:1.5px solid var(--gold);background:var(--cream);padding:22px}
+.signup p{font-size:15.5px}
+.su .go{min-height:54px;border-radius:999px;padding:0 26px}
+.su input[type=email],.su input[type=text],.su label input,.su label select,.su label textarea{border-radius:12px;min-height:48px}
+.slot,.sponcard{border:1.5px solid var(--gold);border-radius:16px;background:var(--cream)}
+.slot .ico{vertical-align:-3px;color:var(--gold-deep)}
+.sponcard .lbl{color:var(--gold-deep)}
+.sponcard button{min-height:48px;border-radius:999px;padding:0 20px;font-weight:700}
+
+/* results */
+.tabs button{min-height:48px;display:inline-flex;align-items:center;gap:7px;font-size:15.5px}
+.stats{font-size:14px}
+.crumb{font-size:13.5px}
+.crumb .site span{display:flex;align-items:center;gap:4px}
+.crumb .site span .ico{color:var(--gold-deep)}
+.fav{border-radius:8px;background:var(--navy);border-color:var(--navy);color:#E3C565;width:30px;height:30px}
+.snip{font-size:16px}
+.snip mark,.res h3 mark{background:var(--hl);font-weight:inherit;border-radius:3px;padding:0 2px}
+.status{display:inline-flex;align-items:center;gap:6px;width:fit-content;min-height:32px;padding:4px 12px;border-radius:999px;background:var(--cream);border:1px solid #E7DCC0;color:var(--gold-deep);font-size:13.5px;font-weight:700}
+.status.past{background:#EEF0F3;border-color:var(--line);color:var(--muted)}
+.status.warn{background:#FBF3DC;border-color:var(--gold);color:var(--gold-deep)}
+.acts{gap:8px;align-items:center}
+.act{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:14.5px;font-weight:600;color:var(--navy)}
+.act:hover{background:var(--cream);text-decoration:none}
+.act[aria-pressed="true"]{border-color:var(--gold);background:#FBF3DC;color:var(--gold-deep)}
+.calmenu a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;font-size:14.5px;font-weight:600;color:var(--navy);background:var(--cream)}
+.chip{min-height:0}
+
+/* body panel */
+.panel{border-radius:16px;padding:20px}
+@media (min-width:900px){.panel{position:sticky;top:16px;background:#fff}}
+.panel .next{display:flex;gap:10px;align-items:flex-start;background:var(--cream);border-radius:12px;padding:14px}
+.panel .next>.ico{color:var(--gold-deep);margin-top:2px}
+.panelbtn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;justify-self:start}
+.panelbtn:hover{text-decoration:none;background:#103A66}
+.panelbtn .ico{color:#E3C565}
+
+/* logos: sharp, knocked out */
+.biglogo{width:190px;height:auto;max-width:100%;background:transparent;padding:0;mix-blend-mode:multiply}
+.pubfoot img{height:36px;background:transparent;padding:0;mix-blend-mode:multiply}
+.mark img{background:transparent;padding:0;mix-blend-mode:multiply}
+
+/* footer: one treatment, gold rule, cream, 44px rows */
+.foot{background:var(--cream);border-top:3px solid var(--gold);font-size:14.5px}
+.foot a{display:inline-flex;align-items:center;gap:5px;min-height:44px;color:var(--navy);font-weight:600}
+.foot a .ico{color:var(--gold-deep)}
+.foot .row2{align-items:center}
+
+/* sheet + toast + misc comfort */
+.sheet{border-radius:16px}
+.sheetbtns button{min-height:48px;border-radius:999px;padding:0 22px}
+.sheet select,.sheet input{border-radius:12px;min-height:48px}
+.toast{border-radius:999px;background:var(--navy);color:#fff;z-index:60}
+.scrim{z-index:50}
+.copy button{min-height:44px;border-radius:999px;padding:0 18px;font-weight:600}
+.cov{border-radius:16px;background:var(--cream)}
+
+/* bottom tab bar (phone shell) */
+.tabbar{display:none}
+@media (max-width:899px){
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+  .tabs{display:none}
+  .savedbtn{display:none}
+  .tabbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:40;
+    background:var(--navy);border-top:2px solid var(--gold);padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px))}
+  .tabbar button{background:none;border:0;color:#B9C9E2;cursor:pointer;padding:0;min-height:56px;display:grid;place-items:center;font-size:12.5px;font-weight:600}
+  .tabbar .tpill{display:grid;justify-items:center;gap:2px;padding:6px 14px;border-radius:999px;line-height:1.15}
+  .tabbar button[aria-current="page"]{color:#fff}
+  .tabbar button[aria-current="page"] .tpill{background:rgba(201,162,39,.22);box-shadow:inset 0 0 0 1.5px var(--gold)}
+  .tabbar button[aria-current="page"] .ico{color:#E3C565}
+  .toast{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+  .home-main{padding-block:28px 44px;gap:22px}
+  .layout{padding-bottom:32px}
+}
+</style>
 </head>
 <body>
 
@@ -303,8 +435,8 @@ button{min-height:48px}
   <div class="homebar gut">
     <button type="button" class="pub" data-info="about" aria-label="About the publisher"><img src="/logo-mark.png" width="160" height="108" alt="PublicDocket logo"><span>by Flagler Coastal Enterprises</span></button>
     <div class="right">
-      <button type="button" class="pillbtn locbtn"><span class="locname">Flagler County, FL</span> ▾</button>
-      <button type="button" class="pillbtn savedbtn"><span aria-hidden="true">★</span> Saved <span class="savedn">0</span></button>
+      <button type="button" class="pillbtn locbtn"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><span class="locname">Flagler County, FL</span><svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      <button type="button" class="pillbtn savedbtn"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 9.7l5.4-.8z"/></svg> Saved <span class="savedn">0</span></button>
     </div>
   </div>
   <main class="home-main gut">
@@ -313,8 +445,9 @@ button{min-height:48px}
     <div class="cov" hidden></div>
     <form id="f1" role="search">
       <div class="box">
-        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 14 15.5l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"/></svg>
-        <input id="q1" type="search" enterkeyhint="search" aria-label="Search Flagler County public records" autocomplete="off" placeholder="Search meetings, agendas and notices">
+        <svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        <input id="q1" type="search" enterkeyhint="search" aria-label="Search Flagler County public records" autocomplete="off" placeholder="Search meetings & agendas…">
+        <button type="button" class="clear" id="clr1" aria-label="Clear search" hidden><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
       </div>
       <div class="btns">
         <button type="submit">Search records</button>
@@ -331,14 +464,14 @@ button{min-height:48px}
       <h2 id="rh">Public records, courts &amp; body cam</h2>
       <p>Florida's public records law lets anyone ask for government records, including police body camera video, with some exceptions. Here's where to ask.</p>
       <div class="rgrid">
-        <a href="?q=sheriff%20records" data-q="sheriff records"><b>Sheriff's Office</b><span>Reports, 911 audio, body cam</span></a>
-        <a href="?q=Flagler%20Beach%20police%20records" data-q="Flagler Beach police records"><b>Flagler Beach Police</b><span>Reports and video</span></a>
-        <a href="?q=county%20public%20records" data-q="county public records"><b>Flagler County</b><span>County Commission &amp; departments</span></a>
-        <a href="?q=Palm%20Coast%20public%20records" data-q="Palm Coast public records"><b>Palm Coast</b><span>City Clerk &amp; permit search</span></a>
-        <a href="?q=school%20public%20records" data-q="school public records"><b>Flagler Schools</b><span>District records</span></a>
-        <a href="?q=body%20camera%20law" data-q="body camera law"><b>Body cam rules</b><span>What Florida law allows</span></a>
-        <a class="wide" href="https://flaglerclerk.gov/docket/" target="_blank" rel="noopener"><b>Today's court docket</b><span>Live list of today's hearings at the courthouse in Bunnell, from the Clerk of Court</span></a>
-        <a class="wide" href="?q=released%20videos" data-q="released videos"><b>Watch released body cam videos</b><span>Videos the Sheriff's Office has published itself, on its own pages</span></a>
+        <a href="?q=sheriff%20records" data-q="sheriff records"><b><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>Sheriff's Office</b><span>Reports, 911 audio, body cam</span></a>
+        <a href="?q=Flagler%20Beach%20police%20records" data-q="Flagler Beach police records"><b><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>Flagler Beach Police</b><span>Reports and video</span></a>
+        <a href="?q=county%20public%20records" data-q="county public records"><b><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>Flagler County</b><span>County Commission &amp; departments</span></a>
+        <a href="?q=Palm%20Coast%20public%20records" data-q="Palm Coast public records"><b><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>Palm Coast</b><span>City Clerk &amp; permit search</span></a>
+        <a href="?q=school%20public%20records" data-q="school public records"><b><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>Flagler Schools</b><span>District records</span></a>
+        <a href="?q=body%20camera%20law" data-q="body camera law"><b><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>Body cam rules</b><span>What Florida law allows</span></a>
+        <a class="wide" href="https://flaglerclerk.gov/docket/" target="_blank" rel="noopener"><b><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>Today's court docket</b><span>Live list of today's hearings at the courthouse in Bunnell, from the Clerk of Court <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5h5v5M19 5l-7 7M18 13v6H6V7h6"/></svg></span></a>
+        <a class="wide" href="?q=released%20videos" data-q="released videos"><b><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>Watch released body cam videos</b><span>Videos the Sheriff's Office has published itself, on its own pages</span></a>
       </div>
     </section>
     <section class="signup" aria-labelledby="suh">
@@ -350,14 +483,14 @@ button{min-height:48px}
     <section class="spons" aria-labelledby="sh">
       <h2 id="sh">Local sponsors</h2>
       <div class="sgrid">
-        <button type="button" class="slot one" data-info="sponsor"><b>Founding sponsor spots are open</b><span>Sponsor the Flagler Coastal Enterprises Sunday newsletter and this site. See rates and how to apply →</span></button>
+        <button type="button" class="slot one" data-info="sponsor"><b>Founding sponsor spots are open</b><span>Sponsor the Flagler Coastal Enterprises Sunday newsletter and this site. See rates and how to apply <svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg></span></button>
       </div>
     </section>
   </main>
   <footer class="foot">
     <div class="row1 gut pubfoot"><img src="/logo-mark.png" width="160" height="108" alt=""><span>Published by Flagler Coastal Enterprises LLC · Palm Coast, Florida · Searching Flagler County's government bodies + public records contacts</span></div>
     <div class="row2 gut">
-      <div><a href="#" data-info="about">About</a><a href="https://on-the-record.coastalenterprises386.workers.dev/">On The Record</a><a href="/subscribe/">Weekly digest</a><a href="/archive/">Archive</a><a href="https://x.com/FCEpublicdocket" rel="noopener me">Follow on X</a><a href="#" data-info="sponsor">Advertise</a><a href="#" data-info="corrections">Corrections</a><a href="#" data-info="terms">Terms</a></div>
+      <div><a href="#" data-info="about">About</a><a href="https://on-the-record.coastalenterprises386.workers.dev/">On The Record <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5h5v5M19 5l-7 7M18 13v6H6V7h6"/></svg></a><a href="/subscribe/">Weekly digest</a><a href="/archive/">Archive</a><a href="https://x.com/FCEpublicdocket" rel="noopener me">Follow on X <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5h5v5M19 5l-7 7M18 13v6H6V7h6"/></svg></a><a href="#" data-info="sponsor">Advertise</a><a href="#" data-info="corrections">Corrections</a><a href="#" data-info="terms">Terms</a></div>
       <div><span>Updated <time datetime="2026-12-10">Dec 10, 2026</time></span><a href="#" data-info="sources">Sources</a></div>
     </div>
   </footer>
@@ -368,21 +501,21 @@ button{min-height:48px}
     <button class="logo" id="homebtn" aria-label="PublicDocket home">Public<span>Docket</span></button>
     <form id="f2" role="search">
       <div class="box">
-        <input id="q2" type="search" enterkeyhint="search" aria-label="Search Flagler County public records" autocomplete="off" placeholder="Search meetings, agendas and notices">
-        <button type="button" class="clear" id="clr" aria-label="Clear search">×</button>
-        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 14 15.5l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"/></svg>
+        <svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        <input id="q2" type="search" enterkeyhint="search" aria-label="Search Flagler County public records" autocomplete="off" placeholder="Search meetings & agendas…">
+        <button type="button" class="clear" id="clr" aria-label="Clear search" hidden><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
       </div>
     </form>
     <div class="topbtns">
-      <button type="button" class="pillbtn locbtn"><span class="locname">Flagler County, FL</span> ▾</button>
-      <button type="button" class="pillbtn savedbtn" aria-label="Saved items"><span aria-hidden="true">★</span> <span class="savedn">0</span></button>
+      <button type="button" class="pillbtn locbtn"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><span class="locname">Flagler County, FL</span><svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      <button type="button" class="pillbtn savedbtn" aria-label="Saved items"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 9.7l5.4-.8z"/></svg> <span class="savedn">0</span></button>
     </div>
   </div>
   <div class="tabs gut" role="tablist"><div class="tabs-inner" style="display:flex;gap:4px">
     <button role="tab" data-t="all" aria-selected="true">All</button>
     <button role="tab" data-t="meeting" aria-selected="false">Meetings</button>
     <button role="tab" data-t="doc" aria-selected="false">Agendas &amp; notices</button>
-    <button role="tab" data-t="saved" aria-selected="false">★ Saved</button>
+    <button role="tab" data-t="saved" aria-selected="false"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 9.7l5.4-.8z"/></svg> Saved</button>
   </div></div>
   <div class="gut"><div class="tabs-inner"><div class="cov" hidden></div></div><div class="stats" id="stats"></div></div>
   <div class="layout gut">
@@ -393,8 +526,9 @@ button{min-height:48px}
     </div>
   </div>
   <footer class="foot">
+    <div class="row1 gut pubfoot"><img src="/logo-mark.png" width="160" height="108" alt=""><span>Published by Flagler Coastal Enterprises LLC · Palm Coast, Florida · Searching Flagler County's government bodies + public records contacts</span></div>
     <div class="row2 gut">
-      <div><a href="#" data-info="about">About</a><a href="/subscribe/">Weekly digest</a><a href="/archive/">Archive</a><a href="https://x.com/FCEpublicdocket" rel="noopener me">Follow on X</a><a href="#" data-info="sponsor">Advertise</a><a href="#" data-info="corrections">Corrections</a><a href="#" data-info="terms">Terms</a><a href="#" data-info="sources">Sources</a><a href="https://on-the-record.coastalenterprises386.workers.dev/">Stories behind these meetings: On The Record</a></div>
+      <div><a href="#" data-info="about">About</a><a href="/subscribe/">Weekly digest</a><a href="/archive/">Archive</a><a href="https://x.com/FCEpublicdocket" rel="noopener me">Follow on X <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5h5v5M19 5l-7 7M18 13v6H6V7h6"/></svg></a><a href="#" data-info="sponsor">Advertise</a><a href="#" data-info="corrections">Corrections</a><a href="#" data-info="terms">Terms</a><a href="#" data-info="sources">Sources</a><a href="https://on-the-record.coastalenterprises386.workers.dev/">Stories behind these meetings: On The Record <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5h5v5M19 5l-7 7M18 13v6H6V7h6"/></svg></a></div>
       <span>PublicDocket is an independent index. The linked government sites are the official record.</span>
     </div>
   </footer>
@@ -413,6 +547,13 @@ button{min-height:48px}
   </div>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<nav class="tabbar" aria-label="PublicDocket">
+  <button type="button" data-nav="home" aria-current="page"><span class="tpill"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h12V9.5"/></svg><span>Home</span></span></button>
+  <button type="button" data-nav="meeting"><span class="tpill"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M4 10h16M8 4v4M16 4v4"/></svg><span>Meetings</span></span></button>
+  <button type="button" data-nav="doc"><span class="tpill"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg><span>Agendas</span></span></button>
+  <button type="button" data-nav="saved"><span class="tpill"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 9.7l5.4-.8z"/></svg><span>Saved</span></span></button>
+</nav>
+
 
 <script>
 const BODY={
@@ -579,6 +720,19 @@ DOCS.forEach(x=>{const B=BODY[x.b];RECS.push({t:"doc",b:x.b,date:x.date,title:x.
 
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ICO=(p,s=18,f="none")=>`<svg class="ico" width="${s}" height="${s}" viewBox="0 0 24 24" fill="${f}" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+const I={
+ check:ICO('<path d="m5 12.5 4.5 4.5L19 7.5"/>',16),
+ clock:ICO('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>',16),
+ pin:ICO('<path d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/>',16),
+ star:ICO('<path d="M12 4l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 9.7l5.4-.8z"/>'),
+ starF:ICO('<path d="M12 4l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 9.7l5.4-.8z"/>',18,"currentColor"),
+ share:ICO('<path d="M12 15V4M8 7l4-4 4 4M5 13v7h14v-7"/>'),
+ calPlus:ICO('<rect x="4" y="6" width="16" height="14" rx="2"/><path d="M4 10h16M8 4v4M16 4v4M12 13v5M9.5 15.5h5"/>'),
+ cal:ICO('<rect x="4" y="6" width="16" height="14" rx="2"/><path d="M4 10h16M8 4v4M16 4v4"/>',20),
+ ext:ICO('<path d="M14 5h5v5M19 5l-7 7M18 13v6H6V7h6"/>',15),
+ chevR:ICO('<path d="m9 6 6 6-6 6"/>',20),
+ chevS:ICO('<path d="m9 6 6 6-6 6"/>',13)};
 const terms=q=>q.toLowerCase().replace(/[^\w\s-]/g," ").split(/\s+/).filter(t=>t&&!["the","a","of","and","in","on","for","meeting","meetings"].includes(t));
 function hl(s,ts){let out=esc(s);ts.filter(t=>t.length>1).forEach(t=>{out=out.replace(new RegExp("\\b("+t.replace(/[-]/g,"\\-")+"(?:s|es)?)\\b(?![^<]*>)","gi"),"<mark>$1</mark>")});return out}
 let tab="all",cur="";
@@ -588,6 +742,7 @@ let saved=load("pd-saved",[]);
 let loc=load("pd-loc",{st:"FL",co:"Flagler"});
 
 function score(r,ts){
+  r._weak=false;
   if(!ts.length)return 1;
   const T=r.title.toLowerCase(),H=r.hay.toLowerCase(),S=r.snip.toLowerCase();let sc=0;
   let weak=false;
@@ -606,31 +761,42 @@ function panelFor(ts){
   const nxt=MEET.filter(m=>m[2]===best&&m[5]!=="x"&&dt(m[0])>=TODAY)[0];
   const d=nxt&&dt(nxt[0]);
   return `<h2>${esc(B.name)}</h2><div class="sub">${esc(B.type)} · ${esc(B.area||"Flagler County")}, Florida</div>
-  ${nxt?`<div class="next"><b>Next meeting:</b> ${WDL[d.getDay()]}, ${MOL[d.getMonth()]} ${d.getDate()} at ${nxt[1]}<br>${esc(nxt[3])}${nxt[5]==="w"?` · <span class="chip warn">${ST.w}</span>`:""}</div>`:""}
+  ${nxt?`<div class="next">${I.cal}<div><b>Next meeting:</b> ${WDL[d.getDay()]}, ${MOL[d.getMonth()]} ${d.getDate()} at ${nxt[1]}<br>${esc(nxt[3])}${nxt[5]==="w"?` <span class="status warn">${I.clock}${ST.w}</span>`:""}</div></div>`:""}
   <dl><dt>${esc(B.schedLbl||"Meets")}</dt><dd>${esc(B.sched)}</dd><dt>Where</dt><dd>${esc(B.where)}</dd>
   ${B.members?`<dt>Members</dt><dd>${esc(B.members)}</dd>`:""}${B.phone?`<dt>Phone</dt><dd>${esc(B.phone)}</dd>`:""}</dl>
-  <a href="${B.url}" target="_blank" rel="noopener">${esc(B.linkLbl||"Official agendas")} →</a>`;
+  <a class="panelbtn" href="${B.url}" target="_blank" rel="noopener">${esc(B.linkLbl||"Official agendas")}${I.ext}</a>`;
 }
 function resultHTML(r,ts){
   const B=BODY[r.b];
   const sv=r.t==="meeting"&&saved.includes(r.id);
   const past=r.t==="meeting"&&dt(r.date)<TODAY;
-  const chip=r.t==="meeting"?`<div class="acts" data-id="${r.id}"><span class="chip${(r.status==="w"||r.status==="x")&&!past?" warn":""}">${past?"Past meeting":ST[r.status]}</span>${past||r.status==="x"?"":`<button type="button" class="act" data-a="save" aria-pressed="${sv}">${sv?"★ Saved":"☆ Save"}</button><button type="button" class="act" data-a="share">Share</button><button type="button" class="act" data-a="cal">Add to calendar</button>`}</div>`:"";
+  const stIcon=past?I.clock:(r.status==="c"?I.check:I.clock);
+  const chip=r.t==="meeting"?`<div class="acts" data-id="${r.id}"><span class="status${past?" past":(r.status==="w"||r.status==="x")?" warn":""}">${stIcon}${past?"Past meeting":ST[r.status]}</span>${past||r.status==="x"?"":`<button type="button" class="act" data-a="save" aria-pressed="${sv}">${sv?I.starF:I.star}${sv?"Saved":"Save"}</button><button type="button" class="act" data-a="share">${I.share}Share</button><button type="button" class="act" data-a="cal">${I.calPlus}Add to calendar</button>`}</div>`:"";
   const datePre=r.date&&r.t==="doc"?`<span class="d">${fmt(r.date)} — </span>`:"";
-  return `<div class="res${past?" past":""}"><div class="crumb"><div class="fav" aria-hidden="true">${B.fav}</div><div class="site"><b>${esc(B.short)}</b><span>${esc(r.site||B.site)} › ${esc(r.path)}</span></div></div>
+  return `<div class="res${past?" past":""}"><div class="crumb"><div class="fav" aria-hidden="true">${B.fav}</div><div class="site"><b>${esc(B.short)}</b><span>${esc(r.site||B.site)} ${I.chevS} ${esc(r.path).replace(/›/g,"·")} ${I.ext}</span></div></div>
   <h3><a href="${r.url}" target="_blank" rel="noopener">${esc(r.title)}</a></h3>
   <p class="snip">${datePre}${hl(r.snip,ts)}</p>${chip}</div>`;
 }
+function syncNav(active){
+  document.querySelectorAll("[data-t]").forEach(x=>x.setAttribute("aria-selected",x.dataset.t===active));
+  document.querySelectorAll("[data-nav]").forEach(x=>{
+    if(x.dataset.nav===active)x.setAttribute("aria-current","page");else x.removeAttribute("aria-current")});
+}
+function syncClear(){
+  const c1=$("clr1"),c2=$("clr");
+  if(c1)c1.hidden=!$("q1").value;
+  if(c2)c2.hidden=!$("q2").value;
+}
 function run(q,push){
   cur=q.trim();
-  if(!cur&&tab!=="saved"){showHome(push);return}
-  $("home").style.display="none";$("results").style.display="block";$("q2").value=cur;
-  document.querySelectorAll("[data-t]").forEach(x=>x.setAttribute("aria-selected",x.dataset.t===tab));
+  if(!cur&&tab==="all"){showHome(push);return}
+  $("home").style.display="none";$("results").style.display="block";$("q2").value=cur;syncClear();
+  syncNav(tab);
   const t0=performance.now(),ts=terms(cur);
   if(tab==="saved"){
     const rs=RECS.filter(r=>saved.includes(r.id)&&(!ts.length||score(r,ts)!==0)).sort((a,b)=>a.date<b.date?-1:1);
     $("stats").textContent=rs.length?`${rs.length} saved event${rs.length>1?"s":""} on this device`:"";
-    $("list").innerHTML=rs.length?rs.map(r=>resultHTML(r,ts)).join(""):`<div class="none"><p>No saved events yet.</p><p>Tap <b>☆ Save</b> on any meeting to keep it here. Saved events stay on this device and browser.</p></div>`;
+    $("list").innerHTML=rs.length?rs.map(r=>resultHTML(r,ts)).join(""):`<div class="none"><p>No saved events yet.</p><p>Tap <b>Save</b> on any meeting to keep it here. Saved events stay on this device and browser.</p></div>`;
     $("panel").hidden=true;document.title="Saved - PublicDocket";return;
   }
   let rs=RECS.map(r=>({r,s:score(r,ts)})).filter(x=>x.s!==0&&(tab==="all"||x.r.t===tab));
@@ -642,14 +808,15 @@ function run(q,push){
   $("stats").textContent=rs.length?`${rs.length} result${rs.length>1?"s":""}`:"";
   $("list").innerHTML=rs.length?rs.map(x=>resultHTML(x.r,ts)).join(""):
    `<div class="none"><p>Your search - <b>${esc(cur)}</b> - did not match any PublicDocket records.</p><p>Suggestions:</p><ul><li>Try a government body, like Bunnell or school board.</li><li>Try a month, like ${(()=>{const n=MEET.find(m=>m[5]!=="x"&&dt(m[0])>=TODAY);return MOL[(n?dt(n[0]):TODAY).getMonth()]})()}.</li><li>Try fewer words.</li></ul></div>`;
-  const p=panelFor(ts);$("panel").innerHTML=p;$("panel").hidden=!p;
-  document.title=cur+" - PublicDocket";
+  const p=(tab==="all"||tab==="meeting")?panelFor(ts):"";$("panel").innerHTML=p;$("panel").hidden=!p;
+  document.title=(cur||(tab==="meeting"?"Meetings":"Agendas & notices"))+" - PublicDocket";
   if(push){try{history.pushState({q:cur},"","?q="+encodeURIComponent(cur))}catch(e){}}
   scrollTo(0,0);
 }
 const HOME_TITLE=document.title;
 function showHome(push){
-  $("results").style.display="none";$("home").style.display="flex";$("q1").value="";document.title=HOME_TITLE;
+  tab="all";cur="";
+  $("results").style.display="none";$("home").style.display="flex";$("q1").value="";$("q2").value="";syncClear();syncNav("home");document.title=HOME_TITLE;
   if(push){try{history.pushState({q:""},"",location.pathname)}catch(e){}}
 }
 const INFO={
@@ -669,7 +836,8 @@ function loadCorr(){
   }).catch(()=>{el.innerHTML="<p>No corrections logged yet.</p>"});
 }
 function showInfo(k){
-  $("home").style.display="none";$("results").style.display="block";$("q2").value="";$("stats").textContent="";
+  tab="all";cur="";
+  $("home").style.display="none";$("results").style.display="block";$("q2").value="";syncClear();syncNav("");$("stats").textContent="";
   $("panel").hidden=true;$("list").innerHTML=`<div class="info"><h2>${INFO[k][0]}</h2>${INFO[k][1]}</div>`;
   mountForms($("list"));wirePdForms($("list"));
   if(k==="corrections")loadCorr();
@@ -679,12 +847,20 @@ function showInfo(k){
 $("f1").addEventListener("submit",e=>{e.preventDefault();run($("q1").value,true)});
 $("f2").addEventListener("submit",e=>{e.preventDefault();run($("q2").value,true)});
 $("homebtn").addEventListener("click",()=>showHome(true));
-$("clr").addEventListener("click",()=>{$("q2").value="";$("q2").focus()});
+$("clr").addEventListener("click",()=>{showHome(true);$("q1").focus()});
+$("clr1").addEventListener("click",()=>{$("q1").value="";syncClear();$("q1").focus()});
+$("q1").addEventListener("input",syncClear);
+$("q2").addEventListener("input",syncClear);
 $("nextbtn").addEventListener("click",()=>{const m=MEET.find(m=>m[5]!=="x"&&dt(m[0])>=TODAY);if(!m){run("meeting",true);return}run(BODY[m[2]].short+" "+MOL[dt(m[0]).getMonth()]+" "+dt(m[0]).getDate(),true)});
 const mEx=$("monthEx");if(mEx){const mName=new Date().toLocaleString("en-US",{month:"long"});mEx.textContent=mName;mEx.dataset.q=mName}
 document.querySelectorAll("[data-q]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();run(a.dataset.q,true)}));
 document.querySelectorAll("[data-info]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();showInfo(a.dataset.info)}));
-document.querySelectorAll("[data-t]").forEach(b=>b.addEventListener("click",()=>{tab=b.dataset.t;run(cur,false)}));
+document.querySelectorAll("[data-t]").forEach(b=>b.addEventListener("click",()=>{tab=b.dataset.t;run(tab==="saved"?"":cur,false)}));
+document.querySelectorAll("[data-nav]").forEach(b=>b.addEventListener("click",()=>{
+  const n=b.dataset.nav;
+  if(n==="home"){showHome(true);return}
+  tab=n;run(n==="saved"?"":cur,false);
+}));
 addEventListener("popstate",e=>{const q=(e.state&&e.state.q)||"";q?run(q,false):showHome(false)});
 const HEAD=[
  {d:"2026-12-10",b:"fb",tag:"",t:"Flagler Beach City Commission meets tonight, Dec. 10",w:"5:30 p.m. at City Hall. Its only December meeting. Next: Jan. 14 and Jan. 28, 5:30 p.m., per the city's calendar.",q:"Flagler Beach"},
@@ -701,8 +877,11 @@ const HEAD=[
  {d:"2027-01-07",b:"vol",tag:"",t:"Volusia County Council's first 2027 meeting is a Thursday, Jan. 7",w:"9 a.m. regular session at the County Council Chambers, DeLand. Listed on the council's official calendar.",q:"Volusia County Council January 7"}
 ];
 $("hlist").innerHTML=HEAD.filter(h=>dt(h.d)>=TODAY).sort((a,b)=>a.d<b.d?-1:1).sort((a,b)=>(b.tag==="Hearing")-(a.tag==="Hearing")).map((h,i)=>{const d=dt(h.d),rd=Math.floor((d-TODAY)/864e5),rel=rd===0?"Today":rd===1?"Tomorrow":rd<7?`In ${rd} days`:"";
+ const mm=h.w.match(/^(\d{1,2}:\d{2}\s*[ap]\.m\.)\s+(?:at\s+|in\s+)?([^.]+)\.\s*([\s\S]*)$/);
+ const meta=mm?`<span class="meta">${I.clock}${esc(mm[1])} ${I.pin}${esc(mm[2])}</span>`:"";
+ const why=mm?mm[3]:h.w;
  return `<button type="button" class="hl" data-hq="${esc(h.q)}"><div class="dd"><span>${MO[d.getMonth()]}</span><b>${d.getDate()}</b><span>${WD[d.getDay()]}</span></div>
- <div class="tx"><span class="src">${esc(BODY[h.b].short)}${rel?` · <span class="tag">${rel}</span>`:""}${h.tag?` · <span class="tag">${esc(h.tag)}</span>`:""}</span><span class="ttl">${esc(h.t)}</span><span class="why">${esc(h.w)}</span></div></button>`}).join("");
+ <div class="tx"><span class="src">${esc(BODY[h.b].short)}${rel?` · <span class="tag">${rel}</span>`:""}${h.tag?` · <span class="tag">${esc(h.tag)}</span>`:""}</span><span class="ttl">${esc(h.t)}</span>${meta}${why?`<span class="why">${esc(why)}</span>`:""}</div><span class="chev" aria-hidden="true">${I.chevR}</span></button>`}).join("");
 document.querySelectorAll("[data-hq]").forEach(b=>b.addEventListener("click",()=>run(b.dataset.hq,true)));
 
 /* ---------- schema.org Event data for upcoming meetings (SEO) ---------- */
@@ -724,8 +903,8 @@ function mountForms(root){
   (root||document).querySelectorAll(".suform:not([data-ready])").forEach(box=>{
     box.dataset.ready="1";
     box.innerHTML=`<div class="su">
-      <iframe src="${SUBSTACK}/embed" title="Subscribe to the PublicDocket weekly digest on Substack" loading="lazy" style="width:100%;height:150px;border:0;border-radius:0;background:#fff" scrolling="no"></iframe>
-      <p class="fine">Free. One email a week. Unsubscribe anytime. Box not loading? <a href="${SUBSTACK}/subscribe" target="_blank" rel="noopener">Subscribe on Substack →</a></p></div>`;
+      <iframe src="${SUBSTACK}/embed" title="Subscribe to the PublicDocket weekly digest on Substack" loading="lazy" style="width:100%;height:150px;border:0;border-radius:12px;background:#fff" scrolling="no"></iframe>
+      <p class="fine">Free. One email a week. Unsubscribe anytime. Box not loading? <a href="${SUBSTACK}/subscribe" target="_blank" rel="noopener">Subscribe on Substack</a></p></div>`;
   });
 }
 mountForms();
@@ -768,7 +947,7 @@ let tt;function toast(msg){const t=$("toast");t.textContent=msg;t.hidden=false;c
 
 /* ---------- saved ---------- */
 function updSaved(){document.querySelectorAll(".savedn").forEach(e=>e.textContent=saved.length)}
-document.querySelectorAll(".savedbtn").forEach(b=>b.addEventListener("click",()=>{tab="saved";run(cur,true)}));
+document.querySelectorAll(".savedbtn").forEach(b=>b.addEventListener("click",()=>{tab="saved";run("",false)}));
 
 /* ---------- event links ---------- */
 function evInfo(r){
@@ -794,8 +973,8 @@ $("list").addEventListener("click",async e=>{
   const b=e.target.closest(".act");if(!b)return;
   const id=b.parentElement.dataset.id,r=RECS.find(x=>x.id===id),a=b.dataset.a;
   if(a==="save"){
-    if(saved.includes(id)){saved=saved.filter(x=>x!==id);b.textContent="☆ Save";b.setAttribute("aria-pressed","false");toast("Removed from Saved")}
-    else{saved.push(id);b.textContent="★ Saved";b.setAttribute("aria-pressed","true");toast("Saved. Find it under ★ Saved.")}
+    if(saved.includes(id)){saved=saved.filter(x=>x!==id);b.innerHTML=I.star+"Save";b.setAttribute("aria-pressed","false");toast("Removed from Saved")}
+    else{saved.push(id);b.innerHTML=I.starF+"Saved";b.setAttribute("aria-pressed","true");toast("Saved. Find it under Saved.")}
     store("pd-saved",saved);updSaved();if(tab==="saved")run(cur,false);
   }else if(a==="share"){
     const i=evInfo(r),url=shareURL(r),text=`${i.title} — ${WDL[dt(i.date).getDay()]}, ${MOL[dt(i.date).getMonth()]} ${dt(i.date).getDate()} at ${i.time}, ${i.where}`;
@@ -858,5 +1037,12 @@ let start="",startE="";try{const P=new URLSearchParams(location.search);start=P.
 if(startE){const r=RECS.find(x=>x.id===startE);if(r){const B=BODY[r.b],d=dt(r.date);start=B.short+" "+MOL[d.getMonth()]+" "+d.getDate()}}
 start?run(start,false):showHome(false);
 </script>
+
+<style id="pd-fix1">
+/* Site fix round 1 (Dec 10): pill radius on home search, button row */
+.home-main .box,.box{border-radius:999px}
+#home .btns{display:flex;gap:12px}
+#home .btns button{flex:1;white-space:nowrap;padding-left:8px;padding-right:8px}
+</style>
 </body>
 </html>
