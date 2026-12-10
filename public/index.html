@@ -710,9 +710,11 @@ const TODAY=(()=>{const d=new Date();d.setHours(0,0,0,0);return d})();
 const ST={c:"Confirmed",s:"On regular schedule",w:"Date may change",x:"Canceled"};
 function dt(s){return new Date(s+"T12:00:00")}
 function fmt(s){const d=dt(s);return MO[d.getMonth()]+" "+d.getDate()+", "+d.getFullYear()}
+const sidOf=(b,date,time)=>{const[tm,ap]=time.split(" ");let[h,mi]=tm.split(":").map(Number);if(ap.startsWith("p")&&h<12)h+=12;if(ap.startsWith("a")&&h===12)h=0;const p=n=>String(n).padStart(2,"0");return b+"-"+date+"-"+p(h)+p(mi)};
+let targetRec=null;/* ?e= arrival record: its Add to calendar rides the panel Next-meeting block (Dec 10 handoff) */
 const RECS=[];
 MEET.forEach((m,i)=>{const B=BODY[m[2]],d=dt(m[0]);
-  RECS.push({id:"m"+i,m,t:"meeting",b:m[2],date:m[0],title:`${B.short}: ${m[3]} — ${WDL[d.getDay()]}, ${MOL[d.getMonth()]} ${d.getDate()}`,
+  RECS.push({id:"m"+i,sid:sidOf(m[2],m[0],m[1]),m,t:"meeting",b:m[2],date:m[0],title:`${B.short}: ${m[3]} — ${WDL[d.getDay()]}, ${MOL[d.getMonth()]} ${d.getDate()}`,
    url:B.url,path:"Meetings › "+MO[d.getMonth()]+" "+d.getDate(),
    snip:`${m[1]} at ${m[4]||B.where}.${m[6]?" "+m[6]:""}`,status:m[5],
    hay:[B.keys,B.name,m[3],m[6],MOL[d.getMonth()],MO[d.getMonth()],WDL[d.getDay()],String(d.getDate()),"meeting",ST[m[5]]].join(" ")})});
@@ -760,8 +762,13 @@ function panelFor(ts){
   const B=BODY[best];
   const nxt=MEET.filter(m=>m[2]===best&&m[5]!=="x"&&dt(m[0])>=TODAY)[0];
   const d=nxt&&dt(nxt[0]);
+  const tgt=(targetRec&&targetRec.b===best&&targetRec.status!=="x"&&dt(targetRec.date)>=TODAY)?targetRec:null;
+  const tgtBtn=tgt?`<div class="acts" data-id="${tgt.id}"><button type="button" class="act" data-a="cal">${I.calPlus}Add to calendar</button></div>`:"";
+  const tgtIsNext=!!(tgt&&nxt&&tgt.date===nxt[0]&&tgt.m[1]===nxt[1]);
+  const td=tgt&&dt(tgt.date);
   return `<h2>${esc(B.name)}</h2><div class="sub">${esc(B.type)} · ${esc(B.area||"Flagler County")}, Florida</div>
-  ${nxt?`<div class="next">${I.cal}<div><b>Next meeting:</b> ${WDL[d.getDay()]}, ${MOL[d.getMonth()]} ${d.getDate()} at ${nxt[1]}<br>${esc(nxt[3])}${nxt[5]==="w"?` <span class="status warn">${I.clock}${ST.w}</span>`:""}</div></div>`:""}
+  ${nxt?`<div class="next">${I.cal}<div><b>Next meeting:</b> ${WDL[d.getDay()]}, ${MOL[d.getMonth()]} ${d.getDate()} at ${nxt[1]}<br>${esc(nxt[3])}${nxt[5]==="w"?` <span class="status warn">${I.clock}${ST.w}</span>`:""}${tgtIsNext?tgtBtn:""}</div></div>`:""}
+  ${tgt&&!tgtIsNext?`<div class="next">${I.cal}<div><b>Meeting you came for:</b> ${WDL[td.getDay()]}, ${MOL[td.getMonth()]} ${td.getDate()} at ${tgt.m[1]}<br>${esc(tgt.m[3])}${tgtBtn}</div></div>`:""}
   <dl><dt>${esc(B.schedLbl||"Meets")}</dt><dd>${esc(B.sched)}</dd><dt>Where</dt><dd>${esc(B.where)}</dd>
   ${B.members?`<dt>Members</dt><dd>${esc(B.members)}</dd>`:""}${B.phone?`<dt>Phone</dt><dd>${esc(B.phone)}</dd>`:""}</dl>
   <a class="panelbtn" href="${B.url}" target="_blank" rel="noopener">${esc(B.linkLbl||"Official agendas")}${I.ext}</a>`;
@@ -959,7 +966,7 @@ function evInfo(r){
   const details=`${m[6]?m[6]+"\n":""}Official agenda: ${B.url}\nFound on PublicDocket.`;
   return {B,title,where,details,s,e,date:m[0],time:m[1]};
 }
-function shareURL(r){try{return location.origin&&location.origin!=="null"?location.origin+location.pathname+"?e="+r.id:BODY[r.b].url}catch(e){return BODY[r.b].url}}
+function shareURL(r){try{return location.origin&&location.origin!=="null"?location.origin+location.pathname+"?e="+(r.sid||r.id):BODY[r.b].url}catch(e){return BODY[r.b].url}}
 function gcal(i){return "https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(i.title)+"&dates="+i.s+"/"+i.e+"&ctz=America/New_York&location="+encodeURIComponent(i.where)+"&details="+encodeURIComponent(i.details)}
 function outlook(i){const iso=x=>`${x.slice(0,4)}-${x.slice(4,6)}-${x.slice(6,8)}T${x.slice(9,11)}:${x.slice(11,13)}:00`;
   return "https://outlook.live.com/calendar/0/deeplink/compose?subject="+encodeURIComponent(i.title)+"&startdt="+iso(i.s)+"&enddt="+iso(i.e)+"&location="+encodeURIComponent(i.where)+"&body="+encodeURIComponent(i.details)}
@@ -969,7 +976,7 @@ function ics(i,id){
    "DTSTART;TZID=America/New_York:"+i.s,"DTEND;TZID=America/New_York:"+i.e,"SUMMARY:"+esc2(i.title),"LOCATION:"+esc2(i.where),"DESCRIPTION:"+esc2(i.details),"END:VEVENT","END:VCALENDAR"].join("\r\n");
   try{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([txt],{type:"text/calendar"}));a.download=id+".ics";document.body.appendChild(a);a.click();a.remove();toast("Calendar file downloaded")}catch(e){toast("Download not available here. Use Google or Outlook.")}
 }
-$("list").addEventListener("click",async e=>{
+const actClick=async e=>{
   const b=e.target.closest(".act");if(!b)return;
   const id=b.parentElement.dataset.id,r=RECS.find(x=>x.id===id),a=b.dataset.a;
   if(a==="save"){
@@ -988,7 +995,9 @@ $("list").addEventListener("click",async e=>{
     m.querySelector("[data-ics]").addEventListener("click",ev=>{ev.preventDefault();ics(i,id)});
     box.after(m);
   }
-});
+};
+$("list").addEventListener("click",actClick);
+$("panel").addEventListener("click",actClick);
 
 /* ---------- location ---------- */
 const STATES={AL:"Alabama",AK:"Alaska",AZ:"Arizona",AR:"Arkansas",CA:"California",CO:"Colorado",CT:"Connecticut",DE:"Delaware",DC:"District of Columbia",FL:"Florida",GA:"Georgia",HI:"Hawaii",ID:"Idaho",IL:"Illinois",IN:"Indiana",IA:"Iowa",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",ME:"Maine",MD:"Maryland",MA:"Massachusetts",MI:"Michigan",MN:"Minnesota",MS:"Mississippi",MO:"Missouri",MT:"Montana",NE:"Nebraska",NV:"Nevada",NH:"New Hampshire",NJ:"New Jersey",NM:"New Mexico",NY:"New York",NC:"North Carolina",ND:"North Dakota",OH:"Ohio",OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",RI:"Rhode Island",SC:"South Carolina",SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",VT:"Vermont",VA:"Virginia",WA:"Washington",WV:"West Virginia",WI:"Wisconsin",WY:"Wyoming"};
@@ -1034,7 +1043,7 @@ function applyLoc(){
 applyLoc();updSaved();
 
 let start="",startE="";try{const P=new URLSearchParams(location.search);start=P.get("q")||"";startE=P.get("e")||""}catch(e){}
-if(startE){const r=RECS.find(x=>x.id===startE);if(r){const B=BODY[r.b],d=dt(r.date);start=B.short+" "+MOL[d.getMonth()]+" "+d.getDate()}}
+if(startE){const r=RECS.find(x=>x.id===startE||x.sid===startE);if(r){targetRec=r;const B=BODY[r.b],d=dt(r.date);start=B.short+" "+MOL[d.getMonth()]+" "+d.getDate()}}
 start?run(start,false):showHome(false);
 </script>
 
