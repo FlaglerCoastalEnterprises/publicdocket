@@ -33,10 +33,13 @@ for (const v of versions) {
   current = x;
   Object.assign(bodies, x.BODY);
   for (const m of x.MEET) {
-    const [date, time, b, title, place, status, note] = m;
+    const [date, time, b, title, place, status, note, extra] = m;
     const k = `${date}|${time}|${b}`;
     const prev = meets.get(k);
-    meets.set(k, { date, time, body_key: b, title, place: place || "", status, note: note || "", first_seen: prev ? prev.first_seen : v.d, last_seen: v.d });
+    // Optional 8th element {outcome, minutes_url}: set after a meeting, only from official minutes or an official news release.
+    const x = extra && typeof extra === "object" ? extra : {};
+    meets.set(k, { date, time, body_key: b, title, place: place || "", status, note: note || "", first_seen: prev ? prev.first_seen : v.d, last_seen: v.d,
+      outcome: x.outcome || (prev && prev.outcome) || "", minutes_url: x.minutes_url || (prev && prev.minutes_url) || "" });
   }
   for (const d of x.DOCS) {
     const k = d.url + "|" + (d.date || "");
@@ -60,7 +63,9 @@ const meetings = [...meets.values()].map(m => ({
   date: m.date, time: m.time, body: B(m.body_key).name, body_key: m.body_key, title: m.title,
   status: ST[m.status] || m.status, note: m.note, official_source: B(m.body_key).url,
   first_seen: m.first_seen, last_seen: m.last_seen, area: AREA(m.body_key),
-  id: `${m.body_key}-${m.date}-${hhmm(m.time)}`
+  id: `${m.body_key}-${m.date}-${hhmm(m.time)}`,
+  // After the meeting: one neutral sentence and the official minutes link (both "" until known).
+  outcome: m.outcome || "", minutes_url: m.minutes_url || ""
 })).sort((a, b) => a.date < b.date ? 1 : a.date > b.date ? -1 : a.body.localeCompare(b.body));
 const documents = [...docs.entries()].map(([k, d]) => ({
   date: d.date, body: B(d.body_key).name, body_key: d.body_key, title: d.title, url: d.url, summary: d.summary,
@@ -101,9 +106,9 @@ const shortName = k => (bodies[k] && bodies[k].short) || B(k).name;
 
 const card = h => `<a class="hc" href="/?q=${encodeURIComponent(h.q || "")}"><span class="dd"><small>${MO[+h.d.slice(5, 7) - 1]}</small><b>${+h.d.slice(8, 10)}</b><small>${wd(h.d)}</small></span>
 <span class="tx"><span class="src">${esc(shortName(h.b))}${h.tag ? ` · <em>${esc(h.tag)}</em>` : ""}</span><strong>${esc(h.t)}</strong><span class="mut">${esc(h.w)}</span></span></a>`;
-const mrow = m => `<tr data-s="${esc((m.date + " " + fmt(m.date) + " " + m.body + " " + m.title + " " + m.note + " " + m.status).toLowerCase())}">
+const mrow = m => `<tr data-s="${esc((m.date + " " + fmt(m.date) + " " + m.body + " " + m.title + " " + m.note + " " + m.outcome + " " + m.status).toLowerCase())}">
 <td class="nw">${fmt(m.date)}<br><span class="mut">${esc(m.time)}</span></td><td><a href="${esc(m.official_source)}" rel="noopener">${esc(m.body)}</a></td>
-<td>${esc(m.title)}${m.note ? `<br><span class="mut">${esc(m.note)}</span>` : ""}</td><td><span class="st st-${m.status === "Confirmed" ? "c" : m.status === "No longer listed" ? "x" : "s"}">${esc(m.status)}</span></td></tr>`;
+<td>${esc(m.title)}${m.note ? `<br><span class="mut">${esc(m.note)}</span>` : ""}${m.outcome ? `<br><strong>Outcome:</strong> ${esc(m.outcome)}` : ""}${m.minutes_url ? ` <a href="${esc(m.minutes_url)}" rel="noopener">Official minutes</a>` : ""}</td><td><span class="st st-${m.status === "Confirmed" ? "c" : m.status === "No longer listed" ? "x" : "s"}">${esc(m.status)}</span></td></tr>`;
 const table = (rows, cap) => rows.length ? `<div class="tw"><table><caption class="sr">${cap}</caption><thead><tr><th scope="col">Date</th><th scope="col">Body</th><th scope="col">Meeting</th><th scope="col">Status</th></tr></thead><tbody>${rows.map(mrow).join("")}</tbody></table></div>` : `<p class="mut">None yet. Meetings move here after they happen.</p>`;
 const drow = d => `<li data-s="${esc((d.title + " " + d.body + " " + d.summary).toLowerCase())}"><a href="${esc(d.url)}" rel="noopener">${esc(d.title)}</a><span class="mut"> · ${esc(d.body)}${d.date ? " · " + fmt(d.date) : ""}</span>${d.summary ? `<p>${esc(d.summary)}</p>` : ""}</li>`;
 const ld = { "@context": "https://schema.org", "@type": "Dataset", name: "PublicDocket Flagler meetings and documents archive",

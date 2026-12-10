@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -110,7 +110,7 @@
    "tier_label": "Official record",
    "covers": "Property values, taxable value, exemptions",
    "watch": "Annual tax roll and value changes",
-   "verified": "2026-11-26",
+   "verified": "2026-12-09",
    "bot_access": "blocked",
    "note": "Automated fetch refused on 2026-12-07; check by hand."
   },
@@ -459,7 +459,7 @@
    "tier_label": "Established newsroom",
    "covers": "Jacksonville and Northeast Florida TV news",
    "watch": "Regional leads",
-   "verified": "2026-11-26",
+   "verified": "2026-12-09",
    "note": "Automated reader got only an outdated cached copy on 2026-12-07; check the live site by hand."
   },
   {
@@ -651,7 +651,7 @@
    "tier_label": "Official record",
    "covers": "County Commission and news",
    "watch": "Statewide trends",
-   "verified": "2026-11-26",
+   "verified": "2026-12-09",
    "note": "Automated fetch refused on 2026-12-08; check by hand."
   },
   {
@@ -731,7 +731,7 @@
    "tier_label": "Official record",
    "covers": "Statewide elections, candidates, campaign finance",
    "watch": "Candidates and finance reports",
-   "verified": "2026-11-26"
+   "verified": "2026-12-09"
   },
   {
    "name": "Florida Auditor General",
@@ -742,7 +742,7 @@
    "tier_label": "Official record",
    "covers": "Audits of counties, cities, school districts",
    "watch": "New audits of Flagler bodies",
-   "verified": "2026-11-26"
+   "verified": "2026-12-09"
   },
   {
    "name": "Florida Commission on Ethics",
@@ -753,7 +753,7 @@
    "tier_label": "Official record",
    "covers": "Financial disclosures, ethics complaints",
    "watch": "Filings by local officials",
-   "verified": "2026-11-26"
+   "verified": "2026-12-09"
   },
   {
    "name": "Florida Department of Education",
@@ -764,7 +764,7 @@
    "tier_label": "Official data and notices",
    "covers": "School grades and education data",
    "watch": "School grades, data releases",
-   "verified": "2026-11-26"
+   "verified": "2026-12-09"
   },
   {
    "name": "Florida Division of Emergency Management",
@@ -775,7 +775,7 @@
    "tier_label": "Official record",
    "covers": "Storm response, emergency declarations",
    "watch": "Declarations covering Flagler",
-   "verified": "2026-11-26"
+   "verified": "2026-12-09"
   },
   {
    "name": "FloridaCommerce",
@@ -786,7 +786,7 @@
    "tier_label": "Official data and notices",
    "covers": "Jobs data, unemployment, grants",
    "watch": "Monthly county jobs data",
-   "verified": "2026-11-26"
+   "verified": "2026-12-09"
   },
   {
    "name": "Florida Department of Law Enforcement",
