@@ -1057,5 +1057,37 @@ start?run(start,false):showHome(false);
 <style id="pd-fix2">
 @media (max-width:899px){body{padding-bottom:calc(96px + env(safe-area-inset-bottom))}}
 </style>
+<style id="pd-fix3">
+/* Fix-everything sweep (Dec 10): iOS scroll-ghosting demotion + phone
+   tap targets >=48px + empty states. Phone-scoped; at-rest design kept. */
+/* empty states (all widths): no orphan heading / empty chip / dead gap */
+.heads:has(.hlist:empty){display:none}
+.tryline a:empty{display:none}
+.stats:empty{padding-block:0}
+@media (max-width:899px){
+  /* ghosting: no transition, no transform centering, no box-shadow rings */
+  .rgrid a{transition:none}
+  .toast{transform:none;left:16px;right:16px;margin-inline:auto;width:fit-content;box-shadow:none}
+  .tabbar button[aria-current="page"] .tpill{box-shadow:none;outline:1.5px solid var(--gold);outline-offset:-1.5px}
+  .box:focus-within{box-shadow:none;outline:2px solid var(--gold);outline-offset:0}
+  /* tap targets: 40-44px rows up to 48px */
+  .tryline a{min-height:48px}
+  .foot a{min-height:48px;padding-inline:6px;margin-inline:-6px}
+  .act,.calmenu a,.copy button{min-height:48px}
+  .box .clear{width:48px;height:48px}
+  .skip{min-height:48px;align-items:center}
+  .skip:focus{display:inline-flex}
+  .res h3 a{display:inline-flex;align-items:center;min-height:48px}
+  .info a{display:inline-flex;align-items:center;min-height:48px}
+  /* inline prose links: bigger hit area, line layout unchanged */
+  .signup p a,.su .fine a{padding-block:16px;margin-block:-16px}
+  /* crumb line: real ellipsis instead of a clipped external-link icon */
+  .crumb .site{grid-template-columns:minmax(0,1fr)}
+  .crumb .site span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  /* long emails/URLs wrap instead of pushing the page sideways */
+  .info p,.cov,.copy code{overflow-wrap:anywhere}
+  img,iframe{max-width:100%}
+}
+</style>
 </body>
 </html>
