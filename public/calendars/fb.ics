@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:fb-2026-12-10-1730@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261209T104944Z
+DTSTAMP:20261210T104848Z
 DTSTART;TZID=America/New_York:20261210T173000
 DURATION:PT2H
 SUMMARY:Flagler Beach City Commission — Regular meeting
@@ -32,6 +32,45 @@ DESCRIPTION:On the city's 2026 Regular Commission Meeting Schedule (cityof
  flaglerbeach.com). The only meeting listed for December.\nLength is appro
  ximate (about two hours) unless the official source says otherwise.\nOffi
  cial source: https://flaglerbeach-fl.municodemeetings.com/
+URL:https://flaglerbeach-fl.municodemeetings.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:fb-2027-01-14-1730@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261210T104848Z
+DTSTART;TZID=America/New_York:20270114T173000
+DURATION:PT2H
+SUMMARY:Flagler Beach City Commission — Regular meeting
+LOCATION:City Hall\, Flagler Beach
+DESCRIPTION:Listed on the City of Flagler Beach calendar (cityofflaglerbea
+ ch.com). Added Dec. 10.\nLength is approximate (about two hours) unless t
+ he official source says otherwise.\nOfficial source: https://flaglerbeach
+ -fl.municodemeetings.com/
+URL:https://flaglerbeach-fl.municodemeetings.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:fb-2027-01-28-1730@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261210T104848Z
+DTSTART;TZID=America/New_York:20270128T173000
+DURATION:PT2H
+SUMMARY:Flagler Beach City Commission — Regular meeting
+LOCATION:City Hall\, Flagler Beach
+DESCRIPTION:Listed on the City of Flagler Beach calendar (cityofflaglerbea
+ ch.com). Added Dec. 10.\nLength is approximate (about two hours) unless t
+ he official source says otherwise.\nOfficial source: https://flaglerbeach
+ -fl.municodemeetings.com/
+URL:https://flaglerbeach-fl.municodemeetings.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:fb-2027-02-11-1730@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261210T104848Z
+DTSTART;TZID=America/New_York:20270211T173000
+DURATION:PT2H
+SUMMARY:Flagler Beach City Commission — Regular meeting
+LOCATION:City Hall\, Flagler Beach
+DESCRIPTION:Listed on the City of Flagler Beach calendar (cityofflaglerbea
+ ch.com). Added Dec. 10.\nLength is approximate (about two hours) unless t
+ he official source says otherwise.\nOfficial source: https://flaglerbeach
+ -fl.municodemeetings.com/
 URL:https://flaglerbeach-fl.municodemeetings.com/
 END:VEVENT
 END:VCALENDAR

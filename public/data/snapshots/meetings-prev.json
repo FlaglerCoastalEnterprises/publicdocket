@@ -1,9 +1,9 @@
 {
  "publisher": "PublicDocket by Flagler Coastal Enterprises LLC",
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "license": "Public government information. Summaries by PublicDocket; free to reuse with credit.",
  "note": "Links point to the official government record, which governs. 'No longer listed' means the item was removed before its date (often rescheduled or canceled).",
- "count": 60,
+ "count": 67,
  "meetings": [
   {
    "date": "2027-02-23",
@@ -15,9 +15,11 @@
    "note": "On the School Board's official Board Calendar (flaglerschools.com).",
    "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "sb-2027-02-23-1300"
+   "id": "sb-2027-02-23-1300",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2027-02-23",
@@ -29,9 +31,11 @@
    "note": "On the School Board's official Board Calendar (flaglerschools.com).",
    "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "sb-2027-02-23-1800"
+   "id": "sb-2027-02-23-1800",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2027-02-16",
@@ -43,9 +47,11 @@
    "note": "On the School Board's official Board Calendar (flaglerschools.com).",
    "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "sb-2027-02-16-1500"
+   "id": "sb-2027-02-16-1500",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2027-02-15",
@@ -57,9 +63,27 @@
    "note": "Removed Dec. 9: this date came from the district's School Board Meeting Dates document, but it is not on the board's official Board Calendar, which lists the regular meetings on Tuesdays. Not a scheduled meeting. The February regular meeting is Tue., Feb. 23.",
    "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "sb-2027-02-15-1800"
+   "id": "sb-2027-02-15-1800",
+   "outcome": "",
+   "minutes_url": ""
+  },
+  {
+   "date": "2027-02-11",
+   "time": "5:30 p.m.",
+   "body": "Flagler Beach City Commission",
+   "body_key": "fb",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "note": "Listed on the City of Flagler Beach calendar (cityofflaglerbeach.com). Added Dec. 10.",
+   "official_source": "https://flaglerbeach-fl.municodemeetings.com/",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "area": "Flagler County",
+   "id": "fb-2027-02-11-1730",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2027-02-09",
@@ -71,9 +95,75 @@
    "note": "Listed on the county's CivicClerk meeting calendar.",
    "official_source": "https://www.flaglercounty.gov/Government/Boards-and-Committees/Planning-and-Development-Board/Planning-and-Development-Board-Documents",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "pdb-2027-02-09-1800"
+   "id": "pdb-2027-02-09-1800",
+   "outcome": "",
+   "minutes_url": ""
+  },
+  {
+   "date": "2027-02-08",
+   "time": "7:00 p.m.",
+   "body": "Bunnell City Commission",
+   "body_key": "bun",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "note": "Listed on the City of Bunnell calendar (bunnellcity.us).",
+   "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "area": "Flagler County",
+   "id": "bun-2027-02-08-1900",
+   "outcome": "",
+   "minutes_url": ""
+  },
+  {
+   "date": "2027-02-02",
+   "time": "6:00 p.m.",
+   "body": "Bunnell Planning, Zoning and Appeals Board",
+   "body_key": "bunpza",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "note": "Listed on the City of Bunnell calendar (bunnellcity.us).",
+   "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "area": "Flagler County",
+   "id": "bunpza-2027-02-02-1800",
+   "outcome": "",
+   "minutes_url": ""
+  },
+  {
+   "date": "2027-02-01",
+   "time": "9:00 a.m.",
+   "body": "Flagler County Board of County Commissioners",
+   "body_key": "county",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "note": "Listed on the county's CivicClerk meeting calendar. A 9 a.m. meeting. Added Dec. 10.",
+   "official_source": "https://flaglercofl.portal.civicclerk.com/",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "area": "Flagler County",
+   "id": "county-2027-02-01-0900",
+   "outcome": "",
+   "minutes_url": ""
+  },
+  {
+   "date": "2027-01-28",
+   "time": "5:30 p.m.",
+   "body": "Flagler Beach City Commission",
+   "body_key": "fb",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "note": "Listed on the City of Flagler Beach calendar (cityofflaglerbeach.com). Added Dec. 10.",
+   "official_source": "https://flaglerbeach-fl.municodemeetings.com/",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "area": "Flagler County",
+   "id": "fb-2027-01-28-1730",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2027-01-26",
@@ -85,9 +175,11 @@
    "note": "On the School Board's official Board Calendar (flaglerschools.com).",
    "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "sb-2027-01-26-1300"
+   "id": "sb-2027-01-26-1300",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2027-01-26",
@@ -99,9 +191,11 @@
    "note": "On the School Board's official Board Calendar (flaglerschools.com).",
    "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "sb-2027-01-26-1800"
+   "id": "sb-2027-01-26-1800",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2027-01-25",
@@ -113,9 +207,11 @@
    "note": "Listed on the City of Bunnell calendar (bunnellcity.us).",
    "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "bun-2027-01-25-1900"
+   "id": "bun-2027-01-25-1900",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2027-01-25",
@@ -127,9 +223,11 @@
    "note": "Listed on the county's CivicClerk meeting calendar.",
    "official_source": "https://flaglercofl.portal.civicclerk.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "county-2027-01-25-1500"
+   "id": "county-2027-01-25-1500",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2027-01-19",
@@ -141,9 +239,11 @@
    "note": "The council's regular schedule is a 9 a.m. business meeting on the third Tuesday, per the city's meetings page. Not yet posted.",
    "official_source": "https://www.palmcoast.gov/agendas",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "pc-2027-01-19-0900"
+   "id": "pc-2027-01-19-0900",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2027-01-19",
@@ -155,9 +255,27 @@
    "note": "Listed on the Volusia County Council calendar (volusia.org). Public participation welcome.",
    "official_source": "https://www.volusia.org/government/county-council/county-council-meetings/county-council-calendar.stml",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Volusia County",
-   "id": "vol-2027-01-19-1600"
+   "id": "vol-2027-01-19-1600",
+   "outcome": "",
+   "minutes_url": ""
+  },
+  {
+   "date": "2027-01-14",
+   "time": "5:30 p.m.",
+   "body": "Flagler Beach City Commission",
+   "body_key": "fb",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "note": "Listed on the City of Flagler Beach calendar (cityofflaglerbeach.com). Added Dec. 10.",
+   "official_source": "https://flaglerbeach-fl.municodemeetings.com/",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "area": "Flagler County",
+   "id": "fb-2027-01-14-1730",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2027-01-12",
@@ -169,9 +287,11 @@
    "note": "Listed on the county's CivicClerk meeting calendar and its 2026-2027 TRC/Planning Board schedule. Agenda not yet posted.",
    "official_source": "https://www.flaglercounty.gov/Government/Boards-and-Committees/Planning-and-Development-Board/Planning-and-Development-Board-Documents",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "pdb-2027-01-12-1800"
+   "id": "pdb-2027-01-12-1800",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2027-01-12",
@@ -183,9 +303,11 @@
    "note": "On the School Board's official Board Calendar (flaglerschools.com).",
    "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "sb-2027-01-12-1500"
+   "id": "sb-2027-01-12-1500",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2027-01-12",
@@ -197,9 +319,11 @@
    "note": "The council's regular schedule is a 9 a.m. workshop on the second Tuesday, per the city's meetings page. Not yet posted.",
    "official_source": "https://www.palmcoast.gov/agendas",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "pc-2027-01-12-0900"
+   "id": "pc-2027-01-12-0900",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2027-01-11",
@@ -211,9 +335,11 @@
    "note": "Listed on the City of Bunnell calendar (bunnellcity.us).",
    "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "bun-2027-01-11-1900"
+   "id": "bun-2027-01-11-1900",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2027-01-11",
@@ -225,9 +351,11 @@
    "note": "Listed on the county's CivicClerk meeting calendar. The county's first regular meeting of 2027.",
    "official_source": "https://flaglercofl.portal.civicclerk.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "county-2027-01-11-1700"
+   "id": "county-2027-01-11-1700",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2027-01-11",
@@ -239,9 +367,11 @@
    "note": "Removed Dec. 9: this date came from the district's School Board Meeting Dates document, but it is not on the board's official Board Calendar, which lists the regular meetings on Tuesdays. Not a scheduled meeting. The January regular meeting is Tue., Jan. 26.",
    "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "sb-2027-01-11-1800"
+   "id": "sb-2027-01-11-1800",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2027-01-07",
@@ -253,9 +383,27 @@
    "note": "Listed on the Volusia County Council calendar (volusia.org). A Thursday meeting. Public participation welcome.",
    "official_source": "https://www.volusia.org/government/county-council/county-council-meetings/county-council-calendar.stml",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Volusia County",
-   "id": "vol-2027-01-07-0900"
+   "id": "vol-2027-01-07-0900",
+   "outcome": "",
+   "minutes_url": ""
+  },
+  {
+   "date": "2027-01-05",
+   "time": "6:00 p.m.",
+   "body": "Bunnell Planning, Zoning and Appeals Board",
+   "body_key": "bunpza",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "note": "Listed on the City of Bunnell calendar (bunnellcity.us).",
+   "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "area": "Flagler County",
+   "id": "bunpza-2027-01-05-1800",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2027-01-05",
@@ -267,9 +415,11 @@
    "note": "Listed on the city's 2027 City Council meetings page.",
    "official_source": "https://www.palmcoast.gov/agendas",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "pc-2027-01-05-1800"
+   "id": "pc-2027-01-05-1800",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-12-28",
@@ -281,9 +431,11 @@
    "note": "Listed on the City of Bunnell calendar (bunnellcity.us).",
    "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "bun-2026-12-28-1900"
+   "id": "bun-2026-12-28-1900",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-12-18",
@@ -292,12 +444,14 @@
    "body_key": "pc",
    "title": "Joint City/County workshop",
    "status": "Confirmed",
-   "note": "Joint workshop of the Palm Coast City Council and Flagler County Commission, listed on the city's 2026 City Council meetings page. Agenda not yet posted.",
+   "note": "Joint workshop of the Palm Coast City Council and Flagler County Commission on animal control and other topics, per the official public notice posted Dec. 10 on the city's agenda page. Location corrected Dec. 10: the notice puts it in the County Board Chambers in Bunnell, not Palm Coast City Hall as first listed here.",
    "official_source": "https://www.palmcoast.gov/agendas",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "pc-2026-12-18-1600"
+   "id": "pc-2026-12-18-1600",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-12-15",
@@ -309,9 +463,11 @@
    "note": "Listed on the city's 2026 City Council meetings page.",
    "official_source": "https://www.palmcoast.gov/agendas",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "pc-2026-12-15-0900"
+   "id": "pc-2026-12-15-0900",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-12-15",
@@ -323,9 +479,11 @@
    "note": "Listed on the Volusia County Council calendar (volusia.org). Public participation welcome.",
    "official_source": "https://www.volusia.org/government/county-council/county-council-meetings/county-council-calendar.stml",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Volusia County",
-   "id": "vol-2026-12-15-1600"
+   "id": "vol-2026-12-15-1600",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-12-14",
@@ -337,9 +495,11 @@
    "note": "Listed on the City of Bunnell calendar (bunnellcity.us).",
    "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "bun-2026-12-14-1900"
+   "id": "bun-2026-12-14-1900",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-12-14",
@@ -351,9 +511,11 @@
    "note": "On the county's adopted 2026 meeting schedule and its CivicClerk meeting calendar. Agenda not yet posted. A 1 p.m. workshop may be added if needed.",
    "official_source": "https://flaglercofl.portal.civicclerk.com/",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "county-2026-12-14-1700"
+   "id": "county-2026-12-14-1700",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-12-14",
@@ -365,9 +527,11 @@
    "note": "Removed Dec. 9: this date came from the district's School Board Meeting Dates document, but it is not on the board's official Board Calendar, which lists the regular meetings on Tuesdays. Not a scheduled meeting.",
    "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "sb-2026-12-14-1800"
+   "id": "sb-2026-12-14-1800",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-12-10",
@@ -379,9 +543,11 @@
    "note": "On the city's 2026 Regular Commission Meeting Schedule (cityofflaglerbeach.com). The only meeting listed for December.",
    "official_source": "https://flaglerbeach-fl.municodemeetings.com/",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "fb-2026-12-10-1730"
+   "id": "fb-2026-12-10-1730",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-12-08",
@@ -393,9 +559,11 @@
    "note": "Listed on the City of Bunnell calendar (bunnellcity.us).",
    "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "bunpza-2026-12-08-1800"
+   "id": "bunpza-2026-12-08-1800",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-12-08",
@@ -407,9 +575,11 @@
    "note": "Listed as a Planning and Development Board meeting on the county's CivicClerk meeting calendar. The board meets the second Tuesday of each month at 6 p.m.",
    "official_source": "https://www.flaglercounty.gov/Government/Boards-and-Committees/Planning-and-Development-Board/Planning-and-Development-Board-Documents",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "pdb-2026-12-08-1800"
+   "id": "pdb-2026-12-08-1800",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-12-08",
@@ -423,7 +593,9 @@
    "first_seen": "2026-10-22",
    "last_seen": "2026-12-09",
    "area": "Flagler County",
-   "id": "sb-2026-12-08-1500"
+   "id": "sb-2026-12-08-1500",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-12-08",
@@ -435,9 +607,11 @@
    "note": "On the School Board's official Board Calendar (flaglerschools.com), 1 to 3 p.m. Time corrected Dec. 9 (earlier listed here as 3 p.m.).",
    "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "sb-2026-12-08-1300"
+   "id": "sb-2026-12-08-1300",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-12-08",
@@ -449,9 +623,11 @@
    "note": "On the School Board's official Board Calendar (flaglerschools.com), 6 to 8 p.m. The board's December regular meeting. Added Dec. 9.",
    "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "sb-2026-12-08-1800"
+   "id": "sb-2026-12-08-1800",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-12-08",
@@ -463,9 +639,11 @@
    "note": "Listed on the city's 2026 City Council meetings page.",
    "official_source": "https://www.palmcoast.gov/agendas",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "pc-2026-12-08-0900"
+   "id": "pc-2026-12-08-0900",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-12-07",
@@ -477,9 +655,11 @@
    "note": "Listed on the county's 2026 BOCC meeting calendar (9 to 11 a.m.). The county's Planning & Zoning page lists the adoption hearing for the draft Flagler 2050 Comprehensive Plan on Dec. 7. Open to the public; streams on YouTube. Agenda questions: Agendas@FlaglerCounty.gov, 386-313-4001.",
    "official_source": "https://flaglercofl.portal.civicclerk.com/",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "county-2026-12-07-0900"
+   "id": "county-2026-12-07-0900",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-12-01",
@@ -491,9 +671,11 @@
    "note": "Listed on the city's 2026 City Council meetings page.",
    "official_source": "https://www.palmcoast.gov/agendas",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "pc-2026-12-01-1800"
+   "id": "pc-2026-12-01-1800",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-12-01",
@@ -505,9 +687,11 @@
    "note": "Listed on the Volusia County Council calendar (volusia.org). Public participation welcome.",
    "official_source": "https://www.volusia.org/government/county-council/county-council-meetings/county-council-calendar.stml",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Volusia County",
-   "id": "vol-2026-12-01-0900"
+   "id": "vol-2026-12-01-0900",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-11-26",
@@ -521,7 +705,9 @@
    "first_seen": "2026-10-19",
    "last_seen": "2026-11-10",
    "area": "Flagler County",
-   "id": "fb-2026-11-26-1730"
+   "id": "fb-2026-11-26-1730",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-11-24",
@@ -535,7 +721,9 @@
    "first_seen": "2026-10-19",
    "last_seen": "2026-10-22",
    "area": "Flagler County",
-   "id": "sb-2026-11-24-1800"
+   "id": "sb-2026-11-24-1800",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-11-24",
@@ -549,7 +737,9 @@
    "first_seen": "2026-10-20",
    "last_seen": "2026-10-22",
    "area": "Flagler County",
-   "id": "sb-2026-11-24-1300"
+   "id": "sb-2026-11-24-1300",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-11-23",
@@ -561,9 +751,11 @@
    "note": "",
    "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "bun-2026-11-23-1900"
+   "id": "bun-2026-11-23-1900",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-11-17",
@@ -575,9 +767,11 @@
    "note": "On the School Board's official calendar (flaglerschools.com). Scheduled a week earlier than the usual fourth Tuesday (Nov. 24).",
    "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "sb-2026-11-17-1300"
+   "id": "sb-2026-11-17-1300",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-11-17",
@@ -589,9 +783,11 @@
    "note": "On the School Board's official calendar (flaglerschools.com). Scheduled a week earlier than the usual fourth Tuesday (Nov. 24).",
    "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "sb-2026-11-17-1800"
+   "id": "sb-2026-11-17-1800",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-11-17",
@@ -603,9 +799,11 @@
    "note": "Listed on the city's 2026 City Council meetings page.",
    "official_source": "https://www.palmcoast.gov/agendas",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "pc-2026-11-17-0900"
+   "id": "pc-2026-11-17-0900",
+   "outcome": "The council certified the final 2026 general election results, swore in members for District seats 2, 3 and 4, and appointed Ty Miller vice mayor on a 4–1 vote, per the official minutes.",
+   "minutes_url": "https://agendas.palmcoastgov.com/meetings/2026/11/123_M_City_Council_26-11-17_Minutes.pdf"
   },
   {
    "date": "2026-11-16",
@@ -617,9 +815,11 @@
    "note": "Listed on the county's 2026 meeting calendar (5 to 8 p.m.). Open to the public; streams on YouTube. A 1 p.m. workshop may be added if needed.",
    "official_source": "https://flaglercofl.portal.civicclerk.com/",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "county-2026-11-16-1700"
+   "id": "county-2026-11-16-1700",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-11-12",
@@ -631,9 +831,11 @@
    "note": "On the city's 2026 Regular Commission Meeting Schedule (cityofflaglerbeach.com).",
    "official_source": "https://flaglerbeach-fl.municodemeetings.com/",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "fb-2026-11-12-1730"
+   "id": "fb-2026-11-12-1730",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-11-10",
@@ -645,9 +847,11 @@
    "note": "On the School Board's official calendar (flaglerschools.com).",
    "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "sb-2026-11-10-1500"
+   "id": "sb-2026-11-10-1500",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-11-10",
@@ -661,7 +865,9 @@
    "first_seen": "2026-10-19",
    "last_seen": "2026-10-22",
    "area": "Flagler County",
-   "id": "sb-2026-11-10-1800"
+   "id": "sb-2026-11-10-1800",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-11-10",
@@ -673,9 +879,11 @@
    "note": "Canceled, per the city's 2026 City Council meetings page.",
    "official_source": "https://www.palmcoast.gov/agendas",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "pc-2026-11-10-0900"
+   "id": "pc-2026-11-10-0900",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-11-09",
@@ -687,9 +895,11 @@
    "note": "",
    "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "bun-2026-11-09-1900"
+   "id": "bun-2026-11-09-1900",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-11-09",
@@ -701,9 +911,11 @@
    "note": "County Engineering and its consultant present the design and alternatives for dune reconstruction and beach renourishment from north of Varn Park to Washington Oaks Gardens State Park. Announced by Flagler County on Oct. 28.",
    "official_source": "https://flaglercofl.portal.civicclerk.com/",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "county-2026-11-09-1500"
+   "id": "county-2026-11-09-1500",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-11-09",
@@ -715,9 +927,11 @@
    "note": "Open 5 to 7 p.m. Public community meeting on the Reach 3 design and alternatives (north of Varn Park to Washington Oaks Gardens State Park). Announced by Flagler County on Oct. 28.",
    "official_source": "https://flaglercofl.portal.civicclerk.com/",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "county-2026-11-09-1700"
+   "id": "county-2026-11-09-1700",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-11-03",
@@ -729,9 +943,11 @@
    "note": "Falls on Election Day; the date may change.",
    "official_source": "https://www.palmcoast.gov/agendas",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "pc-2026-11-03-1800"
+   "id": "pc-2026-11-03-1800",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-11-02",
@@ -743,9 +959,11 @@
    "note": "On the county's adopted 2026 meeting schedule. A 1 p.m. workshop may be added if needed.",
    "official_source": "https://flaglercofl.portal.civicclerk.com/",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "county-2026-11-02-0900"
+   "id": "county-2026-11-02-0900",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-10-28",
@@ -757,9 +975,11 @@
    "note": "Quasi-judicial appeal hearing on 18 appeals. Agenda and hearing materials post on the city's Agendas & Minutes page. Overflow parking at 2301 Commerce Pkwy.",
    "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "bun-2026-10-28-0900"
+   "id": "bun-2026-10-28-0900",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-10-27",
@@ -771,9 +991,11 @@
    "note": "On the School Board's official calendar (flaglerschools.com).",
    "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "sb-2026-10-27-1300"
+   "id": "sb-2026-10-27-1300",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-10-27",
@@ -785,9 +1007,11 @@
    "note": "On the School Board's official calendar (flaglerschools.com).",
    "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "sb-2026-10-27-1800"
+   "id": "sb-2026-10-27-1800",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-10-26",
@@ -799,9 +1023,11 @@
    "note": "Listed on the City of Bunnell calendar.",
    "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "bun-2026-10-26-1900"
+   "id": "bun-2026-10-26-1900",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-10-22",
@@ -813,9 +1039,11 @@
    "note": "",
    "official_source": "https://flaglerbeach-fl.municodemeetings.com/",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "fb-2026-10-22-1730"
+   "id": "fb-2026-10-22-1730",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-10-20",
@@ -827,9 +1055,11 @@
    "note": "Announced by the City of Palm Coast.",
    "official_source": "https://www.palmcoast.gov/agendas",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "pc-2026-10-20-0900"
+   "id": "pc-2026-10-20-0900",
+   "outcome": "",
+   "minutes_url": ""
   },
   {
    "date": "2026-10-19",
@@ -841,9 +1071,11 @@
    "note": "On the county's adopted 2026 meeting schedule.",
    "official_source": "https://flaglercofl.portal.civicclerk.com/",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "area": "Flagler County",
-   "id": "county-2026-10-19-1700"
+   "id": "county-2026-10-19-1700",
+   "outcome": "",
+   "minutes_url": ""
   }
  ]
 }

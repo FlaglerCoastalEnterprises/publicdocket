@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "changes": [
   {
    "type": "new",
@@ -240,6 +240,87 @@
    "date": "2026-12-14",
    "time": "6:00 p.m.",
    "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-10",
+   "body": "Flagler Beach City Commission",
+   "body_key": "fb",
+   "title": "Regular meeting",
+   "date": "2027-02-11",
+   "time": "5:30 p.m.",
+   "official_source": "https://flaglerbeach-fl.municodemeetings.com/"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-10",
+   "body": "Bunnell City Commission",
+   "body_key": "bun",
+   "title": "Regular meeting",
+   "date": "2027-02-08",
+   "time": "7:00 p.m.",
+   "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-10",
+   "body": "Bunnell Planning, Zoning and Appeals Board",
+   "body_key": "bunpza",
+   "title": "Regular meeting",
+   "date": "2027-02-02",
+   "time": "6:00 p.m.",
+   "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-10",
+   "body": "Flagler County Board of County Commissioners",
+   "body_key": "county",
+   "title": "Regular meeting",
+   "date": "2027-02-01",
+   "time": "9:00 a.m.",
+   "official_source": "https://flaglercofl.portal.civicclerk.com/"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-10",
+   "body": "Flagler Beach City Commission",
+   "body_key": "fb",
+   "title": "Regular meeting",
+   "date": "2027-01-28",
+   "time": "5:30 p.m.",
+   "official_source": "https://flaglerbeach-fl.municodemeetings.com/"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-10",
+   "body": "Flagler Beach City Commission",
+   "body_key": "fb",
+   "title": "Regular meeting",
+   "date": "2027-01-14",
+   "time": "5:30 p.m.",
+   "official_source": "https://flaglerbeach-fl.municodemeetings.com/"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-10",
+   "body": "Bunnell Planning, Zoning and Appeals Board",
+   "body_key": "bunpza",
+   "title": "Regular meeting",
+   "date": "2027-01-05",
+   "time": "6:00 p.m.",
+   "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  },
+  {
+   "type": "agenda-posted",
+   "detected": "2026-12-10",
+   "body": "Palm Coast City Council",
+   "body_key": "pc",
+   "title": "Public notice: Joint City/County Workshop, Dec. 18",
+   "date": "2026-12-18",
+   "time": "4:00 p.m.",
+   "url": "https://agendas.palmcoastgov.com/meetings/2026/12/123_A_City_Council_26-12-18.pdf",
+   "official_source": "https://www.palmcoast.gov/agendas"
   }
  ]
 }

@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:county-2026-12-14-1700@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261209T104944Z
+DTSTAMP:20261210T104848Z
 DTSTART;TZID=America/New_York:20261214T170000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Regular meeting
@@ -37,7 +37,7 @@ URL:https://flaglercofl.portal.civicclerk.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:county-2027-01-11-1700@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261209T104944Z
+DTSTAMP:20261210T104848Z
 DTSTART;TZID=America/New_York:20270111T170000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Regular meeting
@@ -50,7 +50,7 @@ URL:https://flaglercofl.portal.civicclerk.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:county-2027-01-25-1500@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261209T104944Z
+DTSTAMP:20261210T104848Z
 DTSTART;TZID=America/New_York:20270125T150000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Workshop
@@ -58,6 +58,19 @@ LOCATION:Government Services Bldg. 2\, 1769 E. Moody Blvd.\, Bunnell
 DESCRIPTION:Listed on the county's CivicClerk meeting calendar.\nLength is
   approximate (about two hours) unless the official source says otherwise.
  \nOfficial source: https://flaglercofl.portal.civicclerk.com/
+URL:https://flaglercofl.portal.civicclerk.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:county-2027-02-01-0900@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261210T104848Z
+DTSTART;TZID=America/New_York:20270201T090000
+DURATION:PT2H
+SUMMARY:Flagler County Board of County Commissioners — Regular meeting
+LOCATION:Government Services Bldg. 2\, 1769 E. Moody Blvd.\, Bunnell
+DESCRIPTION:Listed on the county's CivicClerk meeting calendar. A 9 a.m. m
+ eeting. Added Dec. 10.\nLength is approximate (about two hours) unless th
+ e official source says otherwise.\nOfficial source: https://flaglercofl.p
+ ortal.civicclerk.com/
 URL:https://flaglercofl.portal.civicclerk.com/
 END:VEVENT
 END:VCALENDAR
