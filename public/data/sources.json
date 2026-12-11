@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -38,7 +38,7 @@
    "tier_label": "Official record",
    "covers": "County services, news releases, budgets",
    "watch": "News releases, budget documents",
-   "verified": "2026-12-05"
+   "verified": "2026-12-10"
   },
   {
    "name": "Flagler County Emergency Management",
@@ -88,7 +88,7 @@
    "tier_label": "Official record",
    "covers": "Public safety news, arrests, budget",
    "watch": "News releases",
-   "verified": "2026-11-28"
+   "verified": "2026-12-10"
   },
   {
    "name": "Flagler County Supervisor of Elections",
@@ -174,7 +174,7 @@
    "tier_label": "Official record",
    "covers": "City news, projects, budget",
    "watch": "News releases, project updates",
-   "verified": "2026-12-05"
+   "verified": "2026-12-10"
   },
   {
    "name": "City of Bunnell agendas and minutes",
@@ -197,10 +197,11 @@
    "tier_label": "Official record",
    "covers": "City news and services",
    "watch": "News, notices",
-   "verified": "2026-12-05",
+   "verified": "2026-12-10",
    "meetings_url": "https://www.cityofflaglerbeach.com/Calendar.aspx",
    "agenda_url": "https://www.cityofflaglerbeach.com/139/Agendas-Minutes",
-   "platform": "CivicClerk"
+   "platform": "CivicClerk",
+   "bot_access": "open"
   },
   {
    "name": "Flagler Beach meeting portal",
@@ -269,7 +270,7 @@
    "tier_label": "Established newsroom",
    "covers": "Daily local news across the county",
    "watch": "Use as a lead; confirm with the official record",
-   "verified": "2026-12-05"
+   "verified": "2026-12-10"
   },
   {
    "name": "Palm Coast Observer",
@@ -280,7 +281,8 @@
    "tier_label": "Established newsroom",
    "covers": "Weekly local news for Palm Coast and Flagler",
    "watch": "Use as a lead; confirm with the official record",
-   "verified": "2026-11-29"
+   "verified": "2026-12-10",
+   "note": "Dec 2026: search shows current stories; an automated fetch of one article returned a client error and the Palm Coast section page served a stale copy."
   },
   {
    "name": "Daytona Beach News-Journal",
@@ -347,7 +349,7 @@
    "tier_label": "Official record",
    "covers": "Board of County Commissioners agendas and minutes",
    "watch": "Items near the Flagler line",
-   "verified": "2026-12-06",
+   "verified": "2026-12-10",
    "note": "Page now gives only the meeting schedule (1st and 3rd Tuesdays) and a records phone number; agendas are not listed inline."
   },
   {
@@ -686,7 +688,7 @@
    "tier_label": "Established newsroom",
    "covers": "Public radio news for South Florida",
    "watch": "State leads",
-   "verified": "2026-11-29"
+   "verified": "2026-12-10"
   },
   {
    "name": "Executive Office of the Governor",
@@ -830,7 +832,7 @@
    "tier_label": "Established newsroom",
    "covers": "Nonprofit coverage of state government",
    "watch": "State leads",
-   "verified": "2026-11-26"
+   "verified": "2026-12-10"
   },
   {
    "name": "Florida Politics",
@@ -841,7 +843,7 @@
    "tier_label": "Established newsroom",
    "covers": "State politics and the Legislature",
    "watch": "State leads",
-   "verified": "2026-11-26"
+   "verified": "2026-12-10"
   },
   {
    "name": "News Service of Florida",
@@ -1260,7 +1262,7 @@
    "tier_label": "Official record",
    "covers": "Dates, times and places of County Commission meetings, workshops, advisory boards and hearings, including cancellations",
    "watch": "New and canceled meetings in the next 14 days",
-   "verified": "2026-12-07",
+   "verified": "2026-12-10",
    "meetings_url": "https://www.flaglercounty.gov/Government/Board-of-County-Commissioners/Meetings-Agendas-Summaries",
    "bot_access": "open"
   },

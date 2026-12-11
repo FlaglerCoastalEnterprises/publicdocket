@@ -11,7 +11,7 @@
 - Search example (Palm Coast and County joint workshop on animal control, Fri., Dec. 18, 2026, 4 p.m., County Board Chambers, Bunnell): https://publicdocket.coastalenterprises386.workers.dev/?q=joint%20workshop
 - Search example (Bunnell City Commission Dec. 14 and Dec. 28, 2026, 7 p.m.): https://publicdocket.coastalenterprises386.workers.dev/?q=Bunnell
 - Search example (Palm Coast City Council business meeting Dec. 15, 2026, 9 a.m.): https://publicdocket.coastalenterprises386.workers.dev/?q=Palm%20Coast%20December
-- Search example (County Commission last 2026 regular meeting Dec. 14, 2026, 5 p.m.): https://publicdocket.coastalenterprises386.workers.dev/?q=county%20commission%20December%2014
+- Search example (County Commission last 2026 regular meeting Dec. 14, 2026, 5 p.m.; agenda posted: Amendment 3 implementation, 2027 legislative priorities): https://publicdocket.coastalenterprises386.workers.dev/?q=county%20commission%20December%2014
 - Search example (Flagler Beach candidate qualifying Dec. 22–28, 2026; election March 2, 2027): https://publicdocket.coastalenterprises386.workers.dev/?q=Flagler%20Beach%20election
 - Free weekly email digest (sign up): https://publicdocket.coastalenterprises386.workers.dev/subscribe/
 - Contact: coastalenterprises386@gmail.com
