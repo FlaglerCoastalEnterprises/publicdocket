@@ -23,22 +23,24 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:county-2026-12-14-1700@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104905Z
+DTSTAMP:20261211T104736Z
 DTSTART;TZID=America/New_York:20261214T170000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Regular meeting
 LOCATION:Board Chambers\, Government Services Bldg. 2\, 1769 E. Moody Blvd
  .\, Bunnell
 DESCRIPTION:On the county's adopted 2026 meeting schedule and its CivicCle
- rk meeting calendar. Agenda not yet posted. A 1 p.m. workshop may be adde
- d if needed.\nLength is approximate (about two hours) unless the official
-  source says otherwise.\nOfficial source: https://flaglercofl.portal.civi
- cclerk.com/
+ rk meeting calendar. Agenda posted Dec. 10: 2027 legislative priorities\,
+  Amendment 3 implementation (citizens committee and ranking of county ope
+ rations)\, FY 2027-28 budget calendar\, and two rescue vehicle purchases 
+ (up to $860\,000).\nLength is approximate (about two hours) unless the of
+ ficial source says otherwise.\nOfficial source: https://flaglercofl.porta
+ l.civicclerk.com/
 URL:https://flaglercofl.portal.civicclerk.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:county-2027-01-11-1700@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104905Z
+DTSTAMP:20261211T104736Z
 DTSTART;TZID=America/New_York:20270111T170000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Regular meeting
@@ -52,7 +54,7 @@ URL:https://flaglercofl.portal.civicclerk.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:county-2027-01-25-1500@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104905Z
+DTSTAMP:20261211T104736Z
 DTSTART;TZID=America/New_York:20270125T150000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Workshop
@@ -65,7 +67,7 @@ URL:https://flaglercofl.portal.civicclerk.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:county-2027-02-01-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104905Z
+DTSTAMP:20261211T104736Z
 DTSTART;TZID=America/New_York:20270201T090000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Regular meeting

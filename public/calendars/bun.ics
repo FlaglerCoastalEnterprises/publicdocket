@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bun-2026-12-14-1900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104905Z
+DTSTAMP:20261211T104736Z
 DTSTART;TZID=America/New_York:20261214T190000
 DURATION:PT2H
 SUMMARY:Bunnell City Commission — Regular meeting
@@ -35,7 +35,7 @@ URL:https://www.bunnellcity.us/1479/Agendas-Minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:bun-2026-12-28-1900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104905Z
+DTSTAMP:20261211T104736Z
 DTSTART;TZID=America/New_York:20261228T190000
 DURATION:PT2H
 SUMMARY:Bunnell City Commission — Regular meeting
@@ -47,7 +47,7 @@ URL:https://www.bunnellcity.us/1479/Agendas-Minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:bun-2027-01-11-1900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104905Z
+DTSTAMP:20261211T104736Z
 DTSTART;TZID=America/New_York:20270111T190000
 DURATION:PT2H
 SUMMARY:Bunnell City Commission — Regular meeting
@@ -59,7 +59,7 @@ URL:https://www.bunnellcity.us/1479/Agendas-Minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:bun-2027-01-25-1900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104905Z
+DTSTAMP:20261211T104736Z
 DTSTART;TZID=America/New_York:20270125T190000
 DURATION:PT2H
 SUMMARY:Bunnell City Commission — Regular meeting
@@ -71,7 +71,7 @@ URL:https://www.bunnellcity.us/1479/Agendas-Minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:bun-2027-02-08-1900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104905Z
+DTSTAMP:20261211T104736Z
 DTSTART;TZID=America/New_York:20270208T190000
 DURATION:PT2H
 SUMMARY:Bunnell City Commission — Regular meeting
@@ -79,6 +79,19 @@ LOCATION:Board Chambers\, 2400 Commerce Pkwy.\, Bunnell
 DESCRIPTION:Listed on the City of Bunnell calendar (bunnellcity.us).\nLeng
  th is approximate (about two hours) unless the official source says other
  wise.\nOfficial source: https://www.bunnellcity.us/1479/Agendas-Minutes
+URL:https://www.bunnellcity.us/1479/Agendas-Minutes
+END:VEVENT
+BEGIN:VEVENT
+UID:bun-2027-02-22-1900@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261211T104736Z
+DTSTART;TZID=America/New_York:20270222T190000
+DURATION:PT2H
+SUMMARY:Bunnell City Commission — Regular meeting
+LOCATION:Board Chambers\, 2400 Commerce Pkwy.\, Bunnell
+DESCRIPTION:Listed on the City of Bunnell calendar (bunnellcity.us). Added
+  Dec. 11.\nLength is approximate (about two hours) unless the official so
+ urce says otherwise.\nOfficial source: https://www.bunnellcity.us/1479/Ag
+ endas-Minutes
 URL:https://www.bunnellcity.us/1479/Agendas-Minutes
 END:VEVENT
 END:VCALENDAR

@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pc-2026-12-15-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104905Z
+DTSTAMP:20261211T104736Z
 DTSTART;TZID=America/New_York:20261215T090000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Business meeting
@@ -35,7 +35,7 @@ URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2026-12-18-1600@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104905Z
+DTSTAMP:20261211T104736Z
 DTSTART;TZID=America/New_York:20261218T160000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Joint City/County workshop
@@ -52,7 +52,7 @@ URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2027-01-05-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104905Z
+DTSTAMP:20261211T104736Z
 DTSTART;TZID=America/New_York:20270105T180000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Business meeting
@@ -64,7 +64,7 @@ URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2027-01-12-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104905Z
+DTSTAMP:20261211T104736Z
 DTSTART;TZID=America/New_York:20270112T090000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Workshop
@@ -79,7 +79,7 @@ URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2027-01-19-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261210T104905Z
+DTSTAMP:20261211T104736Z
 DTSTART;TZID=America/New_York:20270119T090000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Business meeting

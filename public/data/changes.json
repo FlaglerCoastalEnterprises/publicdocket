@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "changes": [
   {
    "type": "new",
@@ -321,6 +321,37 @@
    "time": "4:00 p.m.",
    "url": "https://agendas.palmcoastgov.com/meetings/2026/12/123_A_City_Council_26-12-18.pdf",
    "official_source": "https://www.palmcoast.gov/agendas"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-11",
+   "body": "Flagler Beach City Commission",
+   "body_key": "fb",
+   "title": "Regular meeting",
+   "date": "2027-02-25",
+   "time": "5:30 p.m.",
+   "official_source": "https://flaglerbeach-fl.municodemeetings.com/"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-11",
+   "body": "Bunnell City Commission",
+   "body_key": "bun",
+   "title": "Regular meeting",
+   "date": "2027-02-22",
+   "time": "7:00 p.m.",
+   "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  },
+  {
+   "type": "agenda-posted",
+   "detected": "2026-12-11",
+   "body": "Flagler County Board of County Commissioners",
+   "body_key": "county",
+   "title": "County Commission agenda, Dec. 14, 2026",
+   "date": "2026-12-14",
+   "time": "5:00 p.m.",
+   "url": "https://flaglercofl.portal.civicclerk.com/event/1016/files/agenda/3129",
+   "official_source": "https://flaglercofl.portal.civicclerk.com/"
   }
  ]
 }
