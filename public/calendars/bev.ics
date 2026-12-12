@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flagler Coastal Enterprises//PublicDocket//EN
+X-WR-CALNAME:PublicDocket — Beverly Beach Town Commission
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bev-2027-01-04-1800@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261212T105008Z
+DTSTART;TZID=America/New_York:20270104T180000
+DURATION:PT2H
+SUMMARY:Beverly Beach Town Commission — Regular Town Commission meeting
+LOCATION:Meeting hall behind Town Hall\, 2735 N. Oceanshore Blvd. (A1A)\, 
+ Beverly Beach
+DESCRIPTION:Listed under Upcoming Meetings on the Town of Beverly Beach we
+ bsite (mybeverlybeach.org). Open to the public\; anyone needing special a
+ ccommodations should call Town Hall\, (386) 439-6888\, 72 hours ahead. Ad
+ ded Dec. 12.\nLength is approximate (about two hours) unless the official
+  source says otherwise.\nOfficial source: https://mybeverlybeach.org/news
+ -%26-announcements
+URL:https://mybeverlybeach.org/news-%26-announcements
+END:VEVENT
+END:VCALENDAR

@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:county-2026-12-14-1700@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20261214T170000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Regular meeting
@@ -40,7 +40,7 @@ URL:https://flaglercofl.portal.civicclerk.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:bun-2026-12-14-1900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20261214T190000
 DURATION:PT2H
 SUMMARY:Bunnell City Commission — Regular meeting
@@ -52,19 +52,24 @@ URL:https://www.bunnellcity.us/1479/Agendas-Minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2026-12-15-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20261215T090000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Business meeting
-LOCATION:City Hall\, 160 Lake Ave.\, Palm Coast
-DESCRIPTION:Listed on the city's 2026 City Council meetings page.\nLength 
- is approximate (about two hours) unless the official source says otherwis
- e.\nOfficial source: https://www.palmcoast.gov/agendas
+LOCATION:City Hall – Jon Netts Community Wing\, 160 Lake Ave.\, Palm Coa
+ st
+DESCRIPTION:Listed on the city's 2026 City Council meetings page. Agenda p
+ osted Dec. 11: a $164.3 million construction price and contingency for th
+ e Wastewater Treatment Facility No. 1 expansion\, a $7.3 million Water Tr
+ eatment Plant No. 3 expansion contract\, well rehabilitation\, a real est
+ ate broker for city-owned property\, and changes to council meeting rules
+ .\nLength is approximate (about two hours) unless the official source say
+ s otherwise.\nOfficial source: https://www.palmcoast.gov/agendas
 URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2026-12-18-1600@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20261218T160000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Joint City/County workshop
@@ -81,7 +86,7 @@ URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:bun-2026-12-28-1900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20261228T190000
 DURATION:PT2H
 SUMMARY:Bunnell City Commission — Regular meeting
@@ -92,8 +97,24 @@ DESCRIPTION:Listed on the City of Bunnell calendar (bunnellcity.us).\nLeng
 URL:https://www.bunnellcity.us/1479/Agendas-Minutes
 END:VEVENT
 BEGIN:VEVENT
+UID:bev-2027-01-04-1800@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261212T105008Z
+DTSTART;TZID=America/New_York:20270104T180000
+DURATION:PT2H
+SUMMARY:Beverly Beach Town Commission — Regular Town Commission meeting
+LOCATION:Meeting hall behind Town Hall\, 2735 N. Oceanshore Blvd. (A1A)\, 
+ Beverly Beach
+DESCRIPTION:Listed under Upcoming Meetings on the Town of Beverly Beach we
+ bsite (mybeverlybeach.org). Open to the public\; anyone needing special a
+ ccommodations should call Town Hall\, (386) 439-6888\, 72 hours ahead. Ad
+ ded Dec. 12.\nLength is approximate (about two hours) unless the official
+  source says otherwise.\nOfficial source: https://mybeverlybeach.org/news
+ -%26-announcements
+URL:https://mybeverlybeach.org/news-%26-announcements
+END:VEVENT
+BEGIN:VEVENT
 UID:bunpza-2027-01-05-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270105T180000
 DURATION:PT2H
 SUMMARY:Bunnell Planning\, Zoning and Appeals Board — Regular meeting
@@ -105,7 +126,7 @@ URL:https://www.bunnellcity.us/1479/Agendas-Minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2027-01-05-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270105T180000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Business meeting
@@ -117,7 +138,7 @@ URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:county-2027-01-11-1700@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270111T170000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Regular meeting
@@ -131,7 +152,7 @@ URL:https://flaglercofl.portal.civicclerk.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:bun-2027-01-11-1900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270111T190000
 DURATION:PT2H
 SUMMARY:Bunnell City Commission — Regular meeting
@@ -143,7 +164,7 @@ URL:https://www.bunnellcity.us/1479/Agendas-Minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:sb-2027-01-12-1500@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270112T150000
 DURATION:PT2H
 SUMMARY:Flagler County School Board — Agenda workshop
@@ -156,7 +177,7 @@ URL:https://go.boarddocs.com/fla/flcsd/Board.nsf/Public
 END:VEVENT
 BEGIN:VEVENT
 UID:pdb-2027-01-12-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270112T180000
 DURATION:PT2H
 SUMMARY:Flagler County Planning and Development Board — Regular meeting
@@ -173,7 +194,7 @@ URL:https://www.flaglercounty.gov/Government/Boards-and-Committees/Plannin
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2027-01-12-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270112T090000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Workshop
@@ -188,7 +209,7 @@ URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:fb-2027-01-14-1730@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270114T173000
 DURATION:PT2H
 SUMMARY:Flagler Beach City Commission — Regular meeting
@@ -201,7 +222,7 @@ URL:https://flaglerbeach-fl.municodemeetings.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2027-01-19-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270119T090000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Business meeting
@@ -216,7 +237,7 @@ URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:county-2027-01-25-1500@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270125T150000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Workshop
@@ -229,7 +250,7 @@ URL:https://flaglercofl.portal.civicclerk.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:bun-2027-01-25-1900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270125T190000
 DURATION:PT2H
 SUMMARY:Bunnell City Commission — Regular meeting
@@ -241,7 +262,7 @@ URL:https://www.bunnellcity.us/1479/Agendas-Minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:sb-2027-01-26-1300@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270126T130000
 DURATION:PT2H
 SUMMARY:Flagler County School Board — Information workshop
@@ -255,7 +276,7 @@ URL:https://go.boarddocs.com/fla/flcsd/Board.nsf/Public
 END:VEVENT
 BEGIN:VEVENT
 UID:sb-2027-01-26-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270126T180000
 DURATION:PT2H
 SUMMARY:Flagler County School Board — Regular meeting
@@ -268,7 +289,7 @@ URL:https://go.boarddocs.com/fla/flcsd/Board.nsf/Public
 END:VEVENT
 BEGIN:VEVENT
 UID:fb-2027-01-28-1730@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270128T173000
 DURATION:PT2H
 SUMMARY:Flagler Beach City Commission — Regular meeting
@@ -281,7 +302,7 @@ URL:https://flaglerbeach-fl.municodemeetings.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:county-2027-02-01-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270201T090000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Regular meeting
@@ -295,7 +316,7 @@ URL:https://flaglercofl.portal.civicclerk.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:bunpza-2027-02-02-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270202T180000
 DURATION:PT2H
 SUMMARY:Bunnell Planning\, Zoning and Appeals Board — Regular meeting
@@ -307,7 +328,7 @@ URL:https://www.bunnellcity.us/1479/Agendas-Minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:bun-2027-02-08-1900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270208T190000
 DURATION:PT2H
 SUMMARY:Bunnell City Commission — Regular meeting
@@ -319,7 +340,7 @@ URL:https://www.bunnellcity.us/1479/Agendas-Minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:pdb-2027-02-09-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270209T180000
 DURATION:PT2H
 SUMMARY:Flagler County Planning and Development Board — Regular meeting
@@ -335,7 +356,7 @@ URL:https://www.flaglercounty.gov/Government/Boards-and-Committees/Plannin
 END:VEVENT
 BEGIN:VEVENT
 UID:fb-2027-02-11-1730@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270211T173000
 DURATION:PT2H
 SUMMARY:Flagler Beach City Commission — Regular meeting
@@ -348,7 +369,7 @@ URL:https://flaglerbeach-fl.municodemeetings.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sb-2027-02-16-1500@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270216T150000
 DURATION:PT2H
 SUMMARY:Flagler County School Board — Agenda workshop
@@ -361,7 +382,7 @@ URL:https://go.boarddocs.com/fla/flcsd/Board.nsf/Public
 END:VEVENT
 BEGIN:VEVENT
 UID:bun-2027-02-22-1900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270222T190000
 DURATION:PT2H
 SUMMARY:Bunnell City Commission — Regular meeting
@@ -374,7 +395,7 @@ URL:https://www.bunnellcity.us/1479/Agendas-Minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:sb-2027-02-23-1300@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270223T130000
 DURATION:PT2H
 SUMMARY:Flagler County School Board — Information workshop
@@ -388,7 +409,7 @@ URL:https://go.boarddocs.com/fla/flcsd/Board.nsf/Public
 END:VEVENT
 BEGIN:VEVENT
 UID:sb-2027-02-23-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270223T180000
 DURATION:PT2H
 SUMMARY:Flagler County School Board — Regular meeting
@@ -401,7 +422,7 @@ URL:https://go.boarddocs.com/fla/flcsd/Board.nsf/Public
 END:VEVENT
 BEGIN:VEVENT
 UID:fb-2027-02-25-1730@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270225T173000
 DURATION:PT2H
 SUMMARY:Flagler Beach City Commission — Regular meeting

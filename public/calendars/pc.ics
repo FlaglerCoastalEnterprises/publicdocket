@@ -23,19 +23,24 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pc-2026-12-15-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20261215T090000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Business meeting
-LOCATION:City Hall\, 160 Lake Ave.\, Palm Coast
-DESCRIPTION:Listed on the city's 2026 City Council meetings page.\nLength 
- is approximate (about two hours) unless the official source says otherwis
- e.\nOfficial source: https://www.palmcoast.gov/agendas
+LOCATION:City Hall – Jon Netts Community Wing\, 160 Lake Ave.\, Palm Coa
+ st
+DESCRIPTION:Listed on the city's 2026 City Council meetings page. Agenda p
+ osted Dec. 11: a $164.3 million construction price and contingency for th
+ e Wastewater Treatment Facility No. 1 expansion\, a $7.3 million Water Tr
+ eatment Plant No. 3 expansion contract\, well rehabilitation\, a real est
+ ate broker for city-owned property\, and changes to council meeting rules
+ .\nLength is approximate (about two hours) unless the official source say
+ s otherwise.\nOfficial source: https://www.palmcoast.gov/agendas
 URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2026-12-18-1600@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20261218T160000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Joint City/County workshop
@@ -52,7 +57,7 @@ URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2027-01-05-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270105T180000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Business meeting
@@ -64,7 +69,7 @@ URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2027-01-12-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270112T090000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Workshop
@@ -79,7 +84,7 @@ URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2027-01-19-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270119T090000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Business meeting

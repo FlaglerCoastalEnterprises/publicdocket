@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:county-2026-12-14-1700@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20261214T170000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Regular meeting
@@ -40,7 +40,7 @@ URL:https://flaglercofl.portal.civicclerk.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:county-2027-01-11-1700@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270111T170000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Regular meeting
@@ -54,7 +54,7 @@ URL:https://flaglercofl.portal.civicclerk.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:county-2027-01-25-1500@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270125T150000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Workshop
@@ -67,7 +67,7 @@ URL:https://flaglercofl.portal.civicclerk.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:county-2027-02-01-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261211T104736Z
+DTSTAMP:20261212T105008Z
 DTSTART;TZID=America/New_York:20270201T090000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Regular meeting

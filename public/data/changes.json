@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "changes": [
   {
    "type": "new",
@@ -352,6 +352,38 @@
    "time": "5:00 p.m.",
    "url": "https://flaglercofl.portal.civicclerk.com/event/1016/files/agenda/3129",
    "official_source": "https://flaglercofl.portal.civicclerk.com/"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-12",
+   "body": "Beverly Beach Town Commission",
+   "body_key": "bev",
+   "title": "Regular Town Commission meeting",
+   "date": "2027-01-04",
+   "time": "6:00 p.m.",
+   "official_source": "https://mybeverlybeach.org/news-%26-announcements"
+  },
+  {
+   "type": "agenda-posted",
+   "detected": "2026-12-12",
+   "body": "Beverly Beach Town Commission",
+   "body_key": "bev",
+   "title": "Beverly Beach: upcoming Town Commission meetings",
+   "date": "2027-01-04",
+   "time": "6:00 p.m.",
+   "url": "https://mybeverlybeach.org/news-%26-announcements",
+   "official_source": "https://mybeverlybeach.org/news-%26-announcements"
+  },
+  {
+   "type": "agenda-posted",
+   "detected": "2026-12-12",
+   "body": "Palm Coast City Council",
+   "body_key": "pc",
+   "title": "Palm Coast City Council agenda, Dec. 15, 2026",
+   "date": "2026-12-15",
+   "time": "9:00 a.m.",
+   "url": "https://agendas.palmcoastgov.com/meetings/2026/12/123_A_City_Council_26-12-15.pdf",
+   "official_source": "https://www.palmcoast.gov/agendas"
   }
  ]
 }

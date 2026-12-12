@@ -1,9 +1,9 @@
 {
  "publisher": "PublicDocket by Flagler Coastal Enterprises LLC",
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "license": "Public government information. Summaries by PublicDocket; free to reuse with credit.",
  "note": "Links point to the official government record, which governs. 'No longer listed' means the item was removed before its date (often rescheduled or canceled).",
- "count": 11,
+ "count": 12,
  "bodies": [
   {
    "key": "county",
@@ -136,6 +136,18 @@
    "area": "Flagler County",
    "otr_facility": "bunnell-commission-chambers",
    "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/bunpza.ics"
+  },
+  {
+   "key": "bev",
+   "name": "Beverly Beach Town Commission",
+   "type": "Town commission",
+   "schedule": "Meeting dates posted under Upcoming Meetings on the town website",
+   "location": "Meeting hall behind Town Hall, 2735 N. Oceanshore Blvd. (A1A), Beverly Beach",
+   "official_site": "https://mybeverlybeach.org/news-%26-announcements",
+   "phone": "(386) 439-6888",
+   "area": "Flagler County",
+   "otr_facility": "beverly-beach-town-hall",
+   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/bev.ics"
   }
  ]
 }
