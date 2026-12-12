@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -60,12 +60,12 @@
    "tier_label": "Official record",
    "covers": "Board of County Commissioners meetings",
    "watch": "New agendas, minutes, votes",
-   "verified": "2026-12-08",
+   "verified": "2026-12-11",
    "meetings_url": "https://www.flaglercounty.gov/Government/Board-of-County-Commissioners/Meetings-Agendas-Summaries",
    "agenda_url": "https://flaglercofl.portal.civicclerk.com/",
    "platform": "CivicClerk",
-   "bot_access": "blocked",
-   "note": "The portal is a JavaScript app, but its public API answered on 2026-12-08: https://flaglercofl.api.civicclerk.com/v1/Events lists meetings, agenda files and video. Individual file downloads did not fetch for an automated reader.",
+   "bot_access": "open",
+   "note": "The portal is a JavaScript app, but its public API works: https://flaglercofl.api.civicclerk.com/v1/Events lists meetings and published files, and agenda PDFs download from https://flaglercofl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=<id>,plainText=false) (both worked for an automated reader on 2026-12-11).",
    "publicdocket_body": "county"
   },
   {
@@ -349,8 +349,11 @@
    "tier_label": "Official record",
    "covers": "Board of County Commissioners agendas and minutes",
    "watch": "Items near the Flagler line",
-   "verified": "2026-12-10",
-   "note": "Page now gives only the meeting schedule (1st and 3rd Tuesdays) and a records phone number; agendas are not listed inline."
+   "verified": "2026-12-11",
+   "note": "Listed URL now gives only the meeting schedule (1st and 3rd Tuesdays) and a records phone number. Agendas and minutes are at the agenda_url (verified 2026-12-11). URL kept because check.mjs blocks removing a URL.",
+   "agenda_url": "https://stjohnsclerk.com/board-records/agendas/",
+   "meetings_url": "https://stjohnsclerk.com/board-records/agendas/",
+   "bot_access": "open"
   },
   {
    "name": "City of St. Augustine",
@@ -810,7 +813,7 @@
    "tier_label": "Official record",
    "covers": "Opinions and rulings",
    "watch": "Rulings affecting local government",
-   "verified": "2026-11-26"
+   "verified": "2026-12-11"
   },
   {
    "name": "Florida Public Notices",
@@ -821,7 +824,7 @@
    "tier_label": "Official data and notices",
    "covers": "Statewide legal notices (hearings, bids, ordinances)",
    "watch": "New notices for Flagler County",
-   "verified": "2026-11-26"
+   "verified": "2026-12-11"
   },
   {
    "name": "Florida Phoenix",
@@ -854,7 +857,7 @@
    "tier_label": "Established newsroom",
    "covers": "Wire service covering state government",
    "watch": "State leads",
-   "verified": "2026-11-26"
+   "verified": "2026-12-11"
   },
   {
    "name": "Federal Register",
@@ -865,7 +868,7 @@
    "tier_label": "Official record",
    "covers": "Federal rules and notices",
    "watch": "Rules that reach Florida counties",
-   "verified": "2026-11-26"
+   "verified": "2026-12-11"
   },
   {
    "name": "Congress.gov",
@@ -887,7 +890,7 @@
    "tier_label": "Official data and notices",
    "covers": "Federal grants and contracts by county",
    "watch": "Federal money flowing to Flagler",
-   "verified": "2026-11-26"
+   "verified": "2026-12-11"
   },
   {
    "name": "Grants.gov",
@@ -898,7 +901,7 @@
    "tier_label": "Official data and notices",
    "covers": "Federal grant opportunities",
    "watch": "Grants local governments could seek",
-   "verified": "2026-11-26"
+   "verified": "2026-12-11"
   },
   {
    "name": "U.S. Census Bureau data",
@@ -909,7 +912,7 @@
    "tier_label": "Official data and notices",
    "covers": "Population, housing, income",
    "watch": "New county estimates",
-   "verified": "2026-11-26"
+   "verified": "2026-12-11"
   },
   {
    "name": "Bureau of Labor Statistics",
@@ -1286,9 +1289,11 @@
    "tier_label": "Official record",
    "covers": "Mosquito control special district (Palm Coast, Bunnell, barrier island): spraying, treatments, budget",
    "watch": "Treatment notices, aerial spraying, board meetings, annual reports",
-   "verified": "2026-12-08",
+   "verified": "2026-12-11",
    "meetings_url": "https://flaglermosquito.gov/about/meeting-information/",
-   "bot_access": "open"
+   "bot_access": "open",
+   "agenda_url": "https://flaglermosquito.gov/about/meeting-information/",
+   "platform": "WordPress (agenda PDFs posted under /wp-content/uploads/)"
   },
   {
    "name": "The Florida Trib",
@@ -1301,6 +1306,17 @@
    "watch": "State government and property-tax (Amendment 3) coverage",
    "verified": "2026-12-08",
    "note": "Named editors (Executive Editor Nate Monroe) and a published corrections policy. We use reported facts only."
+  },
+  {
+   "name": "Florida Department of Agriculture and Consumer Services, Mosquito Control",
+   "url": "https://www.fdacs.gov/Business-Services/Mosquito-Control",
+   "region": "state",
+   "area": "Florida",
+   "tier": 1,
+   "tier_label": "Official record",
+   "covers": "State oversight of mosquito control districts; state-supported aerial spraying missions",
+   "watch": "Aerial missions and district rules affecting Flagler",
+   "verified": "2026-12-11"
   }
  ],
  "perspectives": "We read newsrooms from across the political spectrum. A fact is a fact wherever it is reported; opinion is never published as fact, and every lead is confirmed against the official record.",
