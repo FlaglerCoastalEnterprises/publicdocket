@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flagler Coastal Enterprises//PublicDocket//EN
+X-WR-CALNAME:PublicDocket — Town of Marineland Commission
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:mar-2026-12-17-1700@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261213T104848Z
+DTSTART;TZID=America/New_York:20261217T170000
+DURATION:PT2H
+SUMMARY:Town of Marineland Commission — Marina management workshop
+LOCATION:DEP Marineland (GTMNERR) main conference room\, 9741 N. Oceanshor
+ e Blvd.\, Marineland
+DESCRIPTION:Town Commission workshop on management of the town marina\, pe
+ r the posted agenda (townofmarineland.org). Proposals from Latitude Marin
+ as and F3 Marina. Zoom link on the town calendar.\nLength is approximate 
+ (about two hours) unless the official source says otherwise.\nOfficial so
+ urce: https://www.townofmarineland.org/AgendaCenter
+URL:https://www.townofmarineland.org/AgendaCenter
+END:VEVENT
+BEGIN:VEVENT
+UID:mar-2026-12-17-1800@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261213T104848Z
+DTSTART;TZID=America/New_York:20261217T180000
+DURATION:PT2H
+SUMMARY:Town of Marineland Commission — Monthly Town Commission meeting
+LOCATION:GTMNERR (DEP Marineland) main conference room\, 9741 N. Oceanshor
+ e Blvd.\, Marineland
+DESCRIPTION:Listed on the Town of Marineland calendar (townofmarineland.or
+ g). Agenda not yet posted\; the November meeting was held in the GTMNERR 
+ main conference room\, 9741 N. Oceanshore Blvd.\nLength is approximate (a
+ bout two hours) unless the official source says otherwise.\nOfficial sour
+ ce: https://www.townofmarineland.org/AgendaCenter
+URL:https://www.townofmarineland.org/AgendaCenter
+END:VEVENT
+BEGIN:VEVENT
+UID:mar-2027-01-21-1800@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261213T104848Z
+DTSTART;TZID=America/New_York:20270121T180000
+DURATION:PT2H
+SUMMARY:Town of Marineland Commission — Monthly Town Commission meeting
+LOCATION:GTMNERR (DEP Marineland) main conference room\, 9741 N. Oceanshor
+ e Blvd.\, Marineland
+DESCRIPTION:Listed on the Town of Marineland calendar (townofmarineland.or
+ g). Agenda not yet posted.\nLength is approximate (about two hours) unles
+ s the official source says otherwise.\nOfficial source: https://www.towno
+ fmarineland.org/AgendaCenter
+URL:https://www.townofmarineland.org/AgendaCenter
+END:VEVENT
+BEGIN:VEVENT
+UID:mar-2027-02-18-1800@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261213T104848Z
+DTSTART;TZID=America/New_York:20270218T180000
+DURATION:PT2H
+SUMMARY:Town of Marineland Commission — Monthly Town Commission meeting
+LOCATION:GTMNERR (DEP Marineland) main conference room\, 9741 N. Oceanshor
+ e Blvd.\, Marineland
+DESCRIPTION:Listed on the Town of Marineland calendar (townofmarineland.or
+ g). Agenda not yet posted.\nLength is approximate (about two hours) unles
+ s the official source says otherwise.\nOfficial source: https://www.towno
+ fmarineland.org/AgendaCenter
+URL:https://www.townofmarineland.org/AgendaCenter
+END:VEVENT
+END:VCALENDAR

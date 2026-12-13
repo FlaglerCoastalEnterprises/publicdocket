@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "changes": [
   {
    "type": "new",
@@ -384,6 +384,57 @@
    "time": "9:00 a.m.",
    "url": "https://agendas.palmcoastgov.com/meetings/2026/12/123_A_City_Council_26-12-15.pdf",
    "official_source": "https://www.palmcoast.gov/agendas"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-13",
+   "body": "Town of Marineland Commission",
+   "body_key": "mar",
+   "title": "Monthly Town Commission meeting",
+   "date": "2027-02-18",
+   "time": "6:00 p.m.",
+   "official_source": "https://www.townofmarineland.org/AgendaCenter"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-13",
+   "body": "Town of Marineland Commission",
+   "body_key": "mar",
+   "title": "Monthly Town Commission meeting",
+   "date": "2027-01-21",
+   "time": "6:00 p.m.",
+   "official_source": "https://www.townofmarineland.org/AgendaCenter"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-13",
+   "body": "Town of Marineland Commission",
+   "body_key": "mar",
+   "title": "Marina management workshop",
+   "date": "2026-12-17",
+   "time": "5:00 p.m.",
+   "official_source": "https://www.townofmarineland.org/AgendaCenter"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-13",
+   "body": "Town of Marineland Commission",
+   "body_key": "mar",
+   "title": "Monthly Town Commission meeting",
+   "date": "2026-12-17",
+   "time": "6:00 p.m.",
+   "official_source": "https://www.townofmarineland.org/AgendaCenter"
+  },
+  {
+   "type": "agenda-posted",
+   "detected": "2026-12-13",
+   "body": "Town of Marineland Commission",
+   "body_key": "mar",
+   "title": "Marineland marina management workshop agenda, Dec. 17, 2026",
+   "date": "2026-12-17",
+   "time": "5:00 p.m.",
+   "url": "https://www.townofmarineland.org/AgendaCenter/ViewFile/Agenda/_12172026-71",
+   "official_source": "https://www.townofmarineland.org/AgendaCenter"
   }
  ]
 }

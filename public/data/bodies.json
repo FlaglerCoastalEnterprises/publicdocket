@@ -1,9 +1,9 @@
 {
  "publisher": "PublicDocket by Flagler Coastal Enterprises LLC",
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "license": "Public government information. Summaries by PublicDocket; free to reuse with credit.",
  "note": "Links point to the official government record, which governs. 'No longer listed' means the item was removed before its date (often rescheduled or canceled).",
- "count": 12,
+ "count": 13,
  "bodies": [
   {
    "key": "county",
@@ -148,6 +148,18 @@
    "area": "Flagler County",
    "otr_facility": "beverly-beach-town-hall",
    "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/bev.ics"
+  },
+  {
+   "key": "mar",
+   "name": "Town of Marineland Commission",
+   "type": "Town commission",
+   "schedule": "Monthly, usually the third Thursday, 6 p.m. (dates on the town calendar)",
+   "location": "GTMNERR (DEP Marineland) main conference room, 9741 N. Oceanshore Blvd., Marineland",
+   "official_site": "https://www.townofmarineland.org/AgendaCenter",
+   "phone": "",
+   "area": "Flagler County",
+   "otr_facility": "town-of-marineland",
+   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/mar.ics"
   }
  ]
 }
