@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bev-2027-01-04-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261213T104848Z
+DTSTAMP:20261214T104829Z
 DTSTART;TZID=America/New_York:20270104T180000
 DURATION:PT2H
 SUMMARY:Beverly Beach Town Commission — Regular Town Commission meeting

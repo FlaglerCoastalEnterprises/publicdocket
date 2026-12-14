@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "changes": [
   {
    "type": "new",
@@ -435,6 +435,36 @@
    "time": "5:00 p.m.",
    "url": "https://www.townofmarineland.org/AgendaCenter/ViewFile/Agenda/_12172026-71",
    "official_source": "https://www.townofmarineland.org/AgendaCenter"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-14",
+   "body": "Grand Haven Community Development District",
+   "body_key": "ghcdd",
+   "title": "Board of Supervisors meeting",
+   "date": "2027-02-18",
+   "time": "9:00 a.m.",
+   "official_source": "https://www.grandhavencdd.org/meetings"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-14",
+   "body": "Grand Haven Community Development District",
+   "body_key": "ghcdd",
+   "title": "Board of Supervisors workshop",
+   "date": "2027-02-04",
+   "time": "9:00 a.m.",
+   "official_source": "https://www.grandhavencdd.org/meetings"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-14",
+   "body": "Grand Haven Community Development District",
+   "body_key": "ghcdd",
+   "title": "Board of Supervisors meeting",
+   "date": "2027-01-21",
+   "time": "9:00 a.m.",
+   "official_source": "https://www.grandhavencdd.org/meetings"
   }
  ]
 }

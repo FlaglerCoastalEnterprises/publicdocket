@@ -1,9 +1,9 @@
 {
  "publisher": "PublicDocket by Flagler Coastal Enterprises LLC",
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "license": "Public government information. Summaries by PublicDocket; free to reuse with credit.",
  "note": "Links point to the official government record, which governs. 'No longer listed' means the item was removed before its date (often rescheduled or canceled).",
- "count": 13,
+ "count": 14,
  "bodies": [
   {
    "key": "county",
@@ -160,6 +160,18 @@
    "area": "Flagler County",
    "otr_facility": "town-of-marineland",
    "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/mar.ics"
+  },
+  {
+   "key": "ghcdd",
+   "name": "Grand Haven Community Development District",
+   "type": "Special district · community development district",
+   "schedule": "Usually the third Thursday, 9 a.m., plus occasional workshops (dates on the district website)",
+   "location": "Grand Haven Room, Grand Haven Village Center, 2001 Waterside Pkwy., Palm Coast",
+   "official_site": "https://www.grandhavencdd.org/meetings",
+   "phone": "(321) 263-0132 (district manager)",
+   "area": "Flagler County",
+   "otr_facility": "",
+   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/ghcdd.ics"
   }
  ]
 }
