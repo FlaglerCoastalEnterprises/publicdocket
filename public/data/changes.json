@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "changes": [
   {
    "type": "new",
@@ -465,6 +465,46 @@
    "date": "2027-01-21",
    "time": "9:00 a.m.",
    "official_source": "https://www.grandhavencdd.org/meetings"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-15",
+   "body": "East Flagler Mosquito Control District",
+   "body_key": "efmcd",
+   "title": "Regular board meeting",
+   "date": "2027-02-16",
+   "time": "4:00 p.m.",
+   "official_source": "https://flaglermosquito.gov/about/meeting-information/"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-15",
+   "body": "East Flagler Mosquito Control District",
+   "body_key": "efmcd",
+   "title": "Regular board meeting",
+   "date": "2027-01-19",
+   "time": "4:00 p.m.",
+   "official_source": "https://flaglermosquito.gov/about/meeting-information/"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-15",
+   "body": "Flagler Beach City Commission",
+   "body_key": "fb",
+   "title": "City Commission pier workshop",
+   "date": "2027-01-14",
+   "time": "4:30 p.m.",
+   "official_source": "https://flaglerbeach-fl.municodemeetings.com/"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-15",
+   "body": "Bunnell City Commission",
+   "body_key": "bun",
+   "title": "City Commission workshop: Amendment 3 service priorities",
+   "date": "2027-01-07",
+   "time": "6:00 p.m.",
+   "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes"
   }
  ]
 }

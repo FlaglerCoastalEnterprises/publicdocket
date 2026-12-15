@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mar-2026-12-17-1700@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261214T104829Z
+DTSTAMP:20261215T104853Z
 DTSTART;TZID=America/New_York:20261217T170000
 DURATION:PT2H
 SUMMARY:Town of Marineland Commission — Marina management workshop
@@ -38,7 +38,7 @@ URL:https://www.townofmarineland.org/AgendaCenter
 END:VEVENT
 BEGIN:VEVENT
 UID:mar-2026-12-17-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261214T104829Z
+DTSTAMP:20261215T104853Z
 DTSTART;TZID=America/New_York:20261217T180000
 DURATION:PT2H
 SUMMARY:Town of Marineland Commission — Monthly Town Commission meeting
@@ -53,7 +53,7 @@ URL:https://www.townofmarineland.org/AgendaCenter
 END:VEVENT
 BEGIN:VEVENT
 UID:mar-2027-01-21-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261214T104829Z
+DTSTAMP:20261215T104853Z
 DTSTART;TZID=America/New_York:20270121T180000
 DURATION:PT2H
 SUMMARY:Town of Marineland Commission — Monthly Town Commission meeting
@@ -67,7 +67,7 @@ URL:https://www.townofmarineland.org/AgendaCenter
 END:VEVENT
 BEGIN:VEVENT
 UID:mar-2027-02-18-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261214T104829Z
+DTSTAMP:20261215T104853Z
 DTSTART;TZID=America/New_York:20270218T180000
 DURATION:PT2H
 SUMMARY:Town of Marineland Commission — Monthly Town Commission meeting
