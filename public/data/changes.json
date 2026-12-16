@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "changes": [
   {
    "type": "new",
@@ -505,6 +505,27 @@
    "date": "2027-01-07",
    "time": "6:00 p.m.",
    "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-16",
+   "body": "Grand Haven Community Development District",
+   "body_key": "ghcdd",
+   "title": "Board of Supervisors workshop",
+   "date": "2027-01-19",
+   "time": "9:00 a.m.",
+   "official_source": "https://www.grandhavencdd.org/meetings"
+  },
+  {
+   "type": "agenda-posted",
+   "detected": "2026-12-16",
+   "body": "Town of Marineland Commission",
+   "body_key": "mar",
+   "title": "Marineland Town Commission regular meeting agenda, Dec. 17, 2026",
+   "date": "2026-12-17",
+   "time": "5:00 p.m.",
+   "url": "https://www.townofmarineland.org/AgendaCenter/ViewFile/Agenda/_12172026-72",
+   "official_source": "https://www.townofmarineland.org/AgendaCenter"
   }
  ]
 }

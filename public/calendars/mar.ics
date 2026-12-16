@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mar-2026-12-17-1700@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261215T104853Z
+DTSTAMP:20261216T104921Z
 DTSTART;TZID=America/New_York:20261217T170000
 DURATION:PT2H
 SUMMARY:Town of Marineland Commission — Marina management workshop
@@ -38,22 +38,23 @@ URL:https://www.townofmarineland.org/AgendaCenter
 END:VEVENT
 BEGIN:VEVENT
 UID:mar-2026-12-17-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261215T104853Z
+DTSTAMP:20261216T104921Z
 DTSTART;TZID=America/New_York:20261217T180000
 DURATION:PT2H
 SUMMARY:Town of Marineland Commission — Monthly Town Commission meeting
-LOCATION:GTMNERR (DEP Marineland) main conference room\, 9741 N. Oceanshor
+LOCATION:DEP Marineland (GTMNERR) main conference room\, 9741 N. Oceanshor
  e Blvd.\, Marineland
-DESCRIPTION:Listed on the Town of Marineland calendar (townofmarineland.or
- g). Agenda not yet posted\; the November meeting was held in the GTMNERR 
- main conference room\, 9741 N. Oceanshore Blvd.\nLength is approximate (a
- bout two hours) unless the official source says otherwise.\nOfficial sour
- ce: https://www.townofmarineland.org/AgendaCenter
+DESCRIPTION:Regular meeting\, per the posted agenda (townofmarineland.org)
+ . Agenda includes selection of a marina contractor and transition plan\, 
+ the town clerk position\, 2027 legislative priorities and a travel policy
+ . Public comment is on the agenda.\nLength is approximate (about two hour
+ s) unless the official source says otherwise.\nOfficial source: https://w
+ ww.townofmarineland.org/AgendaCenter
 URL:https://www.townofmarineland.org/AgendaCenter
 END:VEVENT
 BEGIN:VEVENT
 UID:mar-2027-01-21-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261215T104853Z
+DTSTAMP:20261216T104921Z
 DTSTART;TZID=America/New_York:20270121T180000
 DURATION:PT2H
 SUMMARY:Town of Marineland Commission — Monthly Town Commission meeting
@@ -67,7 +68,7 @@ URL:https://www.townofmarineland.org/AgendaCenter
 END:VEVENT
 BEGIN:VEVENT
 UID:mar-2027-02-18-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261215T104853Z
+DTSTAMP:20261216T104921Z
 DTSTART;TZID=America/New_York:20270218T180000
 DURATION:PT2H
 SUMMARY:Town of Marineland Commission — Monthly Town Commission meeting
