@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -1050,7 +1050,7 @@
    "watch": "Federal agencies, Congress",
    "note": "News pages are separate from its opinion pages. We use reported facts only.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-15"
   },
   {
    "name": "The Dispatch",
@@ -1102,7 +1102,7 @@
    "watch": "Federal and state policy debates",
    "note": "Includes opinion pages. We use only its reported facts, confirmed against the record.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-15"
   },
   {
    "name": "Reason",
@@ -1115,7 +1115,7 @@
    "watch": "Government spending, regulation, civil liberties",
    "note": "Includes opinion pages. We use only its reported facts, confirmed against the record.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-15"
   },
   {
    "name": "The Atlantic",
@@ -1141,7 +1141,7 @@
    "watch": "How federal policy works",
    "note": "Includes opinion pages. We use only its reported facts, confirmed against the record.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-15"
   },
   {
    "name": "The Nation",
@@ -1154,7 +1154,7 @@
    "watch": "Labor, housing, federal policy debates",
    "note": "Includes opinion pages. We use only its reported facts, confirmed against the record.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-15"
   },
   {
    "name": "ProPublica",
@@ -1167,7 +1167,7 @@
    "watch": "Investigations touching Florida",
    "note": "Nonprofit newsroom. We use reported facts only.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-15"
   },
   {
    "name": "Politico",
@@ -1180,7 +1180,7 @@
    "watch": "Congress, campaigns, Florida politics",
    "note": "We use reported facts only.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-15"
   },
   {
    "name": "Axios",
@@ -1193,7 +1193,7 @@
    "watch": "Federal policy and data",
    "note": "We use reported facts only.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-15"
   },
   {
    "name": "The Hill",
@@ -1206,7 +1206,7 @@
    "watch": "Bills and votes affecting Florida",
    "note": "Includes opinion pages. We use reported facts only.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-15"
   },
   {
    "name": "Bloomberg",
@@ -1219,7 +1219,7 @@
    "watch": "Insurance, municipal bonds, economy",
    "note": "We use reported facts only.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-15"
   },
   {
    "name": "Florida's Voice",
@@ -1352,6 +1352,17 @@
    "watch": "Florida Supreme Court opinions and court funding with a local effect",
    "verified": "2026-12-14",
    "note": "Published by The Florida Bar, a professional association with a named editorial staff; use for reported facts on courts."
+  },
+  {
+   "name": "FOX 35 Orlando (WOFL)",
+   "url": "https://www.fox35orlando.com",
+   "region": "region",
+   "area": "Central Florida",
+   "tier": 3,
+   "tier_label": "Established newsroom",
+   "covers": "Orlando-area TV news, including Flagler and Volusia counties",
+   "watch": "Regional leads; Flagler County tag page https://www.fox35orlando.com/tag/us/fl/flagler-county",
+   "verified": "2026-12-15"
   }
  ],
  "perspectives": "We read newsrooms from across the political spectrum. A fact is a fact wherever it is reported; opinion is never published as fact, and every lead is confirmed against the official record.",
