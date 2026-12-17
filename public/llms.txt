@@ -8,7 +8,7 @@
 - Search example (Flagler Beach City Commission Thu., Jan. 14, 2027, 5:30 p.m.): https://publicdocket.coastalenterprises386.workers.dev/?q=Flagler%20Beach%20January%2014
 - Search example (School Board regular meeting Tue., Jan. 26, 2027, 6 p.m.; agenda workshop Jan. 12, 3 p.m.): https://publicdocket.coastalenterprises386.workers.dev/?q=school%20board
 - Search example (Volusia County Council first 2027 meeting, Thu., Jan. 7, 2027, 9 a.m.): https://publicdocket.coastalenterprises386.workers.dev/?q=Volusia%20County%20Council%20January%207
-- Search example (Palm Coast and County joint workshop on animal control, Fri., Dec. 18, 2026, 4 p.m., County Board Chambers, Bunnell): https://publicdocket.coastalenterprises386.workers.dev/?q=joint%20workshop
+- Search example (Palm Coast and County joint workshop on animal control and an animal shelter funding request (agenda posted Dec. 16), Fri., Dec. 18, 2026, 4 p.m., County Board Chambers, Bunnell): https://publicdocket.coastalenterprises386.workers.dev/?q=joint%20workshop
 - Search example (Bunnell City Commission Dec. 28, 2026, 7 p.m.; Amendment 3 service-priorities workshop Thu., Jan. 7, 2027, 6 p.m.): https://publicdocket.coastalenterprises386.workers.dev/?q=Bunnell
 - Search example (County Commission first 2027 regular meeting Mon., Jan. 11, 2027, 5 p.m., Bunnell): https://publicdocket.coastalenterprises386.workers.dev/?q=county%20commission%20January
 - Search example (East Flagler Mosquito Control District board Tue., Jan. 19, 2027, 4 p.m., 210 Fin Way, Palm Coast): https://publicdocket.coastalenterprises386.workers.dev/?q=mosquito
