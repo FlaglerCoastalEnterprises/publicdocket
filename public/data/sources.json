@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -49,7 +49,9 @@
    "tier_label": "Official record",
    "covers": "Emergency orders, storm and flood response, damage reporting",
    "watch": "Emergency notices, local declarations, road closures, damage assessment",
-   "verified": "2026-11-29"
+   "verified": "2026-11-29",
+   "bot_access": "blocked",
+   "note": "Automated fetch returned 403 on 2026-12-16 (bot block, not a dead link); check by hand."
   },
   {
    "name": "Flagler County Commission agendas and minutes",
@@ -99,7 +101,9 @@
    "tier_label": "Official record",
    "covers": "Elections, candidates, results, voter data",
    "watch": "Qualifying, results, election dates",
-   "verified": "2026-11-29"
+   "verified": "2026-11-29",
+   "bot_access": "blocked",
+   "note": "Automated fetch returned 403 on 2026-12-16 (bot block, not a dead link); check by hand."
   },
   {
    "name": "Flagler County Property Appraiser",
@@ -208,7 +212,8 @@
    "agenda_url": "https://www.cityofflaglerbeach.com/139/Agendas-Minutes",
    "platform": "CivicClerk",
    "bot_access": "open",
-   "note": "Commission agendas and packets are on CivicClerk; the public API https://flaglerbeachfl.api.civicclerk.com/v1/Events lists meetings and files, and PDFs download from https://flaglerbeachfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=<id>,plainText=false) (both worked for an automated reader on 2026-12-13)."
+   "note": "Commission agendas and packets are on CivicClerk; the public API https://flaglerbeachfl.api.civicclerk.com/v1/Events lists meetings and files, and PDFs download from https://flaglerbeachfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=<id>,plainText=false) (both worked for an automated reader on 2026-12-13).",
+   "publicdocket_body": "fb"
   },
   {
    "name": "Flagler Beach meeting portal",
@@ -244,7 +249,8 @@
    "tier_label": "Official record",
    "covers": "Town Commission agendas",
    "watch": "New agendas",
-   "verified": "2026-12-03"
+   "verified": "2026-12-16",
+   "publicdocket_body": "mar"
   },
   {
    "name": "Flagler Cares",
@@ -266,7 +272,9 @@
    "tier_label": "Official data and notices",
    "covers": "Published legal notices tagged Flagler: city hearings and ordinances, community development district meetings",
    "watch": "New notices tagged Flagler",
-   "verified": "2026-11-28"
+   "verified": "2026-11-28",
+   "bot_access": "blocked",
+   "note": "Automated fetch returned 403 on 2026-12-16 (bot block, not a dead link); check by hand."
   },
   {
    "name": "FlaglerLive",
@@ -393,7 +401,7 @@
    "tier_label": "Official record",
    "covers": "State road projects, lane closures in Flagler and Volusia",
    "watch": "New projects, closures, hearings",
-   "verified": "2026-11-29"
+   "verified": "2026-12-16"
   },
   {
    "name": "FDOT District 5 public meeting notices",
@@ -460,7 +468,7 @@
    "tier_label": "Established newsroom",
    "covers": "Jacksonville and Northeast Florida TV news",
    "watch": "Regional leads",
-   "verified": "2026-11-27"
+   "verified": "2026-12-16"
   },
   {
    "name": "First Coast News",
@@ -483,7 +491,7 @@
    "tier_label": "Established newsroom",
    "covers": "Nonprofit Jacksonville-area news",
    "watch": "Regional leads",
-   "verified": "2026-11-29"
+   "verified": "2026-12-16"
   },
   {
    "name": "WJCT News",
@@ -528,7 +536,7 @@
    "tier_label": "Established newsroom",
    "covers": "Orlando and Daytona TV news",
    "watch": "Regional leads",
-   "verified": "2026-11-27"
+   "verified": "2026-12-16"
   },
   {
    "name": "WFTV Channel 9",
@@ -539,7 +547,7 @@
    "tier_label": "Established newsroom",
    "covers": "Orlando and Central Florida TV news",
    "watch": "Regional leads",
-   "verified": "2026-11-27"
+   "verified": "2026-12-16"
   },
   {
    "name": "WKMG News 6 (ClickOrlando)",
@@ -709,7 +717,7 @@
    "tier_label": "Official record",
    "covers": "Bill signings, vetoes, appointments, emergency orders",
    "watch": "Actions naming Flagler or its cities",
-   "verified": "2026-11-27"
+   "verified": "2026-12-16"
   },
   {
    "name": "The Florida Senate",
@@ -1089,7 +1097,7 @@
    "watch": "Congress, federal agencies",
    "note": "Includes opinion pages. We use only its reported facts, confirmed against the record.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-16"
   },
   {
    "name": "National Review",
@@ -1230,9 +1238,10 @@
    "tier_label": "Established newsroom",
    "covers": "Florida politics and policy",
    "watch": "State government and campaigns",
-   "note": "Includes opinion pages. We use only its reported facts, confirmed against the record.",
+   "note": "Includes opinion pages. We use only its reported facts, confirmed against the record. Automated fetch returned 403 on 2026-12-16 (bot block, not a dead link); check by hand.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-11-26",
+   "bot_access": "blocked"
   },
   {
    "name": "Florida Office of Economic and Demographic Research",
@@ -1363,6 +1372,18 @@
    "covers": "Orlando-area TV news, including Flagler and Volusia counties",
    "watch": "Regional leads; Flagler County tag page https://www.fox35orlando.com/tag/us/fl/flagler-county",
    "verified": "2026-12-15"
+  },
+  {
+   "name": "City of Palm Coast newsroom",
+   "url": "https://www.palmcoast.gov/newsroom",
+   "region": "flagler",
+   "area": "Palm Coast",
+   "tier": 1,
+   "tier_label": "Official record",
+   "covers": "City news releases, meeting previews and council decisions (e.g. Dec. 15, 2026 wastewater plant contract)",
+   "watch": "Releases on council votes, contracts, projects and closures",
+   "verified": "2026-12-16",
+   "bot_access": "open"
   }
  ],
  "perspectives": "We read newsrooms from across the political spectrum. A fact is a fact wherever it is reported; opinion is never published as fact, and every lead is confirmed against the official record.",
