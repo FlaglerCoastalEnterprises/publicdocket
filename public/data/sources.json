@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -49,9 +49,9 @@
    "tier_label": "Official record",
    "covers": "Emergency orders, storm and flood response, damage reporting",
    "watch": "Emergency notices, local declarations, road closures, damage assessment",
-   "verified": "2026-11-29",
+   "verified": "2026-12-17",
    "bot_access": "blocked",
-   "note": "Automated fetch returned 403 on 2026-12-16 (bot block, not a dead link); check by hand."
+   "note": "Shell fetch returned 403 on 2026-12-17 (bot block, not a dead link); a browser-style fetch loaded it (HTTP 200) the same day."
   },
   {
    "name": "Flagler County Commission agendas and minutes",
@@ -79,7 +79,9 @@
    "tier_label": "Official record",
    "covers": "Court records, official records, county finances",
    "watch": "Audits, official records",
-   "verified": "2026-12-03"
+   "verified": "2026-12-17",
+   "note": "Shell fetch returned 403 on 2026-12-17 (bot block, not a dead link); a browser-style fetch loaded it (HTTP 200) the same day.",
+   "bot_access": "blocked"
   },
   {
    "name": "Flagler County Sheriff's Office",
@@ -101,9 +103,9 @@
    "tier_label": "Official record",
    "covers": "Elections, candidates, results, voter data",
    "watch": "Qualifying, results, election dates",
-   "verified": "2026-11-29",
+   "verified": "2026-12-17",
    "bot_access": "blocked",
-   "note": "Automated fetch returned 403 on 2026-12-16 (bot block, not a dead link); check by hand."
+   "note": "Shell fetch returned 403 on 2026-12-17 (bot block, not a dead link); a browser-style fetch loaded it (HTTP 200) the same day. Site lists city elections on March 2, 2027."
   },
   {
    "name": "Flagler County Property Appraiser",
@@ -272,9 +274,9 @@
    "tier_label": "Official data and notices",
    "covers": "Published legal notices tagged Flagler: city hearings and ordinances, community development district meetings",
    "watch": "New notices tagged Flagler",
-   "verified": "2026-11-28",
+   "verified": "2026-12-17",
    "bot_access": "blocked",
-   "note": "Automated fetch returned 403 on 2026-12-16 (bot block, not a dead link); check by hand."
+   "note": "Shell fetch returned 403 on 2026-12-17 (bot block, not a dead link); a browser-style fetch loaded it (HTTP 200) the same day. The homepage is an info page (rates, including a Flagler/Volusia rate sheet); search notices by county."
   },
   {
    "name": "FlaglerLive",
@@ -558,7 +560,7 @@
    "tier_label": "Established newsroom",
    "covers": "Central Florida news, including Flagler and Volusia counties",
    "watch": "Flagler County, weather and emergency coverage",
-   "verified": "2026-11-29"
+   "verified": "2026-12-17"
   },
   {
    "name": "Spectrum News 13",
@@ -569,7 +571,8 @@
    "tier_label": "Established newsroom",
    "covers": "Central Florida local news, including Flagler and Volusia",
    "watch": "Flagler County government and development stories",
-   "verified": "2026-11-29"
+   "verified": "2026-12-17",
+   "note": "Homepage redirects to mynews13.com/fl/orlando (checked 2026-12-17)."
   },
   {
    "name": "Action News Jax (WJAX/WFOX)",
@@ -580,7 +583,7 @@
    "tier_label": "Established newsroom",
    "covers": "Jacksonville-area TV news, Northeast Florida and state laws",
    "watch": "State law changes and Northeast Florida stories with a Flagler link",
-   "verified": "2026-11-29"
+   "verified": "2026-12-17"
   },
   {
    "name": "City of Jacksonville",
@@ -1238,9 +1241,9 @@
    "tier_label": "Established newsroom",
    "covers": "Florida politics and policy",
    "watch": "State government and campaigns",
-   "note": "Includes opinion pages. We use only its reported facts, confirmed against the record. Automated fetch returned 403 on 2026-12-16 (bot block, not a dead link); check by hand.",
+   "note": "Includes opinion pages. We use only its reported facts, confirmed against the record. Shell fetch returned 403 on 2026-12-17 (bot block, not a dead link); a browser-style fetch loaded it (HTTP 200) the same day.",
    "perspective": true,
-   "verified": "2026-11-26",
+   "verified": "2026-12-17",
    "bot_access": "blocked"
   },
   {
@@ -1252,7 +1255,8 @@
    "tier_label": "Official data",
    "covers": "Legislature's research office: revenue estimates, property tax (ad valorem) forecasts, county and municipal revenue data, population",
    "watch": "County and municipal revenue estimates, ad valorem conference results, local option tax rates",
-   "verified": "2026-11-30"
+   "verified": "2026-12-17",
+   "note": "Homepage redirects to edr.state.fl.us/Content/ (checked 2026-12-17)."
   },
   {
    "name": "Volusia County Schools",
@@ -1263,7 +1267,9 @@
    "tier_label": "Official record",
    "covers": "Neighboring school district: board meetings, notices, district news",
    "watch": "School Board meeting notices and Board Bites recaps",
-   "verified": "2026-11-30"
+   "verified": "2026-12-17",
+   "note": "Shell fetch returned 403 on 2026-12-17 (bot block, not a dead link); a browser-style fetch loaded it (HTTP 200) the same day.",
+   "bot_access": "blocked"
   },
   {
    "name": "Florida Department of Environmental Protection",

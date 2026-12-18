@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:fb-2027-01-14-1630@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261217T104804Z
+DTSTAMP:20261218T104807Z
 DTSTART;TZID=America/New_York:20270114T163000
 DURATION:PT2H
 SUMMARY:Flagler Beach City Commission — City Commission pier workshop
@@ -38,7 +38,7 @@ URL:https://flaglerbeach-fl.municodemeetings.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:fb-2027-01-14-1730@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261217T104804Z
+DTSTAMP:20261218T104807Z
 DTSTART;TZID=America/New_York:20270114T173000
 DURATION:PT2H
 SUMMARY:Flagler Beach City Commission — Regular meeting
@@ -50,8 +50,24 @@ DESCRIPTION:Listed on the City of Flagler Beach calendar (cityofflaglerbea
 URL:https://flaglerbeach-fl.municodemeetings.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:fb-2027-01-28-1630@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261218T104807Z
+DTSTART;TZID=America/New_York:20270128T163000
+DURATION:PT2H
+SUMMARY:Flagler Beach City Commission — City Commission parking manageme
+ nt workshop
+LOCATION:City Commission Chambers\, City Hall\, 105 S. 2nd St.\, Flagler B
+ each
+DESCRIPTION:Listed on the city's CivicClerk meeting calendar (flaglerbeach
+ fl.portal.civicclerk.com) as the 01/28/2027 City Commission Parking Manag
+ ement Workshop. Agenda not yet posted. Added Dec. 18.\nLength is approxim
+ ate (about two hours) unless the official source says otherwise.\nOfficia
+ l source: https://flaglerbeach-fl.municodemeetings.com/
+URL:https://flaglerbeach-fl.municodemeetings.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:fb-2027-01-28-1730@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261217T104804Z
+DTSTAMP:20261218T104807Z
 DTSTART;TZID=America/New_York:20270128T173000
 DURATION:PT2H
 SUMMARY:Flagler Beach City Commission — Regular meeting
@@ -64,7 +80,7 @@ URL:https://flaglerbeach-fl.municodemeetings.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:fb-2027-02-11-1730@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261217T104804Z
+DTSTAMP:20261218T104807Z
 DTSTART;TZID=America/New_York:20270211T173000
 DURATION:PT2H
 SUMMARY:Flagler Beach City Commission — Regular meeting
@@ -77,7 +93,7 @@ URL:https://flaglerbeach-fl.municodemeetings.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:fb-2027-02-25-1730@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261217T104804Z
+DTSTAMP:20261218T104807Z
 DTSTART;TZID=America/New_York:20270225T173000
 DURATION:PT2H
 SUMMARY:Flagler Beach City Commission — Regular meeting

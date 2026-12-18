@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "changes": [
   {
    "type": "new",
@@ -526,6 +526,16 @@
    "time": "5:00 p.m.",
    "url": "https://www.townofmarineland.org/AgendaCenter/ViewFile/Agenda/_12172026-72",
    "official_source": "https://www.townofmarineland.org/AgendaCenter"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-18",
+   "body": "Flagler Beach City Commission",
+   "body_key": "fb",
+   "title": "City Commission parking management workshop",
+   "date": "2027-01-28",
+   "time": "4:30 p.m.",
+   "official_source": "https://flaglerbeach-fl.municodemeetings.com/"
   }
  ]
 }
