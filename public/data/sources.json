@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -129,7 +129,7 @@
    "tier_label": "Official record",
    "covers": "Tax bills, collections, annual report",
    "watch": "Annual report, tax deadlines",
-   "verified": "2026-12-03"
+   "verified": "2026-12-18"
   },
   {
    "name": "Flagler Schools",
@@ -140,7 +140,7 @@
    "tier_label": "Official record",
    "covers": "School district news and operations",
    "watch": "District announcements",
-   "verified": "2026-12-05",
+   "verified": "2026-12-18",
    "meetings_url": "https://www.flaglerschools.com/364476_2"
   },
   {
@@ -240,7 +240,11 @@
    "tier_label": "Official record",
    "covers": "Town Commission, budget",
    "watch": "Agendas, budget",
-   "verified": "2026-12-03"
+   "verified": "2026-12-18",
+   "meetings_url": "https://mybeverlybeach.org/news-%26-announcements",
+   "agenda_url": "https://mybeverlybeach.org/news-%26-announcements",
+   "platform": "Town website (GoDaddy site builder); meeting dates listed under 'Meetings, news & announcements'; no agenda system found",
+   "bot_access": "open"
   },
   {
    "name": "Town of Marineland",
@@ -263,7 +267,7 @@
    "tier_label": "Official data and notices",
    "covers": "Community assistance, utility help, family support programs",
    "watch": "Seasonal assistance campaigns",
-   "verified": "2026-12-01"
+   "verified": "2026-12-18"
   },
   {
    "name": "Business Observer legal notices (Flagler)",
@@ -322,7 +326,7 @@
    "tier_label": "Official record",
    "covers": "County Council meetings, news",
    "watch": "Council agendas and actions",
-   "verified": "2026-12-06"
+   "verified": "2026-12-18"
   },
   {
    "name": "City of Daytona Beach",
@@ -333,7 +337,7 @@
    "tier_label": "Official record",
    "covers": "City Commission agendas and news",
    "watch": "New agendas",
-   "verified": "2026-12-06"
+   "verified": "2026-12-18"
   },
   {
    "name": "City of Ormond Beach",
@@ -344,7 +348,7 @@
    "tier_label": "Official record",
    "covers": "City Commission agendas and news",
    "watch": "Items touching Flagler (Hunter's Ridge, roads)",
-   "verified": "2026-12-06"
+   "verified": "2026-12-18"
   },
   {
    "name": "St. Johns County Government",
@@ -355,7 +359,7 @@
    "tier_label": "Official record",
    "covers": "County services, news, transparency data",
    "watch": "News releases",
-   "verified": "2026-12-06"
+   "verified": "2026-12-18"
   },
   {
    "name": "St. Johns County Commission agendas",
@@ -426,7 +430,9 @@
    "tier_label": "Official record",
    "covers": "Regional transportation planning, project priorities and funding for Volusia County, Flagler Beach and Beverly Beach",
    "watch": "TPO Board agendas and minutes, project priority lists",
-   "verified": "2026-12-03"
+   "verified": "2026-12-18",
+   "bot_access": "needs-permission",
+   "note": "Homepage loads for plain requests but returned 403 to a browser-style automated fetch (checked 2026-12-18)."
   },
   {
    "name": "St. Johns River Water Management District",
@@ -1280,7 +1286,8 @@
    "tier_label": "Official record",
    "covers": "State environmental regulator: wastewater and drinking water permits, consent orders, beach and land conservation",
    "watch": "News releases; consent orders and permits involving Flagler utilities (e.g., Palm Coast wastewater)",
-   "verified": "2026-12-01"
+   "verified": "2026-12-18",
+   "note": "State Revolving Fund project releases are posted under floridadep.gov/wra/wra/news/ (checked 2026-12-18)."
   },
   {
    "name": "Flagler County public meetings calendar",

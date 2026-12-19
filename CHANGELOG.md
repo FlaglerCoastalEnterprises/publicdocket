@@ -1,5 +1,6 @@
 # Changelog
 
+- Dec 19, 2026: new body `ob` (Ormond Beach City Commission, area "Volusia County"), from the city's official CivicClerk calendar: Jan. 5, Jan. 19 and Feb. 2, 2027 workshops (5 p.m.) and regular meetings (6:30 p.m.); past joint-workshop headline removed; llms.txt examples refreshed. New body key only; no field changes. Not in the Flagler calendar feeds (non-Flagler area, like `vol`).
 - Dec 18, 2026: added Flagler Beach City Commission parking management workshop (Thu., Jan. 28, 2027, 4:30 p.m.) from the city CivicClerk calendar; removed past Marineland Dec. 17 headline; llms.txt example refreshed. No data-format changes.
 - Dec 17, 2026: Joint County/Palm Coast workshop (Dec. 18) agenda posted on the county CivicClerk: new DOCS entry, meeting note, headline and llms.txt example; sitemap and footer dates. No data-format change.
 - Dec 16, 2026: Marineland Dec. 17 regular agenda posted (place + DOCS); Grand Haven CDD Jan. 19 workshop added; Jan. 19 rows re-ordered by time; headlines, llms.txt examples, sitemap refreshed. No data-format change.
