@@ -22,27 +22,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:pc-2026-12-18-1600@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261218T104807Z
-DTSTART;TZID=America/New_York:20261218T160000
-DURATION:PT2H
-SUMMARY:Palm Coast City Council — Joint City/County workshop
-LOCATION:Board Chambers\, Government Services Complex Bldg. 2\, 1769 E. Mo
- ody Blvd.\, Bunnell
-DESCRIPTION:Joint workshop of the Palm Coast City Council and Flagler Coun
- ty Commission on animal control and other topics\, per the official publi
- c notice posted Dec. 10 on the city's agenda page. Location corrected Dec
- . 10: the notice puts it in the County Board Chambers in Bunnell\, not Pa
- lm Coast City Hall as first listed here. Agenda posted Dec. 16 on the cou
- nty's CivicClerk: animal control and an animal shelter legislative fundin
- g request\; public comment\; no decisions expected.\nLength is approximat
- e (about two hours) unless the official source says otherwise.\nOfficial 
- source: https://www.palmcoast.gov/agendas
-URL:https://www.palmcoast.gov/agendas
-END:VEVENT
-BEGIN:VEVENT
 UID:pc-2027-01-05-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261218T104807Z
+DTSTAMP:20261219T105014Z
 DTSTART;TZID=America/New_York:20270105T180000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Business meeting
@@ -54,7 +35,7 @@ URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2027-01-12-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261218T104807Z
+DTSTAMP:20261219T105014Z
 DTSTART;TZID=America/New_York:20270112T090000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Workshop
@@ -67,7 +48,7 @@ URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2027-01-19-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261218T104807Z
+DTSTAMP:20261219T105014Z
 DTSTART;TZID=America/New_York:20270119T090000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Business meeting

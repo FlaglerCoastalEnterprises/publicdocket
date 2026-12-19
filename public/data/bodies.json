@@ -1,9 +1,9 @@
 {
  "publisher": "PublicDocket by Flagler Coastal Enterprises LLC",
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "license": "Public government information. Summaries by PublicDocket; free to reuse with credit.",
  "note": "Links point to the official government record, which governs. 'No longer listed' means the item was removed before its date (often rescheduled or canceled).",
- "count": 15,
+ "count": 16,
  "bodies": [
   {
    "key": "county",
@@ -184,6 +184,18 @@
    "area": "Flagler County",
    "otr_facility": "",
    "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/efmcd.ics"
+  },
+  {
+   "key": "ob",
+   "name": "Ormond Beach City Commission",
+   "type": "City governing board",
+   "schedule": "Usually 1st & 3rd Tuesday, 6:30 p.m.; workshops at 5 p.m. on meeting days (see the city's meeting calendar)",
+   "location": "City Commission Chambers, City Hall, 22 S. Beach St., Ormond Beach",
+   "official_site": "https://www.ormondbeach.org/122/Agendas-Minutes-Meeting-Recordings",
+   "phone": "",
+   "area": "Volusia County",
+   "otr_facility": "",
+   "calendar_url": ""
   }
  ]
 }
