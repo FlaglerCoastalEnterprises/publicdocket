@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -152,10 +152,11 @@
    "tier_label": "Official record",
    "covers": "School Board agendas, minutes, votes",
    "watch": "New agendas and votes",
-   "verified": "2026-12-06",
+   "verified": "2026-12-19",
    "platform": "BoardDocs",
    "bot_access": "blocked",
-   "publicdocket_body": "sb"
+   "publicdocket_body": "sb",
+   "note": "On 2026-12-19 the public page returned HTTP 200 to a standard browser user agent; meeting content loads by script, so bot_access stays 'blocked' for plain automated reads."
   },
   {
    "name": "City of Palm Coast agendas",
@@ -385,7 +386,7 @@
    "tier_label": "Official record",
    "covers": "City Commission and news",
    "watch": "Regional items",
-   "verified": "2026-12-06"
+   "verified": "2026-12-19"
   },
   {
    "name": "Putnam County Government",
@@ -396,7 +397,7 @@
    "tier_label": "Official record",
    "covers": "County Commission meetings and news",
    "watch": "SR 100 corridor, shared issues",
-   "verified": "2026-12-06"
+   "verified": "2026-12-19"
   },
   {
    "name": "FDOT District 5 road projects",
@@ -418,8 +419,8 @@
    "tier_label": "Official data and notices",
    "covers": "Public hearings on state road projects",
    "watch": "New hearings",
-   "verified": "2026-12-06",
-   "note": "This legacy feed still loads but showed only 2024 notices on 2026-12-06. Current District Five work-program hearings are posted at https://www.fdot.gov/topics/fdot-work-program/district-5-wp-public-hearings (verified 2026-12-06). URL kept because check.mjs blocks removing a URL."
+   "verified": "2026-12-19",
+   "note": "This legacy feed still loads but showed only 2024 notices on 2026-12-06. Current District Five work-program hearings are posted at https://www.fdot.gov/topics/fdot-work-program/district-5-wp-public-hearings (verified 2026-12-06). URL kept because check.mjs blocks removing a URL. On 2026-12-19 the legacy feed returned HTTP 403 to an automated reader."
   },
   {
    "name": "River to Sea TPO (Volusia-Flagler transportation planning)",
@@ -443,7 +444,9 @@
    "tier_label": "Official record",
    "covers": "Water permits, rules, flood projects",
    "watch": "Permits and rules affecting Flagler",
-   "verified": "2026-12-07"
+   "verified": "2026-12-19",
+   "bot_access": "blocked",
+   "note": "Site returned HTTP 403 to an automated reader on 2026-12-19 (bot protection); use search snippets or a browser."
   },
   {
    "name": "Northeast Florida Regional Council",
@@ -454,7 +457,7 @@
    "tier_label": "Official record",
    "covers": "Regional planning, emergency planning",
    "watch": "Regional plans",
-   "verified": "2026-12-07"
+   "verified": "2026-12-19"
   },
   {
    "name": "National Weather Service Jacksonville",
@@ -465,7 +468,7 @@
    "tier_label": "Official data and notices",
    "covers": "Weather warnings for Flagler County",
    "watch": "Warnings, storm outlooks",
-   "verified": "2026-12-07"
+   "verified": "2026-12-19"
   },
   {
    "name": "News4JAX (WJXT)",
@@ -510,7 +513,7 @@
    "tier_label": "Established newsroom",
    "covers": "Public radio news for Northeast Florida",
    "watch": "Regional leads",
-   "verified": "2026-12-07"
+   "verified": "2026-12-19"
   },
   {
    "name": "The St. Augustine Record",
@@ -533,7 +536,7 @@
    "tier_label": "Established newsroom",
    "covers": "Public radio news for Central Florida",
    "watch": "Regional leads",
-   "verified": "2026-12-07"
+   "verified": "2026-12-19"
   },
   {
    "name": "WESH 2",
@@ -600,7 +603,7 @@
    "tier_label": "Official record",
    "covers": "City Council, mayor, budget",
    "watch": "Decisions with regional reach",
-   "verified": "2026-12-07",
+   "verified": "2026-12-19",
    "note": "coj.net now redirects to https://www.jacksonville.gov (checked 2026-12-07)."
   },
   {
@@ -1311,7 +1314,7 @@
    "tier_label": "Official record",
    "covers": "Public health notices, advisories, clinics and county health data",
    "watch": "Health advisories (water, mosquito-borne illness, beach water quality) and news at https://flagler.floridahealth.gov/news/",
-   "verified": "2026-12-07"
+   "verified": "2026-12-19"
   },
   {
    "name": "East Flagler Mosquito Control District",
@@ -1397,6 +1400,19 @@
    "watch": "Releases on council votes, contracts, projects and closures",
    "verified": "2026-12-16",
    "bot_access": "open"
+  },
+  {
+   "name": "Laws of Florida (Department of State)",
+   "url": "https://laws.flrules.org",
+   "region": "state",
+   "area": "Florida",
+   "tier": 1,
+   "tier_label": "Official record",
+   "covers": "Enrolled session laws by chapter number, including the General Appropriations Act and bills signed or vetoed",
+   "watch": "New chapter laws and effective dates that change what Flagler local governments, schools or residents must do; local project lines in the budget",
+   "verified": "2026-12-19",
+   "bot_access": "open",
+   "note": "Official chapter-law texts (e.g. Ch. 2026-169, electronic payments to local governments, effective Jan. 1, 2027). Loaded for an automated reader on 2026-12-19."
   }
  ],
  "perspectives": "We read newsrooms from across the political spectrum. A fact is a fact wherever it is reported; opinion is never published as fact, and every lead is confirmed against the official record.",

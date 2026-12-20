@@ -1,5 +1,6 @@
 # Changelog
 
+- Dec 20, 2026: new body `db` (Daytona Beach City Commission, area "Volusia County", phone (386) 671-8023), from the city's official CivicWeb meeting portal (codb.civicweb.net): regular meetings Jan. 6, Jan. 20, Feb. 3 and Feb. 17, 2027 (6 p.m.) and a Jan. 27 workshop (5:30 p.m.); Ormond Beach Feb. 16 workshop and meeting added; Flagler Beach qualifying headline moved to the top. New body key only; no field changes. Not in the Flagler .ics feeds (non-Flagler).
 - Dec 19, 2026: new body `ob` (Ormond Beach City Commission, area "Volusia County"), from the city's official CivicClerk calendar: Jan. 5, Jan. 19 and Feb. 2, 2027 workshops (5 p.m.) and regular meetings (6:30 p.m.); past joint-workshop headline removed; llms.txt examples refreshed. New body key only; no field changes. Not in the Flagler calendar feeds (non-Flagler area, like `vol`).
 - Dec 18, 2026: added Flagler Beach City Commission parking management workshop (Thu., Jan. 28, 2027, 4:30 p.m.) from the city CivicClerk calendar; removed past Marineland Dec. 17 headline; llms.txt example refreshed. No data-format changes.
 - Dec 17, 2026: Joint County/Palm Coast workshop (Dec. 18) agenda posted on the county CivicClerk: new DOCS entry, meeting note, headline and llms.txt example; sitemap and footer dates. No data-format change.
