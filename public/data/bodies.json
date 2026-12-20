@@ -1,9 +1,9 @@
 {
  "publisher": "PublicDocket by Flagler Coastal Enterprises LLC",
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "license": "Public government information. Summaries by PublicDocket; free to reuse with credit.",
  "note": "Links point to the official government record, which governs. 'No longer listed' means the item was removed before its date (often rescheduled or canceled).",
- "count": 16,
+ "count": 17,
  "bodies": [
   {
    "key": "county",
@@ -193,6 +193,18 @@
    "location": "City Commission Chambers, City Hall, 22 S. Beach St., Ormond Beach",
    "official_site": "https://www.ormondbeach.org/122/Agendas-Minutes-Meeting-Recordings",
    "phone": "",
+   "area": "Volusia County",
+   "otr_facility": "",
+   "calendar_url": ""
+  },
+  {
+   "key": "db",
+   "name": "Daytona Beach City Commission",
+   "type": "City governing board",
+   "schedule": "1st & 3rd Wednesday, 6 p.m. (see the city's meeting portal for exact dates and workshops)",
+   "location": "City Commission Chambers, City Hall, 301 S. Ridgewood Ave., Daytona Beach",
+   "official_site": "https://codb.civicweb.net/Portal/",
+   "phone": "(386) 671-8023",
    "area": "Volusia County",
    "otr_facility": "",
    "calendar_url": ""
