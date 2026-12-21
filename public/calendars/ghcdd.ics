@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ghcdd-2027-01-19-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261220T105329Z
+DTSTAMP:20261221T105018Z
 DTSTART;TZID=America/New_York:20270119T090000
 DURATION:PT2H
 SUMMARY:Grand Haven Community Development District — Board of Supervisor
@@ -38,7 +38,7 @@ URL:https://www.grandhavencdd.org/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:ghcdd-2027-01-21-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261220T105329Z
+DTSTAMP:20261221T105018Z
 DTSTART;TZID=America/New_York:20270121T090000
 DURATION:PT2H
 SUMMARY:Grand Haven Community Development District — Board of Supervisor
@@ -53,7 +53,7 @@ URL:https://www.grandhavencdd.org/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:ghcdd-2027-02-04-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261220T105329Z
+DTSTAMP:20261221T105018Z
 DTSTART;TZID=America/New_York:20270204T090000
 DURATION:PT2H
 SUMMARY:Grand Haven Community Development District — Board of Supervisor
@@ -68,7 +68,7 @@ URL:https://www.grandhavencdd.org/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:ghcdd-2027-02-18-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261220T105329Z
+DTSTAMP:20261221T105018Z
 DTSTART;TZID=America/New_York:20270218T090000
 DURATION:PT2H
 SUMMARY:Grand Haven Community Development District — Board of Supervisor
