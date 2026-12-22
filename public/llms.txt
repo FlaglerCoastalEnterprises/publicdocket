@@ -22,7 +22,7 @@
 - Search example (Palm Coast Planning & Land Development Regulation Board first 2027 meeting Wed., Jan. 20, 2027, 5:30 p.m., City Hall, 160 Lake Ave.): https://publicdocket.coastalenterprises386.workers.dev/?q=planning%20board
 - Search example (Flagler Beach candidate qualifying Dec. 22–28, 2026; election March 2, 2027): https://publicdocket.coastalenterprises386.workers.dev/?q=Flagler%20Beach%20election
 - Free weekly email digest (sign up): https://publicdocket.coastalenterprises386.workers.dev/subscribe/
-- Contact: coastalenterprises386@gmail.com
+- Contact: jetmir@flaglercoastalenterprises.com
 - X (Twitter): https://x.com/FCEpublicdocket
 - Archive (static HTML, all meetings and documents indexed, past and upcoming): https://publicdocket.coastalenterprises386.workers.dev/archive/
 
