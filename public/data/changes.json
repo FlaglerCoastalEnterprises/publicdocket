@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "changes": [
   {
    "type": "new",
@@ -506,6 +506,16 @@
    "date": "2027-01-28",
    "time": "4:30 p.m.",
    "official_source": "https://flaglerbeach-fl.municodemeetings.com/"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-22",
+   "body": "Palm Coast Planning and Land Development Regulation Board",
+   "body_key": "pldrb",
+   "title": "Regular meeting",
+   "date": "2027-01-20",
+   "time": "5:30 p.m.",
+   "official_source": "https://www.palmcoast.gov/agendas/meetings/planning-land-development-regulation/2027"
   }
  ]
 }

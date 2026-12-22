@@ -1,9 +1,9 @@
 {
  "publisher": "PublicDocket by Flagler Coastal Enterprises LLC",
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "license": "Public government information. Summaries by PublicDocket; free to reuse with credit.",
  "note": "Links point to the official government record, which governs. 'No longer listed' means the item was removed before its date (often rescheduled or canceled).",
- "count": 18,
+ "count": 19,
  "bodies": [
   {
    "key": "county",
@@ -220,6 +220,18 @@
    "area": "St. Johns County",
    "otr_facility": "",
    "calendar_url": ""
+  },
+  {
+   "key": "pldrb",
+   "name": "Palm Coast Planning and Land Development Regulation Board",
+   "type": "City advisory board · land use",
+   "schedule": "Dates posted on the city's PLDRB meetings page (2026 meetings were mostly on the third Wednesday at 5:30 p.m.)",
+   "location": "City Hall, 160 Lake Ave., Palm Coast",
+   "official_site": "https://www.palmcoast.gov/agendas/meetings/planning-land-development-regulation/2027",
+   "phone": "",
+   "area": "Flagler County",
+   "otr_facility": "palm-coast-city-hall",
+   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/pldrb.ics"
   }
  ]
 }

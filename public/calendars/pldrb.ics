@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flagler Coastal Enterprises//PublicDocket//EN
+X-WR-CALNAME:PublicDocket — Palm Coast Planning and Land Development Regulation Board
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pldrb-2027-01-20-1730@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261222T104915Z
+DTSTART;TZID=America/New_York:20270120T173000
+DURATION:PT2H
+SUMMARY:Palm Coast Planning and Land Development Regulation Board — Regu
+ lar meeting
+LOCATION:City Hall\, 160 Lake Ave.\, Palm Coast
+DESCRIPTION:Listed on the City of Palm Coast's 2027 Planning & Land Develo
+ pment Regulation Board meetings page (palmcoast.gov). Agenda not yet post
+ ed. Added Dec. 22.\nLength is approximate (about two hours) unless the of
+ ficial source says otherwise.\nOfficial source: https://www.palmcoast.gov
+ /agendas/meetings/planning-land-development-regulation/2027
+URL:https://www.palmcoast.gov/agendas/meetings/planning-land-development-r
+ egulation/2027
+END:VEVENT
+END:VCALENDAR
