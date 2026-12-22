@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -490,7 +490,7 @@
    "tier_label": "Established newsroom",
    "covers": "Jacksonville and Northeast Florida TV news",
    "watch": "Regional leads",
-   "verified": "2026-12-09",
+   "verified": "2026-12-21",
    "note": "Automated reader got only an outdated cached copy on 2026-12-07; check the live site by hand."
   },
   {
@@ -627,7 +627,7 @@
    "tier_label": "Official record",
    "covers": "City Council and news",
    "watch": "Regional reach",
-   "verified": "2026-12-08"
+   "verified": "2026-12-21"
   },
   {
    "name": "Orlando Sentinel",
@@ -650,7 +650,7 @@
    "tier_label": "Official record",
    "covers": "City Council and news",
    "watch": "Statewide trends",
-   "verified": "2026-12-08"
+   "verified": "2026-12-21"
   },
   {
    "name": "Tampa Bay Times",
@@ -661,7 +661,7 @@
    "tier_label": "Established newsroom",
    "covers": "Florida daily with statewide coverage",
    "watch": "State government leads",
-   "verified": "2026-12-08"
+   "verified": "2026-12-21"
   },
   {
    "name": "WUSF Public Media",
@@ -672,7 +672,7 @@
    "tier_label": "Established newsroom",
    "covers": "Public radio news, statewide reporting",
    "watch": "State leads",
-   "verified": "2026-12-08"
+   "verified": "2026-12-21"
   },
   {
    "name": "Miami-Dade County",
@@ -684,7 +684,8 @@
    "covers": "County Commission and news",
    "watch": "Statewide trends",
    "verified": "2026-12-09",
-   "note": "Automated fetch refused on 2026-12-08; check by hand."
+   "note": "Automated fetch refused on 2026-12-08; check by hand.",
+   "bot_access": "blocked"
   },
   {
    "name": "City of Miami",
@@ -695,7 +696,8 @@
    "tier_label": "Official record",
    "covers": "City Commission meetings",
    "watch": "Statewide trends",
-   "verified": "2026-12-08"
+   "verified": "2026-12-08",
+   "bot_access": "blocked"
   },
   {
    "name": "Miami Herald",
@@ -740,7 +742,7 @@
    "tier_label": "Official record",
    "covers": "Bills, votes, Florida Statutes",
    "watch": "Bills affecting local governments",
-   "verified": "2026-12-08"
+   "verified": "2026-12-21"
   },
   {
    "name": "Florida House of Representatives",
@@ -751,8 +753,8 @@
    "tier_label": "Official record",
    "covers": "Bills, votes, appropriations",
    "watch": "Local projects in the budget",
-   "verified": "2026-12-08",
-   "note": "myfloridahouse.gov now redirects to https://www.flhouse.gov (checked 2026-12-08)."
+   "verified": "2026-12-21",
+   "note": "myfloridahouse.gov now redirects to https://www.flhouse.gov (checked 2026-12-08). As of Dec 21, 2026 this address redirects to https://www.flhouse.gov."
   },
   {
    "name": "Florida Division of Elections",
@@ -763,7 +765,7 @@
    "tier_label": "Official record",
    "covers": "Statewide elections, candidates, campaign finance",
    "watch": "Candidates and finance reports",
-   "verified": "2026-12-09"
+   "verified": "2026-12-21"
   },
   {
    "name": "Florida Auditor General",
@@ -1341,7 +1343,8 @@
    "covers": "Nonprofit statewide newsroom: state government, accountability and investigative reporting",
    "watch": "State government and property-tax (Amendment 3) coverage",
    "verified": "2026-12-08",
-   "note": "Named editors (Executive Editor Nate Monroe) and a published corrections policy. We use reported facts only."
+   "note": "Named editors (Executive Editor Nate Monroe) and a published corrections policy. We use reported facts only.",
+   "bot_access": "blocked"
   },
   {
    "name": "Florida Department of Agriculture and Consumer Services, Mosquito Control",
@@ -1413,6 +1416,18 @@
    "verified": "2026-12-19",
    "bot_access": "open",
    "note": "Official chapter-law texts (e.g. Ch. 2026-169, electronic payments to local governments, effective Jan. 1, 2027). Loaded for an automated reader on 2026-12-19."
+  },
+  {
+   "name": "AskFlagler",
+   "url": "https://askflagler.com",
+   "region": "flagler",
+   "area": "Flagler County",
+   "tier": 3,
+   "tier_label": "Established newsroom",
+   "covers": "Local news from Palm Coast, Flagler Beach, Bunnell and Flagler County government",
+   "watch": "Palm Coast City Council, County Commission, courts and development",
+   "verified": "2026-12-21",
+   "note": "Bylined local reporting; publishes editorial standards and a corrections policy (askflagler.com/about). Checked Dec 21, 2026."
   }
  ],
  "perspectives": "We read newsrooms from across the political spectrum. A fact is a fact wherever it is reported; opinion is never published as fact, and every lead is confirmed against the official record.",
