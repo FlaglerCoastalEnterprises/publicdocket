@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -38,7 +38,7 @@
    "tier_label": "Official record",
    "covers": "County services, news releases, budgets",
    "watch": "News releases, budget documents",
-   "verified": "2026-12-10"
+   "verified": "2026-12-22"
   },
   {
    "name": "Flagler County Emergency Management",
@@ -62,7 +62,7 @@
    "tier_label": "Official record",
    "covers": "Board of County Commissioners meetings",
    "watch": "New agendas, minutes, votes",
-   "verified": "2026-12-14",
+   "verified": "2026-12-22",
    "meetings_url": "https://www.flaglercounty.gov/Government/Board-of-County-Commissioners/Meetings-Agendas-Summaries",
    "agenda_url": "https://flaglercofl.portal.civicclerk.com/",
    "platform": "CivicClerk",
@@ -92,7 +92,7 @@
    "tier_label": "Official record",
    "covers": "Public safety news, arrests, budget",
    "watch": "News releases",
-   "verified": "2026-12-10"
+   "verified": "2026-12-22"
   },
   {
    "name": "Flagler County Supervisor of Elections",
@@ -210,7 +210,7 @@
    "tier_label": "Official record",
    "covers": "City news and services",
    "watch": "News, notices",
-   "verified": "2026-12-13",
+   "verified": "2026-12-22",
    "meetings_url": "https://www.cityofflaglerbeach.com/Calendar.aspx",
    "agenda_url": "https://www.cityofflaglerbeach.com/139/Agendas-Minutes",
    "platform": "CivicClerk",
@@ -292,7 +292,7 @@
    "tier_label": "Established newsroom",
    "covers": "Daily local news across the county",
    "watch": "Use as a lead; confirm with the official record",
-   "verified": "2026-12-10"
+   "verified": "2026-12-22"
   },
   {
    "name": "Palm Coast Observer",
