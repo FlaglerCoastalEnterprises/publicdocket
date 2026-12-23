@@ -6,7 +6,7 @@ import { execSync } from "node:child_process";
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import vm from "node:vm";
 
-const SITE = "https://publicdocket.coastalenterprises386.workers.dev";
+const SITE = "https://publicdocket.flaglercoastalenterprises.com";
 const ST = { c: "Confirmed", s: "On regular schedule", w: "Date may change", x: "No longer listed" };
 const sh = c => execSync(c, { encoding: "utf8", maxBuffer: 64 << 20 });
 
@@ -222,7 +222,7 @@ ${recentDocs.length ? `<section aria-labelledby="rdh"><h2 id="rdh">Recently post
 </section>
 <p class="dl"><b>Download the data:</b> meetings (<a href="/data/meetings.csv">CSV</a>, <a href="/data/meetings.json">JSON</a>) · documents (<a href="/data/documents.csv">CSV</a>, <a href="/data/documents.json">JSON</a>) · boards (<a href="/data/bodies.csv">CSV</a>, <a href="/data/bodies.json">JSON</a>). Free to use with credit to PublicDocket. CSV files open in Excel or Google Sheets.</p>
 <footer><p>"Confirmed" means an official source listed the meeting. "On regular schedule" means it follows the board's normal calendar but wasn't individually confirmed. "No longer listed" means it was removed before its date, often because it was rescheduled or canceled. Spot an error? Email <a href="mailto:jetmir@flaglercoastalenterprises.com">jetmir@flaglercoastalenterprises.com</a>.</p>
-<p style="margin-top:8px"><a href="/">Search PublicDocket</a> · <a href="/subscribe/">Weekly digest</a> · <a href="https://x.com/FCEpublicdocket" rel="noopener me">Follow on X</a> · <a href="https://on-the-record.coastalenterprises386.workers.dev/">Stories behind these meetings: On The Record</a></p>
+<p style="margin-top:8px"><a href="/">Search PublicDocket</a> · <a href="/subscribe/">Weekly digest</a> · <a href="https://x.com/FCEpublicdocket" rel="noopener me">Follow on X</a> · <a href="https://ontherecord.flaglercoastalenterprises.com/">Stories behind these meetings: On The Record</a></p>
 <details style="margin-top:8px"><summary>Terms of use &amp; public records</summary><p style="margin-top:8px">PublicDocket is an independent index published by Flagler Coastal Enterprises LLC. Meeting dates, times, agendas and summaries here are provided for general information. They are not the official record. The official record is the document published by the government body itself — the city, county, school district or court — and every listing here links to it. Always confirm a meeting's date, time and agenda with the body before relying on it. PublicDocket may correct or update listings at any time as official sources change; corrections are noted in the corrections log.</p></details></footer>
 </div>
 <script>

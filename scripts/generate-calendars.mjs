@@ -17,7 +17,7 @@ import { join } from "node:path";
 const ROOT = process.env.PD_ROOT || ".";
 const DATA = join(ROOT, "public", "data");
 const OUT = join(ROOT, "public", "calendars");
-const BASE = (process.env.PD_BASE_URL || "https://publicdocket.coastalenterprises386.workers.dev").replace(/\/$/, "");
+const BASE = (process.env.PD_BASE_URL || "https://publicdocket.flaglercoastalenterprises.com").replace(/\/$/, "");
 const UPCOMING = new Set(["Confirmed", "On regular schedule", "Date may change"]);
 const GONE = new Set(["Canceled", "No longer listed"]);
 
