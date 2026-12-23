@@ -1,9 +1,9 @@
 {
  "publisher": "PublicDocket by Flagler Coastal Enterprises LLC",
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "license": "Public government information. Summaries by PublicDocket; free to reuse with credit.",
  "note": "Links point to the official government record, which governs. 'No longer listed' means the item was removed before its date (often rescheduled or canceled).",
- "count": 19,
+ "count": 20,
  "bodies": [
   {
    "key": "county",
@@ -232,6 +232,18 @@
    "area": "Flagler County",
    "otr_facility": "palm-coast-city-hall",
    "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/pldrb.ics"
+  },
+  {
+   "key": "staug",
+   "name": "City of St. Augustine City Commission",
+   "type": "City governing board",
+   "schedule": "2nd & 4th Monday, 5 p.m. (see the city's meeting calendar for exact dates, budget workshops and special meetings)",
+   "location": "Alcazar Room, City Hall, 75 King St., St. Augustine",
+   "official_site": "https://www.citystaug.com/609",
+   "phone": "(904) 825-1007",
+   "area": "St. Johns County",
+   "otr_facility": "",
+   "calendar_url": ""
   }
  ]
 }
