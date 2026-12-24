@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:efmcd-2027-01-19-1600@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261223T105147Z
+DTSTAMP:20261224T104951Z
 DTSTART;TZID=America/New_York:20270119T160000
 DURATION:PT2H
 SUMMARY:East Flagler Mosquito Control District — Regular board meeting
@@ -37,7 +37,7 @@ URL:https://flaglermosquito.gov/about/meeting-information/
 END:VEVENT
 BEGIN:VEVENT
 UID:efmcd-2027-02-16-1600@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261223T105147Z
+DTSTAMP:20261224T104951Z
 DTSTART;TZID=America/New_York:20270216T160000
 DURATION:PT2H
 SUMMARY:East Flagler Mosquito Control District — Regular board meeting

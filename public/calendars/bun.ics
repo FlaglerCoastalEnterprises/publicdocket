@@ -23,19 +23,23 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bun-2026-12-28-1900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261223T105147Z
+DTSTAMP:20261224T104951Z
 DTSTART;TZID=America/New_York:20261228T190000
 DURATION:PT2H
 SUMMARY:Bunnell City Commission — Regular meeting
-LOCATION:Board Chambers\, 2400 Commerce Pkwy.\, Bunnell
-DESCRIPTION:Listed on the City of Bunnell calendar (bunnellcity.us).\nLeng
- th is approximate (about two hours) unless the official source says other
- wise.\nOfficial source: https://www.bunnellcity.us/1479/Agendas-Minutes
+LOCATION:Chambers Meeting Room\, 2400 Commerce Pkwy.\, Bunnell
+DESCRIPTION:Agenda posted on the city's Granicus agenda portal: capital im
+ provement project update\, second reading of Ordinance 2026-23 (five-year
+  capital improvements schedule)\, buying CivicPlus NextRequest and DocAcc
+ ess for public records requests\, and approval to waive a potential confl
+ ict of interest.\nLength is approximate (about two hours) unless the offi
+ cial source says otherwise.\nOfficial source: https://www.bunnellcity.us/
+ 1479/Agendas-Minutes
 URL:https://www.bunnellcity.us/1479/Agendas-Minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:bun-2027-01-07-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261223T105147Z
+DTSTAMP:20261224T104951Z
 DTSTART;TZID=America/New_York:20270107T180000
 DURATION:PT2H
 SUMMARY:Bunnell City Commission — City Commission workshop: Amendment 3 
@@ -50,7 +54,7 @@ URL:https://www.bunnellcity.us/1479/Agendas-Minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:bun-2027-01-11-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261223T105147Z
+DTSTAMP:20261224T104951Z
 DTSTART;TZID=America/New_York:20270111T180000
 DURATION:PT2H
 SUMMARY:Bunnell City Commission — Joint workshop with the Planning\, Zon
@@ -65,7 +69,7 @@ URL:https://www.bunnellcity.us/1479/Agendas-Minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:bun-2027-01-11-1900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261223T105147Z
+DTSTAMP:20261224T104951Z
 DTSTART;TZID=America/New_York:20270111T190000
 DURATION:PT2H
 SUMMARY:Bunnell City Commission — Regular meeting
@@ -77,7 +81,7 @@ URL:https://www.bunnellcity.us/1479/Agendas-Minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:bun-2027-01-25-1900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261223T105147Z
+DTSTAMP:20261224T104951Z
 DTSTART;TZID=America/New_York:20270125T190000
 DURATION:PT2H
 SUMMARY:Bunnell City Commission — Regular meeting
@@ -88,8 +92,26 @@ DESCRIPTION:Listed on the City of Bunnell calendar (bunnellcity.us).\nLeng
 URL:https://www.bunnellcity.us/1479/Agendas-Minutes
 END:VEVENT
 BEGIN:VEVENT
+UID:bun-2027-02-01-0900@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261224T104951Z
+DTSTART;TZID=America/New_York:20270201T090000
+DURATION:PT2H
+SUMMARY:Bunnell City Commission — Special magistrate hearing: Project Bu
+ tterfly FLUEDRA proceeding (SE-2026-13)
+LOCATION:Chamber Meeting Room\, 2400 Commerce Pkwy.\, Bunnell
+DESCRIPTION:Listed on the City of Bunnell calendar as "FLUEDRA Proceeding:
+  SE-2026-13 Project Butterfly - SW Management Facility\," a special magis
+ trate hearing under Florida's Land Use and Environmental Dispute Resoluti
+ on Act. Overflow parking at 2301 Commerce Pkwy. (First Baptist Church of 
+ Bunnell). Accommodations: City Clerk\, (386) 437-7500 x 5\, 48 business h
+ ours ahead.\nLength is approximate (about two hours) unless the official 
+ source says otherwise.\nOfficial source: https://www.bunnellcity.us/1479/
+ Agendas-Minutes
+URL:https://www.bunnellcity.us/1479/Agendas-Minutes
+END:VEVENT
+BEGIN:VEVENT
 UID:bun-2027-02-08-1900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261223T105147Z
+DTSTAMP:20261224T104951Z
 DTSTART;TZID=America/New_York:20270208T190000
 DURATION:PT2H
 SUMMARY:Bunnell City Commission — Regular meeting
@@ -101,7 +123,7 @@ URL:https://www.bunnellcity.us/1479/Agendas-Minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:bun-2027-02-22-1900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261223T105147Z
+DTSTAMP:20261224T104951Z
 DTSTART;TZID=America/New_York:20270222T190000
 DURATION:PT2H
 SUMMARY:Bunnell City Commission — Regular meeting

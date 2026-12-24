@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -116,7 +116,7 @@
    "tier_label": "Official record",
    "covers": "Property values, taxable value, exemptions",
    "watch": "Annual tax roll and value changes",
-   "verified": "2026-12-09",
+   "verified": "2026-12-23",
    "bot_access": "blocked",
    "note": "Automated fetch refused on 2026-12-07; check by hand."
   },
@@ -183,7 +183,7 @@
    "tier_label": "Official record",
    "covers": "City news, projects, budget",
    "watch": "News releases, project updates",
-   "verified": "2026-12-10"
+   "verified": "2026-12-23"
   },
   {
    "name": "City of Bunnell agendas and minutes",
@@ -303,8 +303,8 @@
    "tier_label": "Established newsroom",
    "covers": "Weekly local news for Palm Coast and Flagler",
    "watch": "Use as a lead; confirm with the official record",
-   "verified": "2026-12-10",
-   "note": "Dec 2026: search shows current stories; an automated fetch of one article returned a client error and the Palm Coast section page served a stale copy."
+   "verified": "2026-12-23",
+   "note": "Dec 2026: search shows current stories; an automated fetch of one article returned a client error and the Palm Coast section page served a stale copy. Shell fetch returned 403 on 2026-12-23 (bot block, not a dead link)."
   },
   {
    "name": "Daytona Beach News-Journal",
@@ -683,7 +683,7 @@
    "tier_label": "Official record",
    "covers": "County Commission and news",
    "watch": "Statewide trends",
-   "verified": "2026-12-09",
+   "verified": "2026-12-23",
    "note": "Automated fetch refused on 2026-12-08; check by hand.",
    "bot_access": "blocked"
   },
@@ -696,8 +696,9 @@
    "tier_label": "Official record",
    "covers": "City Commission meetings",
    "watch": "Statewide trends",
-   "verified": "2026-12-08",
-   "bot_access": "blocked"
+   "verified": "2026-12-23",
+   "bot_access": "blocked",
+   "note": "Shell fetch returned 403 on 2026-12-23 (bot block, not a dead link)."
   },
   {
    "name": "Miami Herald",
@@ -720,7 +721,7 @@
    "tier_label": "Established newsroom",
    "covers": "Public radio news for South Florida",
    "watch": "State leads",
-   "verified": "2026-12-10"
+   "verified": "2026-12-23"
   },
   {
    "name": "Executive Office of the Governor",
@@ -776,7 +777,7 @@
    "tier_label": "Official record",
    "covers": "Audits of counties, cities, school districts",
    "watch": "New audits of Flagler bodies",
-   "verified": "2026-12-09"
+   "verified": "2026-12-23"
   },
   {
    "name": "Florida Commission on Ethics",
@@ -787,7 +788,7 @@
    "tier_label": "Official record",
    "covers": "Financial disclosures, ethics complaints",
    "watch": "Filings by local officials",
-   "verified": "2026-12-09"
+   "verified": "2026-12-23"
   },
   {
    "name": "Florida Department of Education",
@@ -798,7 +799,8 @@
    "tier_label": "Official data and notices",
    "covers": "School grades and education data",
    "watch": "School grades, data releases",
-   "verified": "2026-12-09"
+   "verified": "2026-12-23",
+   "note": "Shell fetch returned 403 on 2026-12-23 (bot block, not a dead link)."
   },
   {
    "name": "Florida Division of Emergency Management",
@@ -809,7 +811,7 @@
    "tier_label": "Official record",
    "covers": "Storm response, emergency declarations",
    "watch": "Declarations covering Flagler",
-   "verified": "2026-12-09"
+   "verified": "2026-12-23"
   },
   {
    "name": "FloridaCommerce",
@@ -820,7 +822,7 @@
    "tier_label": "Official data and notices",
    "covers": "Jobs data, unemployment, grants",
    "watch": "Monthly county jobs data",
-   "verified": "2026-12-09"
+   "verified": "2026-12-23"
   },
   {
    "name": "Florida Department of Law Enforcement",
@@ -1342,7 +1344,7 @@
    "tier_label": "Established newsroom",
    "covers": "Nonprofit statewide newsroom: state government, accountability and investigative reporting",
    "watch": "State government and property-tax (Amendment 3) coverage",
-   "verified": "2026-12-08",
+   "verified": "2026-12-23",
    "note": "Named editors (Executive Editor Nate Monroe) and a published corrections policy. We use reported facts only.",
    "bot_access": "blocked"
   },

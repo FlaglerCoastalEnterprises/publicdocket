@@ -1,6 +1,6 @@
 {
  "publisher": "PublicDocket by Flagler Coastal Enterprises LLC",
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "license": "Public government information. Summaries by PublicDocket; free to reuse with credit.",
  "note": "Links point to the official government record, which governs. 'No longer listed' means the item was removed before its date (often rescheduled or canceled).",
  "count": 20,
@@ -15,7 +15,7 @@
    "phone": "(386) 313-4000",
    "area": "Flagler County",
    "otr_facility": "government-services-building",
-   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/county.ics"
+   "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/county.ics"
   },
   {
    "key": "pc",
@@ -27,7 +27,7 @@
    "phone": "(386) 986-2360",
    "area": "Flagler County",
    "otr_facility": "palm-coast-city-hall",
-   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/pc.ics"
+   "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/pc.ics"
   },
   {
    "key": "fb",
@@ -39,7 +39,7 @@
    "phone": "",
    "area": "Flagler County",
    "otr_facility": "flagler-beach-city-hall",
-   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/fb.ics"
+   "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/fb.ics"
   },
   {
    "key": "bun",
@@ -51,7 +51,7 @@
    "phone": "(386) 437-7500, option 5",
    "area": "Flagler County",
    "otr_facility": "bunnell-commission-chambers",
-   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/bun.ics"
+   "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/bun.ics"
   },
   {
    "key": "sb",
@@ -63,7 +63,7 @@
    "phone": "(386) 437-7526 x1104",
    "area": "Flagler County",
    "otr_facility": "flagler-county-school-board",
-   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/sb.ics"
+   "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/sb.ics"
   },
   {
    "key": "clerk",
@@ -75,7 +75,7 @@
    "phone": "(386) 313-4400",
    "area": "Flagler County",
    "otr_facility": "kim-c-hammond-justice-center",
-   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/clerk.ics"
+   "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/clerk.ics"
   },
   {
    "key": "fcso",
@@ -87,7 +87,7 @@
    "phone": "(386) 437-4116",
    "area": "Flagler County",
    "otr_facility": "flagler-county-sheriffs-office",
-   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/fcso.ics"
+   "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/fcso.ics"
   },
   {
    "key": "fbpd",
@@ -99,7 +99,7 @@
    "phone": "(386) 517-2020",
    "area": "Flagler County",
    "otr_facility": "flagler-beach-police-department",
-   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/fbpd.ics"
+   "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/fbpd.ics"
   },
   {
    "key": "vol",
@@ -123,7 +123,7 @@
    "phone": "",
    "area": "Flagler County",
    "otr_facility": "government-services-building",
-   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/pdb.ics"
+   "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/pdb.ics"
   },
   {
    "key": "bunpza",
@@ -135,7 +135,7 @@
    "phone": "",
    "area": "Flagler County",
    "otr_facility": "bunnell-commission-chambers",
-   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/bunpza.ics"
+   "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/bunpza.ics"
   },
   {
    "key": "bev",
@@ -147,7 +147,7 @@
    "phone": "(386) 439-6888",
    "area": "Flagler County",
    "otr_facility": "beverly-beach-town-hall",
-   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/bev.ics"
+   "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/bev.ics"
   },
   {
    "key": "mar",
@@ -159,7 +159,7 @@
    "phone": "",
    "area": "Flagler County",
    "otr_facility": "town-of-marineland",
-   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/mar.ics"
+   "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/mar.ics"
   },
   {
    "key": "ghcdd",
@@ -171,7 +171,7 @@
    "phone": "(321) 263-0132 (district manager)",
    "area": "Flagler County",
    "otr_facility": "",
-   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/ghcdd.ics"
+   "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/ghcdd.ics"
   },
   {
    "key": "efmcd",
@@ -183,7 +183,7 @@
    "phone": "(386) 437-0002",
    "area": "Flagler County",
    "otr_facility": "",
-   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/efmcd.ics"
+   "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/efmcd.ics"
   },
   {
    "key": "ob",
@@ -231,7 +231,7 @@
    "phone": "",
    "area": "Flagler County",
    "otr_facility": "palm-coast-city-hall",
-   "calendar_url": "https://publicdocket.coastalenterprises386.workers.dev/calendars/pldrb.ics"
+   "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/pldrb.ics"
   },
   {
    "key": "staug",
