@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -194,7 +194,7 @@
    "tier_label": "Official record",
    "covers": "City Commission meetings",
    "watch": "New agendas, minutes",
-   "verified": "2026-12-14",
+   "verified": "2026-12-24",
    "publicdocket_body": "bun",
    "meetings_url": "https://bunnellcity.granicus.com/ViewPublisher.php?view_id=1",
    "agenda_url": "https://bunnellcity.granicus.com/ViewPublisher.php?view_id=1",
@@ -371,11 +371,12 @@
    "tier_label": "Official record",
    "covers": "Board of County Commissioners agendas and minutes",
    "watch": "Items near the Flagler line",
-   "verified": "2026-12-11",
-   "note": "Listed URL now gives only the meeting schedule (1st and 3rd Tuesdays) and a records phone number. Agendas and minutes are at the agenda_url (verified 2026-12-11). URL kept because check.mjs blocks removing a URL.",
+   "verified": "2026-12-24",
+   "note": "Listed URL now gives only the meeting schedule (1st and 3rd Tuesdays) and a records phone number. Agendas and minutes are at the agenda_url (verified 2026-12-11). URL kept because check.mjs blocks removing a URL. Dec 24, 2026: the listed address now returns 404; agendas moved to https://stjohnsclerk.com/board-records/agendas/ (Dec 15, 2026 agenda posted there).",
    "agenda_url": "https://stjohnsclerk.com/board-records/agendas/",
    "meetings_url": "https://stjohnsclerk.com/board-records/agendas/",
-   "bot_access": "open"
+   "bot_access": "open",
+   "platform": "Clerk website (agenda and minutes PDFs under /wp-content/uploads/<year>/<month>/)"
   },
   {
    "name": "City of St. Augustine",
@@ -845,7 +846,7 @@
    "tier_label": "Official record",
    "covers": "Opinions and rulings",
    "watch": "Rulings affecting local government",
-   "verified": "2026-12-11"
+   "verified": "2026-12-24"
   },
   {
    "name": "Florida Public Notices",
@@ -856,7 +857,8 @@
    "tier_label": "Official data and notices",
    "covers": "Statewide legal notices (hearings, bids, ordinances)",
    "watch": "New notices for Flagler County",
-   "verified": "2026-12-11"
+   "verified": "2026-12-24",
+   "note": "Dec 24, 2026: homepage returned a server error (500) to an automated fetch; inner pages such as /why-public-notices load."
   },
   {
    "name": "Florida Phoenix",
@@ -867,7 +869,7 @@
    "tier_label": "Established newsroom",
    "covers": "Nonprofit coverage of state government",
    "watch": "State leads",
-   "verified": "2026-12-10"
+   "verified": "2026-12-24"
   },
   {
    "name": "Florida Politics",
@@ -878,7 +880,8 @@
    "tier_label": "Established newsroom",
    "covers": "State politics and the Legislature",
    "watch": "State leads",
-   "verified": "2026-12-10"
+   "verified": "2026-12-24",
+   "note": "Dec 24, 2026: homepage returns 403 to automated fetches; site is live and current per search results."
   },
   {
    "name": "News Service of Florida",
@@ -889,7 +892,7 @@
    "tier_label": "Established newsroom",
    "covers": "Wire service covering state government",
    "watch": "State leads",
-   "verified": "2026-12-11"
+   "verified": "2026-12-24"
   },
   {
    "name": "Federal Register",
@@ -900,7 +903,8 @@
    "tier_label": "Official record",
    "covers": "Federal rules and notices",
    "watch": "Rules that reach Florida counties",
-   "verified": "2026-12-11"
+   "verified": "2026-12-24",
+   "note": "Dec 24, 2026: automated fetches are redirected to unblock.federalregister.gov; use the federalregister.gov API for automated reads."
   },
   {
    "name": "Congress.gov",
@@ -923,7 +927,7 @@
    "tier_label": "Official data and notices",
    "covers": "Federal grants and contracts by county",
    "watch": "Federal money flowing to Flagler",
-   "verified": "2026-12-11"
+   "verified": "2026-12-24"
   },
   {
    "name": "Grants.gov",
@@ -934,7 +938,7 @@
    "tier_label": "Official data and notices",
    "covers": "Federal grant opportunities",
    "watch": "Grants local governments could seek",
-   "verified": "2026-12-11"
+   "verified": "2026-12-24"
   },
   {
    "name": "U.S. Census Bureau data",
@@ -1305,9 +1309,10 @@
    "tier_label": "Official record",
    "covers": "Dates, times and places of County Commission meetings, workshops, advisory boards and hearings, including cancellations",
    "watch": "New and canceled meetings in the next 14 days",
-   "verified": "2026-12-10",
+   "verified": "2026-12-24",
    "meetings_url": "https://www.flaglercounty.gov/Government/Board-of-County-Commissioners/Meetings-Agendas-Summaries",
-   "bot_access": "open"
+   "bot_access": "blocked",
+   "note": "Dec 24, 2026: returns 403 to automated fetches; use the county CivicClerk API for meeting dates."
   },
   {
    "name": "Florida Department of Health in Flagler County",
