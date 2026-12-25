@@ -1,9 +1,9 @@
 {
  "publisher": "PublicDocket by Flagler Coastal Enterprises LLC",
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "license": "Public government information. Summaries by PublicDocket; free to reuse with credit.",
  "note": "Links point to the official government record, which governs. 'No longer listed' means the item was removed before its date (often rescheduled or canceled).",
- "count": 20,
+ "count": 21,
  "bodies": [
   {
    "key": "county",
@@ -242,6 +242,18 @@
    "official_site": "https://www.citystaug.com/609",
    "phone": "(904) 825-1007",
    "area": "St. Johns County",
+   "otr_facility": "",
+   "calendar_url": ""
+  },
+  {
+   "key": "dbpb",
+   "name": "Daytona Beach Planning Board",
+   "type": "City advisory board · land use",
+   "schedule": "Usually 4th Thursday, 6 p.m. (see the city's meeting portal for exact dates)",
+   "location": "City Commission Chambers, City Hall, 301 S. Ridgewood Ave., Daytona Beach",
+   "official_site": "https://codb.civicweb.net/Portal/",
+   "phone": "",
+   "area": "Volusia County",
    "otr_facility": "",
    "calendar_url": ""
   }
