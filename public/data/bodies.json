@@ -1,9 +1,9 @@
 {
  "publisher": "PublicDocket by Flagler Coastal Enterprises LLC",
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "license": "Public government information. Summaries by PublicDocket; free to reuse with credit.",
  "note": "Links point to the official government record, which governs. 'No longer listed' means the item was removed before its date (often rescheduled or canceled).",
- "count": 21,
+ "count": 22,
  "bodies": [
   {
    "key": "county",
@@ -254,6 +254,18 @@
    "official_site": "https://codb.civicweb.net/Portal/",
    "phone": "",
    "area": "Volusia County",
+   "otr_facility": "",
+   "calendar_url": ""
+  },
+  {
+   "key": "staugpzb",
+   "name": "City of St. Augustine Planning and Zoning Board",
+   "type": "City advisory board · land use",
+   "schedule": "1st Tuesday, 1 p.m. (see the city's meeting calendar for exact dates)",
+   "location": "Alcazar Room, City Hall, 75 King St., St. Augustine",
+   "official_site": "https://www.citystaug.com/609",
+   "phone": "(904) 825-1007",
+   "area": "St. Johns County",
    "otr_facility": "",
    "calendar_url": ""
   }
