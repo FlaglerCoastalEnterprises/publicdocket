@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -315,7 +315,7 @@
    "tier_label": "Established newsroom",
    "covers": "Regional daily covering Flagler and Volusia",
    "watch": "Use as a lead; confirm with the official record",
-   "verified": "2026-12-13",
+   "verified": "2026-12-25",
    "note": "Automated fetch blocked by the site on 2026-12-07; the newsroom is real, so check it by hand or through search results."
   },
   {
@@ -525,7 +525,7 @@
    "tier_label": "Established newsroom",
    "covers": "St. Johns County news",
    "watch": "Leads near the county line",
-   "verified": "2026-12-13",
+   "verified": "2026-12-25",
    "note": "Automated fetch blocked by the site on 2026-12-07; the newsroom is real, so check it by hand or through search results."
   },
   {
@@ -616,7 +616,7 @@
    "tier_label": "Established newsroom",
    "covers": "Jacksonville daily newspaper",
    "watch": "Regional leads",
-   "verified": "2026-12-13",
+   "verified": "2026-12-25",
    "note": "Automated fetch blocked by the site on 2026-12-07; the newsroom is real, so check it by hand or through search results."
   },
   {
@@ -639,7 +639,7 @@
    "tier_label": "Established newsroom",
    "covers": "Central Florida daily newspaper",
    "watch": "State and regional leads",
-   "verified": "2026-12-13",
+   "verified": "2026-12-25",
    "note": "Automated fetch blocked by the site on 2026-12-08; the newsroom is real, so check by hand."
   },
   {
@@ -710,7 +710,7 @@
    "tier_label": "Established newsroom",
    "covers": "Florida daily with statewide coverage",
    "watch": "State government leads",
-   "verified": "2026-12-13",
+   "verified": "2026-12-25",
    "note": "Automated fetch blocked by the site on 2026-12-08; the newsroom is real, so check by hand."
   },
   {
@@ -834,7 +834,7 @@
    "tier_label": "Official record",
    "covers": "Statewide crime data and investigations",
    "watch": "Crime reports",
-   "verified": "2026-12-13",
+   "verified": "2026-12-25",
    "note": "Site is live but refuses automated readers (checked 2026-12-13); check by hand or through search results."
   },
   {
@@ -915,7 +915,7 @@
    "tier_label": "Official record",
    "covers": "Federal bills and votes",
    "watch": "Bills funding local projects",
-   "verified": "2026-12-13",
+   "verified": "2026-12-25",
    "note": "Site is live but refuses automated readers (checked 2026-12-13); check by hand or through search results."
   },
   {
@@ -949,7 +949,7 @@
    "tier_label": "Official data and notices",
    "covers": "Population, housing, income",
    "watch": "New county estimates",
-   "verified": "2026-12-11"
+   "verified": "2026-12-25"
   },
   {
    "name": "Bureau of Labor Statistics",
@@ -960,7 +960,7 @@
    "tier_label": "Official data and notices",
    "covers": "Jobs, wages, prices",
    "watch": "Metro and county data",
-   "verified": "2026-12-13",
+   "verified": "2026-12-25",
    "note": "Site is live but refuses automated readers (checked 2026-12-13); check by hand or through search results."
   },
   {
@@ -1362,7 +1362,7 @@
    "tier_label": "Official record",
    "covers": "State oversight of mosquito control districts; state-supported aerial spraying missions",
    "watch": "Aerial missions and district rules affecting Flagler",
-   "verified": "2026-12-11"
+   "verified": "2026-12-25"
   },
   {
    "name": "Seventh Judicial Circuit Court of Florida",
