@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -167,11 +167,11 @@
    "tier_label": "Official record",
    "covers": "City Council and board meetings",
    "watch": "New agendas, minutes",
-   "verified": "2026-12-14",
+   "verified": "2026-12-26",
    "meetings_url": "https://www.palmcoast.gov/agendas/meetings/city-council/2026",
    "bot_access": "open",
    "publicdocket_body": "pc",
-   "agenda_url": "https://www.palmcoast.gov/agendas/meetings/city-council/2026",
+   "agenda_url": "https://www.palmcoast.gov/agendas/meetings/city-council/2027",
    "platform": "City website; agenda and packet PDFs at agendas.palmcoastgov.com/meetings/<year>/<month>/"
   },
   {
@@ -227,8 +227,8 @@
    "tier_label": "Official record",
    "covers": "City Commission and board meetings",
    "watch": "New agendas, minutes",
-   "verified": "2026-12-14",
-   "note": "As of Dec 2026 the city calendar links commission agendas to flaglerbeachfl.portal.civicclerk.com; this Municode portal may hold older meetings.",
+   "verified": "2026-12-26",
+   "note": "As of Dec 2026 the city calendar links commission agendas to flaglerbeachfl.portal.civicclerk.com; this Municode portal may hold older meetings. On 2026-12-26 it returned HTTP 200 to a browser-style user agent (meeting list loads by form), so bot_access stays blocked for plain automated reads.",
    "bot_access": "blocked",
    "publicdocket_body": "fb"
   },
@@ -972,8 +972,8 @@
    "tier_label": "Official record",
    "covers": "Disaster declarations and aid",
    "watch": "Declarations including Flagler",
-   "verified": "2026-12-13",
-   "note": "Site is live but refuses automated readers (checked 2026-12-13); check by hand or through search results."
+   "verified": "2026-12-26",
+   "note": "Site is live but refuses automated readers (403 again on 2026-12-26); check by hand or through search results."
   },
   {
    "name": "National Hurricane Center",
@@ -984,7 +984,7 @@
    "tier_label": "Official data and notices",
    "covers": "Tropical forecasts",
    "watch": "Storms threatening the coast",
-   "verified": "2026-12-13"
+   "verified": "2026-12-26"
   },
   {
    "name": "Associated Press",
@@ -995,7 +995,8 @@
    "tier_label": "Established newsroom",
    "covers": "National and Florida wire news",
    "watch": "National stories with a local angle",
-   "verified": "2026-12-14"
+   "verified": "2026-12-26",
+   "note": "Refuses automated readers (HTTP 401/403 on 2026-12-26); check by hand or through search results."
   },
   {
    "name": "Reuters",
@@ -1006,7 +1007,8 @@
    "tier_label": "Established newsroom",
    "covers": "National and international wire news",
    "watch": "National stories with a local angle",
-   "verified": "2026-12-14"
+   "verified": "2026-12-26",
+   "note": "Refuses automated readers (HTTP 401/403 on 2026-12-26); check by hand or through search results."
   },
   {
    "name": "NPR",
@@ -1017,7 +1019,8 @@
    "tier_label": "Established newsroom",
    "covers": "National public radio news",
    "watch": "National stories with a local angle",
-   "verified": "2026-12-14"
+   "verified": "2026-12-26",
+   "note": "Refuses automated readers (HTTP 401/403 on 2026-12-26); check by hand or through search results."
   },
   {
    "name": "PolitiFact",
@@ -1028,7 +1031,7 @@
    "tier_label": "Fact-check and context",
    "covers": "Fact-checks, based in St. Petersburg",
    "watch": "Claims about Florida officials",
-   "verified": "2026-12-14"
+   "verified": "2026-12-26"
   },
   {
    "name": "FactCheck.org",
@@ -1039,7 +1042,7 @@
    "tier_label": "Fact-check and context",
    "covers": "Nonpartisan fact-checks",
    "watch": "Viral claims",
-   "verified": "2026-12-14"
+   "verified": "2026-12-26"
   },
   {
    "name": "The Wall Street Journal",
@@ -1050,9 +1053,9 @@
    "tier_label": "Established newsroom",
    "covers": "National business and policy news",
    "watch": "Economy, insurance, housing, federal policy",
-   "note": "News pages are separate from its opinion pages. We use reported facts only.",
+   "note": "News pages are separate from its opinion pages. We use reported facts only. Refuses automated readers (HTTP 401/403 on 2026-12-26); check by hand or through search results.",
    "perspective": true,
-   "verified": "2026-12-14"
+   "verified": "2026-12-26"
   },
   {
    "name": "The New York Times",
@@ -1063,9 +1066,9 @@
    "tier_label": "Established newsroom",
    "covers": "National and Florida news",
    "watch": "Federal policy, national stories with a Florida angle",
-   "note": "News pages are separate from its opinion pages. We use reported facts only.",
+   "note": "News pages are separate from its opinion pages. We use reported facts only. Refuses automated readers (HTTP 401/403 on 2026-12-26); check by hand or through search results.",
    "perspective": true,
-   "verified": "2026-12-14"
+   "verified": "2026-12-26"
   },
   {
    "name": "The Washington Post",
