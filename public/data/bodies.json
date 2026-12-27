@@ -1,9 +1,9 @@
 {
  "publisher": "PublicDocket by Flagler Coastal Enterprises LLC",
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "license": "Public government information. Summaries by PublicDocket; free to reuse with credit.",
  "note": "Links point to the official government record, which governs. 'No longer listed' means the item was removed before its date (often rescheduled or canceled).",
- "count": 22,
+ "count": 23,
  "bodies": [
   {
    "key": "county",
@@ -268,6 +268,18 @@
    "area": "St. Johns County",
    "otr_facility": "",
    "calendar_url": ""
+  },
+  {
+   "key": "fbparb",
+   "name": "Flagler Beach Planning and Architectural Review Board",
+   "type": "City advisory board · land use",
+   "schedule": "Usually 1st Tuesday, 5:30 p.m., often with a workshop beforehand (dates on the city's CivicClerk portal)",
+   "location": "City Commission Chambers, City Hall, 105 S. 2nd St., Flagler Beach",
+   "official_site": "https://flaglerbeachfl.portal.civicclerk.com/",
+   "phone": "",
+   "area": "Flagler County",
+   "otr_facility": "flagler-beach-city-hall",
+   "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/fbparb.ics"
   }
  ]
 }

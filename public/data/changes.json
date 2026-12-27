@@ -1,38 +1,6 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "changes": [
-  {
-   "type": "new",
-   "detected": "2026-12-12",
-   "body": "Beverly Beach Town Commission",
-   "body_key": "bev",
-   "title": "Regular Town Commission meeting",
-   "date": "2027-01-04",
-   "time": "6:00 p.m.",
-   "official_source": "https://mybeverlybeach.org/news-%26-announcements"
-  },
-  {
-   "type": "agenda-posted",
-   "detected": "2026-12-12",
-   "body": "Beverly Beach Town Commission",
-   "body_key": "bev",
-   "title": "Beverly Beach: upcoming Town Commission meetings",
-   "date": "2027-01-04",
-   "time": "6:00 p.m.",
-   "url": "https://mybeverlybeach.org/news-%26-announcements",
-   "official_source": "https://mybeverlybeach.org/news-%26-announcements"
-  },
-  {
-   "type": "agenda-posted",
-   "detected": "2026-12-12",
-   "body": "Palm Coast City Council",
-   "body_key": "pc",
-   "title": "Palm Coast City Council agenda, Dec. 15, 2026",
-   "date": "2026-12-15",
-   "time": "9:00 a.m.",
-   "url": "https://agendas.palmcoastgov.com/meetings/2026/12/123_A_City_Council_26-12-15.pdf",
-   "official_source": "https://www.palmcoast.gov/agendas"
-  },
   {
    "type": "new",
    "detected": "2026-12-13",
@@ -235,6 +203,36 @@
    "time": "7:00 p.m.",
    "url": "https://bunnellcity.granicus.com/AgendaViewer.php?view_id=1&event_id=138",
    "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-27",
+   "body": "Flagler Beach Planning and Architectural Review Board",
+   "body_key": "fbparb",
+   "title": "Regular meeting",
+   "date": "2027-02-02",
+   "time": "5:30 p.m.",
+   "official_source": "https://flaglerbeachfl.portal.civicclerk.com/"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-27",
+   "body": "Flagler Beach Planning and Architectural Review Board",
+   "body_key": "fbparb",
+   "title": "Workshop",
+   "date": "2027-01-05",
+   "time": "4:30 p.m.",
+   "official_source": "https://flaglerbeachfl.portal.civicclerk.com/"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-27",
+   "body": "Flagler Beach Planning and Architectural Review Board",
+   "body_key": "fbparb",
+   "title": "Regular meeting",
+   "date": "2027-01-05",
+   "time": "5:30 p.m.",
+   "official_source": "https://flaglerbeachfl.portal.civicclerk.com/"
   }
  ]
 }
