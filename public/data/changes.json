@@ -1,57 +1,6 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "changes": [
-  {
-   "type": "new",
-   "detected": "2026-12-13",
-   "body": "Town of Marineland Commission",
-   "body_key": "mar",
-   "title": "Monthly Town Commission meeting",
-   "date": "2027-02-18",
-   "time": "6:00 p.m.",
-   "official_source": "https://www.townofmarineland.org/AgendaCenter"
-  },
-  {
-   "type": "new",
-   "detected": "2026-12-13",
-   "body": "Town of Marineland Commission",
-   "body_key": "mar",
-   "title": "Monthly Town Commission meeting",
-   "date": "2027-01-21",
-   "time": "6:00 p.m.",
-   "official_source": "https://www.townofmarineland.org/AgendaCenter"
-  },
-  {
-   "type": "new",
-   "detected": "2026-12-13",
-   "body": "Town of Marineland Commission",
-   "body_key": "mar",
-   "title": "Marina management workshop",
-   "date": "2026-12-17",
-   "time": "5:00 p.m.",
-   "official_source": "https://www.townofmarineland.org/AgendaCenter"
-  },
-  {
-   "type": "new",
-   "detected": "2026-12-13",
-   "body": "Town of Marineland Commission",
-   "body_key": "mar",
-   "title": "Monthly Town Commission meeting",
-   "date": "2026-12-17",
-   "time": "6:00 p.m.",
-   "official_source": "https://www.townofmarineland.org/AgendaCenter"
-  },
-  {
-   "type": "agenda-posted",
-   "detected": "2026-12-13",
-   "body": "Town of Marineland Commission",
-   "body_key": "mar",
-   "title": "Marineland marina management workshop agenda, Dec. 17, 2026",
-   "date": "2026-12-17",
-   "time": "5:00 p.m.",
-   "url": "https://www.townofmarineland.org/AgendaCenter/ViewFile/Agenda/_12172026-71",
-   "official_source": "https://www.townofmarineland.org/AgendaCenter"
-  },
   {
    "type": "new",
    "detected": "2026-12-14",
@@ -233,6 +182,36 @@
    "date": "2027-01-05",
    "time": "5:30 p.m.",
    "official_source": "https://flaglerbeachfl.portal.civicclerk.com/"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-28",
+   "body": "Flagler Beach Community Redevelopment Agency Advisory Board",
+   "body_key": "fbcraab",
+   "title": "Regular meeting",
+   "date": "2027-02-08",
+   "time": "2:00 p.m.",
+   "official_source": "https://flaglerbeachfl.portal.civicclerk.com/"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-28",
+   "body": "Flagler Beach Community Redevelopment Agency Advisory Board",
+   "body_key": "fbcraab",
+   "title": "Regular meeting",
+   "date": "2027-01-11",
+   "time": "2:00 p.m.",
+   "official_source": "https://flaglerbeachfl.portal.civicclerk.com/"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-28",
+   "body": "Bunnell City Commission",
+   "body_key": "bun",
+   "title": "City Commission meeting",
+   "date": "2027-01-04",
+   "time": "6:00 p.m.",
+   "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes"
   }
  ]
 }

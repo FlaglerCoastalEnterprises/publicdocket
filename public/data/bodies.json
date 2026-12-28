@@ -1,9 +1,9 @@
 {
  "publisher": "PublicDocket by Flagler Coastal Enterprises LLC",
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "license": "Public government information. Summaries by PublicDocket; free to reuse with credit.",
  "note": "Links point to the official government record, which governs. 'No longer listed' means the item was removed before its date (often rescheduled or canceled).",
- "count": 23,
+ "count": 24,
  "bodies": [
   {
    "key": "county",
@@ -280,6 +280,18 @@
    "area": "Flagler County",
    "otr_facility": "flagler-beach-city-hall",
    "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/fbparb.ics"
+  },
+  {
+   "key": "fbcraab",
+   "name": "Flagler Beach Community Redevelopment Agency Advisory Board",
+   "type": "City advisory board · redevelopment",
+   "schedule": "Usually 2nd Monday, 2:00 p.m. (dates on the city's CivicClerk portal)",
+   "location": "City Commission Chambers, City Hall, 105 S. 2nd St., Flagler Beach",
+   "official_site": "https://flaglerbeachfl.portal.civicclerk.com/",
+   "phone": "",
+   "area": "Flagler County",
+   "otr_facility": "flagler-beach-city-hall",
+   "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/fbcraab.ics"
   }
  ]
 }
