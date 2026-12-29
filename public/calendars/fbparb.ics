@@ -23,36 +23,41 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:fbparb-2027-01-05-1630@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261228T104915Z
+DTSTAMP:20261229T104901Z
 DTSTART;TZID=America/New_York:20270105T163000
 DURATION:PT2H
 SUMMARY:Flagler Beach Planning and Architectural Review Board — Workshop
 LOCATION:City Commission Chambers\, City Hall\, 105 S. 2nd St.\, Flagler B
  each
-DESCRIPTION:Listed on the city's CivicClerk meeting portal (flaglerbeachfl
- .api.civicclerk.com). Agenda not yet posted.\nLength is approximate (abou
- t two hours) unless the official source says otherwise.\nOfficial source:
-  https://flaglerbeachfl.portal.civicclerk.com/
+DESCRIPTION:Agenda posted Dec. 28 on the city's CivicClerk meeting portal 
+ (flaglerbeachfl.api.civicclerk.com): discussion of changing site plan sub
+ mittal requirements in Article VIII of the land development regulations.\
+ nLength is approximate (about two hours) unless the official source says 
+ otherwise.\nOfficial source: https://flaglerbeachfl.portal.civicclerk.com
+ /
 URL:https://flaglerbeachfl.portal.civicclerk.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:fbparb-2027-01-05-1730@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261228T104915Z
+DTSTAMP:20261229T104901Z
 DTSTART;TZID=America/New_York:20270105T173000
 DURATION:PT2H
 SUMMARY:Flagler Beach Planning and Architectural Review Board — Regular 
  meeting
 LOCATION:City Commission Chambers\, City Hall\, 105 S. 2nd St.\, Flagler B
  each
-DESCRIPTION:Listed on the city's CivicClerk meeting portal (flaglerbeachfl
- .api.civicclerk.com). Agenda not yet posted.\nLength is approximate (abou
- t two hours) unless the official source says otherwise.\nOfficial source:
-  https://flaglerbeachfl.portal.civicclerk.com/
+DESCRIPTION:Agenda posted Dec. 28 on the city's CivicClerk meeting portal 
+ (flaglerbeachfl.api.civicclerk.com): selection of chair and vice-chair\; 
+ two draft ordinances on site development standards (parking screening and
+  golf cart spaces\; retaining walls\, fill and screening next to resident
+ ial areas).\nLength is approximate (about two hours) unless the official 
+ source says otherwise.\nOfficial source: https://flaglerbeachfl.portal.ci
+ vicclerk.com/
 URL:https://flaglerbeachfl.portal.civicclerk.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:fbparb-2027-02-02-1730@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261228T104915Z
+DTSTAMP:20261229T104901Z
 DTSTART;TZID=America/New_York:20270202T173000
 DURATION:PT2H
 SUMMARY:Flagler Beach Planning and Architectural Review Board — Regular 

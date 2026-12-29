@@ -1,36 +1,6 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "changes": [
-  {
-   "type": "new",
-   "detected": "2026-12-14",
-   "body": "Grand Haven Community Development District",
-   "body_key": "ghcdd",
-   "title": "Board of Supervisors meeting",
-   "date": "2027-02-18",
-   "time": "9:00 a.m.",
-   "official_source": "https://www.grandhavencdd.org/meetings"
-  },
-  {
-   "type": "new",
-   "detected": "2026-12-14",
-   "body": "Grand Haven Community Development District",
-   "body_key": "ghcdd",
-   "title": "Board of Supervisors workshop",
-   "date": "2027-02-04",
-   "time": "9:00 a.m.",
-   "official_source": "https://www.grandhavencdd.org/meetings"
-  },
-  {
-   "type": "new",
-   "detected": "2026-12-14",
-   "body": "Grand Haven Community Development District",
-   "body_key": "ghcdd",
-   "title": "Board of Supervisors meeting",
-   "date": "2027-01-21",
-   "time": "9:00 a.m.",
-   "official_source": "https://www.grandhavencdd.org/meetings"
-  },
   {
    "type": "new",
    "detected": "2026-12-15",
@@ -212,6 +182,27 @@
    "date": "2027-01-04",
    "time": "6:00 p.m.",
    "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-29",
+   "body": "Flagler Beach Community Redevelopment Agency",
+   "body_key": "fbcra",
+   "title": "Special meeting",
+   "date": "2027-01-28",
+   "time": "5:30 p.m.",
+   "official_source": "https://flaglerbeachfl.portal.civicclerk.com/"
+  },
+  {
+   "type": "agenda-posted",
+   "detected": "2026-12-29",
+   "body": "Flagler Beach Planning and Architectural Review Board",
+   "body_key": "fbparb",
+   "title": "Flagler Beach Planning & Architectural Review Board agenda, Jan. 5, 2027",
+   "date": "2027-01-05",
+   "time": "4:30 p.m.",
+   "url": "https://flaglerbeachfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=9970,plainText=false)",
+   "official_source": "https://flaglerbeachfl.portal.civicclerk.com/"
   }
  ]
 }

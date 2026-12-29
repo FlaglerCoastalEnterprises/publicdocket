@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flagler Coastal Enterprises//PublicDocket//EN
+X-WR-CALNAME:PublicDocket — Flagler Beach Community Redevelopment Agency
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fbcra-2027-01-28-1730@publicdocket.coastalenterprises386.workers.dev
+DTSTAMP:20261229T104901Z
+DTSTART;TZID=America/New_York:20270128T173000
+DURATION:PT2H
+SUMMARY:Flagler Beach Community Redevelopment Agency — Special meeting
+LOCATION:City Commission Chambers\, City Hall\, 105 S. 2nd St.\, Flagler B
+ each
+DESCRIPTION:Listed on the city's CivicClerk meeting portal (flaglerbeachfl
+ .api.civicclerk.com) as the 1.28.2027 Community Redevelopment Agency Spec
+ ial Meeting. Agenda not yet posted. The CRA's next regular quarterly meet
+ ing is March 25\, 4:30 p.m.\nLength is approximate (about two hours) unle
+ ss the official source says otherwise.\nOfficial source: https://flaglerb
+ eachfl.portal.civicclerk.com/
+URL:https://flaglerbeachfl.portal.civicclerk.com/
+END:VEVENT
+END:VCALENDAR

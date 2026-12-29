@@ -1,9 +1,9 @@
 {
  "publisher": "PublicDocket by Flagler Coastal Enterprises LLC",
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "license": "Public government information. Summaries by PublicDocket; free to reuse with credit.",
  "note": "Links point to the official government record, which governs. 'No longer listed' means the item was removed before its date (often rescheduled or canceled).",
- "count": 24,
+ "count": 25,
  "bodies": [
   {
    "key": "county",
@@ -292,6 +292,18 @@
    "area": "Flagler County",
    "otr_facility": "flagler-beach-city-hall",
    "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/fbcraab.ics"
+  },
+  {
+   "key": "fbcra",
+   "name": "Flagler Beach Community Redevelopment Agency",
+   "type": "City redevelopment agency board",
+   "schedule": "Quarterly, usually a Thursday at 4:30 p.m. (2027: March 25, June 24, Sept. 23, Dec. 9), plus special meetings (dates on the city's CivicClerk portal)",
+   "location": "City Commission Chambers, City Hall, 105 S. 2nd St., Flagler Beach",
+   "official_site": "https://flaglerbeachfl.portal.civicclerk.com/",
+   "phone": "",
+   "area": "Flagler County",
+   "otr_facility": "flagler-beach-city-hall",
+   "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/fbcra.ics"
   }
  ]
 }
