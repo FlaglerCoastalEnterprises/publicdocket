@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -256,8 +256,13 @@
    "tier_label": "Official record",
    "covers": "Town Commission agendas",
    "watch": "New agendas",
-   "verified": "2026-12-16",
-   "publicdocket_body": "mar"
+   "verified": "2026-12-28",
+   "publicdocket_body": "mar",
+   "meetings_url": "https://www.townofmarineland.org/calendar.aspx?CID=14",
+   "agenda_url": "https://www.townofmarineland.org/AgendaCenter",
+   "platform": "CivicPlus AgendaCenter",
+   "ics_url": "https://www.townofmarineland.org/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
+   "bot_access": "open"
   },
   {
    "name": "Flagler Cares",
@@ -409,7 +414,7 @@
    "tier_label": "Official record",
    "covers": "State road projects, lane closures in Flagler and Volusia",
    "watch": "New projects, closures, hearings",
-   "verified": "2026-12-16"
+   "verified": "2026-12-28"
   },
   {
    "name": "FDOT District 5 public meeting notices",
@@ -480,7 +485,7 @@
    "tier_label": "Established newsroom",
    "covers": "Jacksonville and Northeast Florida TV news",
    "watch": "Regional leads",
-   "verified": "2026-12-16"
+   "verified": "2026-12-28"
   },
   {
    "name": "First Coast News",
@@ -503,7 +508,7 @@
    "tier_label": "Established newsroom",
    "covers": "Nonprofit Jacksonville-area news",
    "watch": "Regional leads",
-   "verified": "2026-12-16"
+   "verified": "2026-12-28"
   },
   {
    "name": "WJCT News",
@@ -548,7 +553,7 @@
    "tier_label": "Established newsroom",
    "covers": "Orlando and Daytona TV news",
    "watch": "Regional leads",
-   "verified": "2026-12-16"
+   "verified": "2026-12-28"
   },
   {
    "name": "WFTV Channel 9",
@@ -1209,9 +1214,9 @@
    "tier_label": "Established newsroom",
    "covers": "Politics and policy, including Florida",
    "watch": "Congress, campaigns, Florida politics",
-   "note": "We use reported facts only.",
+   "note": "We use reported facts only. The site refuses automated readers (HTTP 403 on 2026-12-28); check by hand or through search results.",
    "perspective": true,
-   "verified": "2026-12-15"
+   "verified": "2026-12-28"
   },
   {
    "name": "Axios",
@@ -1222,9 +1227,9 @@
    "tier_label": "Established newsroom",
    "covers": "Short national news",
    "watch": "Federal policy and data",
-   "note": "We use reported facts only.",
+   "note": "We use reported facts only. The site refuses automated readers (HTTP 403 on 2026-12-28); check by hand or through search results.",
    "perspective": true,
-   "verified": "2026-12-15"
+   "verified": "2026-12-28"
   },
   {
    "name": "The Hill",
@@ -1235,9 +1240,9 @@
    "tier_label": "Established newsroom",
    "covers": "Congress and federal government",
    "watch": "Bills and votes affecting Florida",
-   "note": "Includes opinion pages. We use reported facts only.",
+   "note": "Includes opinion pages. We use reported facts only. The site refuses automated readers (HTTP 403 on 2026-12-28); check by hand or through search results.",
    "perspective": true,
-   "verified": "2026-12-15"
+   "verified": "2026-12-28"
   },
   {
    "name": "Bloomberg",
@@ -1248,9 +1253,9 @@
    "tier_label": "Established newsroom",
    "covers": "Business, markets and policy",
    "watch": "Insurance, municipal bonds, economy",
-   "note": "We use reported facts only.",
+   "note": "We use reported facts only. The site refuses automated readers (HTTP 403 on 2026-12-28); check by hand or through search results.",
    "perspective": true,
-   "verified": "2026-12-15"
+   "verified": "2026-12-28"
   },
   {
    "name": "Florida's Voice",
@@ -1402,7 +1407,7 @@
    "tier_label": "Established newsroom",
    "covers": "Orlando-area TV news, including Flagler and Volusia counties",
    "watch": "Regional leads; Flagler County tag page https://www.fox35orlando.com/tag/us/fl/flagler-county",
-   "verified": "2026-12-15"
+   "verified": "2026-12-28"
   },
   {
    "name": "City of Palm Coast newsroom",
