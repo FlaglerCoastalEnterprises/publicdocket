@@ -1,9 +1,9 @@
 {
  "publisher": "PublicDocket by Flagler Coastal Enterprises LLC",
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "license": "Public government information. Summaries by PublicDocket; free to reuse with credit.",
  "note": "Links point to the official government record, which governs. 'No longer listed' means the item was removed before its date (often rescheduled or canceled).",
- "count": 25,
+ "count": 26,
  "bodies": [
   {
    "key": "county",
@@ -304,6 +304,18 @@
    "area": "Flagler County",
    "otr_facility": "flagler-beach-city-hall",
    "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/fbcra.ics"
+  },
+  {
+   "key": "buncra",
+   "name": "Bunnell Community Redevelopment Agency Board",
+   "type": "City redevelopment agency board",
+   "schedule": "About quarterly, usually a Monday at 6:30 p.m. (2026: Feb. 9, May 11, Aug. 10, Sept. 28, Nov. 9; dates on the city's Granicus agenda portal)",
+   "location": "Chambers Meeting Room, Bunnell (address on each agenda)",
+   "official_site": "https://bunnellcity.granicus.com/ViewPublisher.php?view_id=1",
+   "phone": "",
+   "area": "Flagler County",
+   "otr_facility": "bunnell-commission-chambers",
+   "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/buncra.ics"
   }
  ]
 }

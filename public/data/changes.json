@@ -1,46 +1,6 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "changes": [
-  {
-   "type": "new",
-   "detected": "2026-12-15",
-   "body": "East Flagler Mosquito Control District",
-   "body_key": "efmcd",
-   "title": "Regular board meeting",
-   "date": "2027-02-16",
-   "time": "4:00 p.m.",
-   "official_source": "https://flaglermosquito.gov/about/meeting-information/"
-  },
-  {
-   "type": "new",
-   "detected": "2026-12-15",
-   "body": "East Flagler Mosquito Control District",
-   "body_key": "efmcd",
-   "title": "Regular board meeting",
-   "date": "2027-01-19",
-   "time": "4:00 p.m.",
-   "official_source": "https://flaglermosquito.gov/about/meeting-information/"
-  },
-  {
-   "type": "new",
-   "detected": "2026-12-15",
-   "body": "Flagler Beach City Commission",
-   "body_key": "fb",
-   "title": "City Commission pier workshop",
-   "date": "2027-01-14",
-   "time": "4:30 p.m.",
-   "official_source": "https://flaglerbeach-fl.municodemeetings.com/"
-  },
-  {
-   "type": "new",
-   "detected": "2026-12-15",
-   "body": "Bunnell City Commission",
-   "body_key": "bun",
-   "title": "City Commission workshop: Amendment 3 service priorities",
-   "date": "2027-01-07",
-   "time": "6:00 p.m.",
-   "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes"
-  },
   {
    "type": "new",
    "detected": "2026-12-16",
@@ -203,6 +163,37 @@
    "time": "4:30 p.m.",
    "url": "https://flaglerbeachfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=9970,plainText=false)",
    "official_source": "https://flaglerbeachfl.portal.civicclerk.com/"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-30",
+   "body": "Bunnell Community Redevelopment Agency Board",
+   "body_key": "buncra",
+   "title": "CRA Board meeting",
+   "date": "2027-02-08",
+   "time": "6:30 p.m.",
+   "official_source": "https://bunnellcity.granicus.com/ViewPublisher.php?view_id=1"
+  },
+  {
+   "type": "new",
+   "detected": "2026-12-30",
+   "body": "Flagler County School Board",
+   "body_key": "sb",
+   "title": "School Board retreat",
+   "date": "2027-01-05",
+   "time": "8:45 a.m.",
+   "official_source": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "type": "agenda-posted",
+   "detected": "2026-12-30",
+   "body": "Bunnell Planning, Zoning and Appeals Board",
+   "body_key": "bunpza",
+   "title": "Bunnell Planning, Zoning and Appeals Board agenda, Jan. 5, 2027",
+   "date": "2027-01-05",
+   "time": "6:00 p.m.",
+   "url": "https://bunnellcity.granicus.com/AgendaViewer.php?view_id=1&event_id=171",
+   "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes"
   }
  ]
 }

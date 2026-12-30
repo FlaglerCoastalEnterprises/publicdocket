@@ -23,19 +23,25 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bunpza-2027-01-05-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261229T104901Z
+DTSTAMP:20261230T105004Z
 DTSTART;TZID=America/New_York:20270105T180000
 DURATION:PT2H
 SUMMARY:Bunnell Planning\, Zoning and Appeals Board — Regular meeting
-LOCATION:Board Chambers\, 2400 Commerce Pkwy\, Bunnell
-DESCRIPTION:Listed on the City of Bunnell calendar (bunnellcity.us).\nLeng
- th is approximate (about two hours) unless the official source says other
- wise.\nOfficial source: https://www.bunnellcity.us/1479/Agendas-Minutes
+LOCATION:Chambers Meeting Room\, 2400 Commerce Pkwy.\, Bunnell
+DESCRIPTION:Agenda posted on the city's Granicus agenda portal: a variance
+  to raise the residential share of a mixed-use project at 1300 E. Moody B
+ lvd. from 70% to 80%\; draft ordinances on certified recovery residences 
+ (per a 2025 state law) and on the board's own structure and authority\; a
+ n appeal over rental-truck parking in required parking areas\; a church m
+ ajor site plan at 3301 County Road 304\; and vacating unimproved rights-o
+ f-way in the original Town of Bunnell plat.\nLength is approximate (about
+  two hours) unless the official source says otherwise.\nOfficial source: 
+ https://www.bunnellcity.us/1479/Agendas-Minutes
 URL:https://www.bunnellcity.us/1479/Agendas-Minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:bunpza-2027-02-02-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261229T104901Z
+DTSTAMP:20261230T105004Z
 DTSTART;TZID=America/New_York:20270202T180000
 DURATION:PT2H
 SUMMARY:Bunnell Planning\, Zoning and Appeals Board — Regular meeting
