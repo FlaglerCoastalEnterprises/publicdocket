@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -564,7 +564,7 @@
    "tier_label": "Established newsroom",
    "covers": "Orlando and Central Florida TV news",
    "watch": "Regional leads",
-   "verified": "2026-12-16"
+   "verified": "2026-12-29"
   },
   {
    "name": "WKMG News 6 (ClickOrlando)",
@@ -575,7 +575,7 @@
    "tier_label": "Established newsroom",
    "covers": "Central Florida news, including Flagler and Volusia counties",
    "watch": "Flagler County, weather and emergency coverage",
-   "verified": "2026-12-17"
+   "verified": "2026-12-29"
   },
   {
    "name": "Spectrum News 13",
@@ -586,7 +586,7 @@
    "tier_label": "Established newsroom",
    "covers": "Central Florida local news, including Flagler and Volusia",
    "watch": "Flagler County government and development stories",
-   "verified": "2026-12-17",
+   "verified": "2026-12-29",
    "note": "Homepage redirects to mynews13.com/fl/orlando (checked 2026-12-17)."
   },
   {
@@ -598,7 +598,7 @@
    "tier_label": "Established newsroom",
    "covers": "Jacksonville-area TV news, Northeast Florida and state laws",
    "watch": "State law changes and Northeast Florida stories with a Flagler link",
-   "verified": "2026-12-17"
+   "verified": "2026-12-29"
   },
   {
    "name": "City of Jacksonville",
@@ -738,7 +738,7 @@
    "tier_label": "Official record",
    "covers": "Bill signings, vetoes, appointments, emergency orders",
    "watch": "Actions naming Flagler or its cities",
-   "verified": "2026-12-16"
+   "verified": "2026-12-29"
   },
   {
    "name": "The Florida Senate",
@@ -1125,7 +1125,7 @@
    "watch": "Congress, federal agencies",
    "note": "Includes opinion pages. We use only its reported facts, confirmed against the record.",
    "perspective": true,
-   "verified": "2026-12-16"
+   "verified": "2026-12-29"
   },
   {
    "name": "National Review",
@@ -1418,7 +1418,7 @@
    "tier_label": "Official record",
    "covers": "City news releases, meeting previews and council decisions (e.g. Dec. 15, 2026 wastewater plant contract)",
    "watch": "Releases on council votes, contracts, projects and closures",
-   "verified": "2026-12-16",
+   "verified": "2026-12-29",
    "bot_access": "open"
   },
   {
