@@ -1,27 +1,6 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "changes": [
-  {
-   "type": "new",
-   "detected": "2026-12-16",
-   "body": "Grand Haven Community Development District",
-   "body_key": "ghcdd",
-   "title": "Board of Supervisors workshop",
-   "date": "2027-01-19",
-   "time": "9:00 a.m.",
-   "official_source": "https://www.grandhavencdd.org/meetings"
-  },
-  {
-   "type": "agenda-posted",
-   "detected": "2026-12-16",
-   "body": "Town of Marineland Commission",
-   "body_key": "mar",
-   "title": "Marineland Town Commission regular meeting agenda, Dec. 17, 2026",
-   "date": "2026-12-17",
-   "time": "5:00 p.m.",
-   "url": "https://www.townofmarineland.org/AgendaCenter/ViewFile/Agenda/_12172026-72",
-   "official_source": "https://www.townofmarineland.org/AgendaCenter"
-  },
   {
    "type": "new",
    "detected": "2026-12-18",
@@ -194,6 +173,28 @@
    "time": "6:00 p.m.",
    "url": "https://bunnellcity.granicus.com/AgendaViewer.php?view_id=1&event_id=171",
    "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  },
+  {
+   "type": "agenda-posted",
+   "detected": "2026-12-31",
+   "body": "Bunnell City Commission",
+   "body_key": "bun",
+   "title": "Bunnell City Commission meeting agenda, Jan. 4, 2027",
+   "date": "2027-01-04",
+   "time": "6:00 p.m.",
+   "url": "https://bunnellcity.granicus.com/AgendaViewer.php?view_id=1&event_id=202",
+   "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  },
+  {
+   "type": "agenda-posted",
+   "detected": "2026-12-31",
+   "body": "Flagler County Board of County Commissioners",
+   "body_key": "county",
+   "title": "Flagler County Commission retreat agenda and presentation, Jan. 4, 2027",
+   "date": "2027-01-04",
+   "time": "9:00 a.m.",
+   "url": "https://flaglercofl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4134,plainText=false)",
+   "official_source": "https://flaglercofl.portal.civicclerk.com/"
   }
  ]
 }

@@ -1,9 +1,9 @@
 {
  "publisher": "PublicDocket by Flagler Coastal Enterprises LLC",
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "license": "Public government information. Summaries by PublicDocket; free to reuse with credit.",
  "note": "Links point to the official government record, which governs. 'No longer listed' means the item was removed before its date (often rescheduled or canceled).",
- "count": 26,
+ "count": 27,
  "bodies": [
   {
    "key": "county",
@@ -316,6 +316,18 @@
    "area": "Flagler County",
    "otr_facility": "bunnell-commission-chambers",
    "calendar_url": "https://publicdocket.flaglercoastalenterprises.com/calendars/buncra.ics"
+  },
+  {
+   "key": "dbcra",
+   "name": "Daytona Beach Community Redevelopment Agency",
+   "type": "Community redevelopment agency",
+   "schedule": "Usually on City Commission meeting nights (1st & 3rd Wednesday), 6 p.m. (see the city's meeting portal for exact dates)",
+   "location": "City Commission Chambers, City Hall, 301 S. Ridgewood Ave., Daytona Beach",
+   "official_site": "https://codb.civicweb.net/Portal/",
+   "phone": "",
+   "area": "Volusia County",
+   "otr_facility": "",
+   "calendar_url": ""
   }
  ]
 }

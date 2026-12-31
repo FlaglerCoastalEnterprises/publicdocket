@@ -23,22 +23,25 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:county-2027-01-04-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261230T105004Z
+DTSTAMP:20261231T105031Z
 DTSTART;TZID=America/New_York:20270104T090000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Commission retrea
- t
+ t: Amendment 3 implementation
 LOCATION:EOC Training Room B\, Building 3\, 1769 E. Moody Blvd.\, Bunnell
-DESCRIPTION:Listed on the county's CivicClerk meeting calendar as the Janu
- ary 4\, 2027 Board of County Commissioners retreat (added Dec. 23). Agend
- a not yet posted.\nLength is approximate (about two hours) unless the off
- icial source says otherwise.\nOfficial source: https://flaglercofl.portal
- .civicclerk.com/
+DESCRIPTION:Agenda posted Dec. 30 on the county's CivicClerk meeting calen
+ dar: an all-day Amendment 3 implementation retreat (legal framework\, the
+  county's budget baseline\, priority tiers for county services\, revenue 
+ and reduction options\, Year 2 plans). Two 15-minute public comment perio
+ ds. No official votes. Not broadcast live\; audio posted on the county's 
+ YouTube channel afterward.\nLength is approximate (about two hours) unles
+ s the official source says otherwise.\nOfficial source: https://flaglerco
+ fl.portal.civicclerk.com/
 URL:https://flaglercofl.portal.civicclerk.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:county-2027-01-11-1700@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261230T105004Z
+DTSTAMP:20261231T105031Z
 DTSTART;TZID=America/New_York:20270111T170000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Regular meeting
@@ -52,7 +55,7 @@ URL:https://flaglercofl.portal.civicclerk.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:county-2027-01-25-1500@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261230T105004Z
+DTSTAMP:20261231T105031Z
 DTSTART;TZID=America/New_York:20270125T150000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Workshop
@@ -65,7 +68,7 @@ URL:https://flaglercofl.portal.civicclerk.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:county-2027-02-01-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261230T105004Z
+DTSTAMP:20261231T105031Z
 DTSTART;TZID=America/New_York:20270201T090000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Regular meeting

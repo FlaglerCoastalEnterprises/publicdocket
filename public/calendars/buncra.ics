@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:buncra-2027-02-08-1830@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261230T105004Z
+DTSTAMP:20261231T105031Z
 DTSTART;TZID=America/New_York:20270208T183000
 DURATION:PT2H
 SUMMARY:Bunnell Community Redevelopment Agency Board — CRA Board meeting
