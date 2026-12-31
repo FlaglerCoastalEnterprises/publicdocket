@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -49,7 +49,7 @@
    "tier_label": "Official record",
    "covers": "Emergency orders, storm and flood response, damage reporting",
    "watch": "Emergency notices, local declarations, road closures, damage assessment",
-   "verified": "2026-12-17",
+   "verified": "2026-12-30",
    "bot_access": "blocked",
    "note": "Shell fetch returned 403 on 2026-12-17 (bot block, not a dead link); a browser-style fetch loaded it (HTTP 200) the same day."
   },
@@ -62,7 +62,7 @@
    "tier_label": "Official record",
    "covers": "Board of County Commissioners meetings",
    "watch": "New agendas, minutes, votes",
-   "verified": "2026-12-22",
+   "verified": "2026-12-30",
    "meetings_url": "https://www.flaglercounty.gov/Government/Board-of-County-Commissioners/Meetings-Agendas-Summaries",
    "agenda_url": "https://flaglercofl.portal.civicclerk.com/",
    "platform": "CivicClerk",
@@ -79,7 +79,7 @@
    "tier_label": "Official record",
    "covers": "Court records, official records, county finances",
    "watch": "Audits, official records",
-   "verified": "2026-12-17",
+   "verified": "2026-12-30",
    "note": "Shell fetch returned 403 on 2026-12-17 (bot block, not a dead link); a browser-style fetch loaded it (HTTP 200) the same day.",
    "bot_access": "blocked"
   },
@@ -103,7 +103,7 @@
    "tier_label": "Official record",
    "covers": "Elections, candidates, results, voter data",
    "watch": "Qualifying, results, election dates",
-   "verified": "2026-12-17",
+   "verified": "2026-12-30",
    "bot_access": "blocked",
    "note": "Shell fetch returned 403 on 2026-12-17 (bot block, not a dead link); a browser-style fetch loaded it (HTTP 200) the same day. Site lists city elections on March 2, 2027."
   },
@@ -129,7 +129,7 @@
    "tier_label": "Official record",
    "covers": "Tax bills, collections, annual report",
    "watch": "Annual report, tax deadlines",
-   "verified": "2026-12-18"
+   "verified": "2026-12-30"
   },
   {
    "name": "Flagler Schools",
@@ -140,7 +140,7 @@
    "tier_label": "Official record",
    "covers": "School district news and operations",
    "watch": "District announcements",
-   "verified": "2026-12-18",
+   "verified": "2026-12-30",
    "meetings_url": "https://www.flaglerschools.com/364476_2"
   },
   {
@@ -167,7 +167,7 @@
    "tier_label": "Official record",
    "covers": "City Council and board meetings",
    "watch": "New agendas, minutes",
-   "verified": "2026-12-26",
+   "verified": "2026-12-30",
    "meetings_url": "https://www.palmcoast.gov/agendas/meetings/city-council/2026",
    "bot_access": "open",
    "publicdocket_body": "pc",
@@ -194,7 +194,7 @@
    "tier_label": "Official record",
    "covers": "City Commission meetings",
    "watch": "New agendas, minutes",
-   "verified": "2026-12-24",
+   "verified": "2026-12-30",
    "publicdocket_body": "bun",
    "meetings_url": "https://bunnellcity.granicus.com/ViewPublisher.php?view_id=1",
    "agenda_url": "https://bunnellcity.granicus.com/ViewPublisher.php?view_id=1",
@@ -210,7 +210,7 @@
    "tier_label": "Official record",
    "covers": "City news and services",
    "watch": "News, notices",
-   "verified": "2026-12-22",
+   "verified": "2026-12-30",
    "meetings_url": "https://www.cityofflaglerbeach.com/Calendar.aspx",
    "agenda_url": "https://www.cityofflaglerbeach.com/139/Agendas-Minutes",
    "platform": "CivicClerk",
@@ -273,7 +273,7 @@
    "tier_label": "Official data and notices",
    "covers": "Community assistance, utility help, family support programs",
    "watch": "Seasonal assistance campaigns",
-   "verified": "2026-12-18"
+   "verified": "2026-12-30"
   },
   {
    "name": "Business Observer legal notices (Flagler)",
@@ -284,7 +284,7 @@
    "tier_label": "Official data and notices",
    "covers": "Published legal notices tagged Flagler: city hearings and ordinances, community development district meetings",
    "watch": "New notices tagged Flagler",
-   "verified": "2026-12-17",
+   "verified": "2026-12-30",
    "bot_access": "blocked",
    "note": "Shell fetch returned 403 on 2026-12-17 (bot block, not a dead link); a browser-style fetch loaded it (HTTP 200) the same day. The homepage is an info page (rates, including a Flagler/Volusia rate sheet); search notices by county."
   },
@@ -332,7 +332,7 @@
    "tier_label": "Official record",
    "covers": "County Council meetings, news",
    "watch": "Council agendas and actions",
-   "verified": "2026-12-18"
+   "verified": "2026-12-30"
   },
   {
    "name": "City of Daytona Beach",
@@ -1268,7 +1268,7 @@
    "watch": "State government and campaigns",
    "note": "Includes opinion pages. We use only its reported facts, confirmed against the record. Shell fetch returned 403 on 2026-12-17 (bot block, not a dead link); a browser-style fetch loaded it (HTTP 200) the same day.",
    "perspective": true,
-   "verified": "2026-12-17",
+   "verified": "2026-12-30",
    "bot_access": "blocked"
   },
   {
@@ -1280,7 +1280,7 @@
    "tier_label": "Official data",
    "covers": "Legislature's research office: revenue estimates, property tax (ad valorem) forecasts, county and municipal revenue data, population",
    "watch": "County and municipal revenue estimates, ad valorem conference results, local option tax rates",
-   "verified": "2026-12-17",
+   "verified": "2026-12-30",
    "note": "Homepage redirects to edr.state.fl.us/Content/ (checked 2026-12-17)."
   },
   {
@@ -1292,7 +1292,7 @@
    "tier_label": "Official record",
    "covers": "Neighboring school district: board meetings, notices, district news",
    "watch": "School Board meeting notices and Board Bites recaps",
-   "verified": "2026-12-17",
+   "verified": "2026-12-30",
    "note": "Shell fetch returned 403 on 2026-12-17 (bot block, not a dead link); a browser-style fetch loaded it (HTTP 200) the same day.",
    "bot_access": "blocked"
   },
