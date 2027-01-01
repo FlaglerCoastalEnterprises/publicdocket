@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -152,7 +152,7 @@
    "tier_label": "Official record",
    "covers": "School Board agendas, minutes, votes",
    "watch": "New agendas and votes",
-   "verified": "2026-12-19",
+   "verified": "2026-12-31",
    "platform": "BoardDocs",
    "bot_access": "blocked",
    "publicdocket_body": "sb",
@@ -241,7 +241,7 @@
    "tier_label": "Official record",
    "covers": "Town Commission, budget",
    "watch": "Agendas, budget",
-   "verified": "2026-12-18",
+   "verified": "2026-12-31",
    "meetings_url": "https://mybeverlybeach.org/news-%26-announcements",
    "agenda_url": "https://mybeverlybeach.org/news-%26-announcements",
    "platform": "Town website (GoDaddy site builder); meeting dates listed under 'Meetings, news & announcements'; no agenda system found",
@@ -343,7 +343,7 @@
    "tier_label": "Official record",
    "covers": "City Commission agendas and news",
    "watch": "New agendas",
-   "verified": "2026-12-18"
+   "verified": "2026-12-31"
   },
   {
    "name": "City of Ormond Beach",
@@ -354,7 +354,7 @@
    "tier_label": "Official record",
    "covers": "City Commission agendas and news",
    "watch": "Items touching Flagler (Hunter's Ridge, roads)",
-   "verified": "2026-12-18"
+   "verified": "2026-12-31"
   },
   {
    "name": "St. Johns County Government",
@@ -365,7 +365,7 @@
    "tier_label": "Official record",
    "covers": "County services, news, transparency data",
    "watch": "News releases",
-   "verified": "2026-12-18"
+   "verified": "2026-12-31"
   },
   {
    "name": "St. Johns County Commission agendas",
@@ -392,7 +392,7 @@
    "tier_label": "Official record",
    "covers": "City Commission and news",
    "watch": "Regional items",
-   "verified": "2026-12-19"
+   "verified": "2026-12-31"
   },
   {
    "name": "Putnam County Government",
@@ -403,7 +403,7 @@
    "tier_label": "Official record",
    "covers": "County Commission meetings and news",
    "watch": "SR 100 corridor, shared issues",
-   "verified": "2026-12-19"
+   "verified": "2026-12-31"
   },
   {
    "name": "FDOT District 5 road projects",
@@ -425,8 +425,9 @@
    "tier_label": "Official data and notices",
    "covers": "Public hearings on state road projects",
    "watch": "New hearings",
-   "verified": "2026-12-19",
-   "note": "This legacy feed still loads but showed only 2024 notices on 2026-12-06. Current District Five work-program hearings are posted at https://www.fdot.gov/topics/fdot-work-program/district-5-wp-public-hearings (verified 2026-12-06). URL kept because check.mjs blocks removing a URL. On 2026-12-19 the legacy feed returned HTTP 403 to an automated reader."
+   "verified": "2026-12-31",
+   "note": "This legacy feed still loads but showed only 2024 notices on 2026-12-06. Current District Five work-program hearings are posted at https://www.fdot.gov/topics/fdot-work-program/district-5-wp-public-hearings (verified 2026-12-06). URL kept because check.mjs blocks removing a URL. On 2026-12-19 the legacy feed returned HTTP 403 to an automated reader. On 2026-12-31 the legacy feed returned HTTP 404; use the fdot.gov District Five work-program hearings page above.",
+   "status": "check"
   },
   {
    "name": "River to Sea TPO (Volusia-Flagler transportation planning)",
@@ -437,7 +438,7 @@
    "tier_label": "Official record",
    "covers": "Regional transportation planning, project priorities and funding for Volusia County, Flagler Beach and Beverly Beach",
    "watch": "TPO Board agendas and minutes, project priority lists",
-   "verified": "2026-12-18",
+   "verified": "2026-12-31",
    "bot_access": "needs-permission",
    "note": "Homepage loads for plain requests but returned 403 to a browser-style automated fetch (checked 2026-12-18)."
   },
@@ -450,7 +451,7 @@
    "tier_label": "Official record",
    "covers": "Water permits, rules, flood projects",
    "watch": "Permits and rules affecting Flagler",
-   "verified": "2026-12-19",
+   "verified": "2026-12-31",
    "bot_access": "blocked",
    "note": "Site returned HTTP 403 to an automated reader on 2026-12-19 (bot protection); use search snippets or a browser."
   },
@@ -463,7 +464,7 @@
    "tier_label": "Official record",
    "covers": "Regional planning, emergency planning",
    "watch": "Regional plans",
-   "verified": "2026-12-19"
+   "verified": "2026-12-31"
   },
   {
    "name": "National Weather Service Jacksonville",
@@ -1305,7 +1306,7 @@
    "tier_label": "Official record",
    "covers": "State environmental regulator: wastewater and drinking water permits, consent orders, beach and land conservation",
    "watch": "News releases; consent orders and permits involving Flagler utilities (e.g., Palm Coast wastewater)",
-   "verified": "2026-12-18",
+   "verified": "2026-12-31",
    "note": "State Revolving Fund project releases are posted under floridadep.gov/wra/wra/news/ (checked 2026-12-18)."
   },
   {
