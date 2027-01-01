@@ -23,19 +23,23 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pc-2027-01-05-1800@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261231T105031Z
+DTSTAMP:20270101T105028Z
 DTSTART;TZID=America/New_York:20270105T180000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Business meeting
-LOCATION:City Hall
-DESCRIPTION:Listed on the city's 2027 City Council meetings page.\nLength 
- is approximate (about two hours) unless the official source says otherwis
- e.\nOfficial source: https://www.palmcoast.gov/agendas
+LOCATION:City Hall\, Jon Netts Community Wing\, 160 Lake Ave.\, Palm Coast
+DESCRIPTION:Agenda posted on the city's agenda site (agendas.palmcoastgov.
+ com): first reading of an ordinance amending the city code's Chapter 8 on
+  animals\; an interlocal agreement with Flagler County on dispatch (CAD) 
+ software maintenance\; consent items for mowing contracts and a manhole a
+ nd wet-well lining agreement. Streamed live on the city's YouTube channel
+ .\nLength is approximate (about two hours) unless the official source say
+ s otherwise.\nOfficial source: https://www.palmcoast.gov/agendas
 URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2027-01-12-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261231T105031Z
+DTSTAMP:20270101T105028Z
 DTSTART;TZID=America/New_York:20270112T090000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Workshop
@@ -48,7 +52,7 @@ URL:https://www.palmcoast.gov/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:pc-2027-01-19-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20261231T105031Z
+DTSTAMP:20270101T105028Z
 DTSTART;TZID=America/New_York:20270119T090000
 DURATION:PT2H
 SUMMARY:Palm Coast City Council — Business meeting

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "changes": [
   {
    "type": "new",
@@ -195,6 +195,28 @@
    "time": "9:00 a.m.",
    "url": "https://flaglercofl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4134,plainText=false)",
    "official_source": "https://flaglercofl.portal.civicclerk.com/"
+  },
+  {
+   "type": "agenda-posted",
+   "detected": "2027-01-01",
+   "body": "Bunnell City Commission",
+   "body_key": "bun",
+   "title": "Bunnell City Commission Amendment 3 workshop agenda, Jan. 7, 2027",
+   "date": "2027-01-07",
+   "time": "6:00 p.m.",
+   "url": "https://bunnellcity.granicus.com/AgendaViewer.php?view_id=1&event_id=201",
+   "official_source": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  },
+  {
+   "type": "agenda-posted",
+   "detected": "2027-01-01",
+   "body": "Palm Coast City Council",
+   "body_key": "pc",
+   "title": "Palm Coast City Council business meeting agenda, Jan. 5, 2027",
+   "date": "2027-01-05",
+   "time": "6:00 p.m.",
+   "url": "https://agendas.palmcoastgov.com/meetings/2027/1/123_A_City_Council_27-01-05.pdf",
+   "official_source": "https://www.palmcoast.gov/agendas"
   }
  ]
 }
