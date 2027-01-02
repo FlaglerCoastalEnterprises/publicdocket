@@ -1,16 +1,6 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "changes": [
-  {
-   "type": "new",
-   "detected": "2026-12-18",
-   "body": "Flagler Beach City Commission",
-   "body_key": "fb",
-   "title": "City Commission parking management workshop",
-   "date": "2027-01-28",
-   "time": "4:30 p.m.",
-   "official_source": "https://flaglerbeach-fl.municodemeetings.com/"
-  },
   {
    "type": "new",
    "detected": "2026-12-22",
@@ -217,6 +207,17 @@
    "time": "6:00 p.m.",
    "url": "https://agendas.palmcoastgov.com/meetings/2027/1/123_A_City_Council_27-01-05.pdf",
    "official_source": "https://www.palmcoast.gov/agendas"
+  },
+  {
+   "type": "agenda-posted",
+   "detected": "2027-01-02",
+   "body": "Flagler County Board of County Commissioners",
+   "body_key": "county",
+   "title": "Flagler County Commission regular meeting agenda, Jan. 11, 2027",
+   "date": "2027-01-11",
+   "time": "5:00 p.m.",
+   "url": "https://flaglercofl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4136,plainText=false)",
+   "official_source": "https://flaglercofl.portal.civicclerk.com/"
   }
  ]
 }

@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:county-2027-01-04-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20270101T105028Z
+DTSTAMP:20270102T104845Z
 DTSTART;TZID=America/New_York:20270104T090000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Commission retrea
@@ -41,21 +41,28 @@ URL:https://flaglercofl.portal.civicclerk.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:county-2027-01-11-1700@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20270101T105028Z
+DTSTAMP:20270102T104845Z
 DTSTART;TZID=America/New_York:20270111T170000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Regular meeting
 LOCATION:Board Chambers\, Government Services Bldg. 2\, 1769 E. Moody Blvd
  .\, Bunnell
-DESCRIPTION:Listed on the county's CivicClerk meeting calendar. The county
- 's first regular meeting of 2027.\nLength is approximate (about two hours
- ) unless the official source says otherwise.\nOfficial source: https://fl
- aglercofl.portal.civicclerk.com/
+DESCRIPTION:Agenda posted Jan. 1 on the county's CivicClerk meeting calend
+ ar. General business: action items from the Jan. 4 retreat\, a resolution
+  creating the Amendment 3 Citizens Committee\, the FY 2027-28 budget cale
+ ndar\, the future of the Espanola fire station parcel on County Road 13\,
+  the 2026 Affordable Housing Advisory Committee report\, and whether to h
+ ire a search firm for a permanent county administrator. Consent items inc
+ lude a contract to update the county's Land Development Code and a UCF In
+ stitute of Government strategic plan update. No public hearings. Streamed
+  live on the county's YouTube channel.\nLength is approximate (about two 
+ hours) unless the official source says otherwise.\nOfficial source: https
+ ://flaglercofl.portal.civicclerk.com/
 URL:https://flaglercofl.portal.civicclerk.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:county-2027-01-25-1500@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20270101T105028Z
+DTSTAMP:20270102T104845Z
 DTSTART;TZID=America/New_York:20270125T150000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Workshop
@@ -68,7 +75,7 @@ URL:https://flaglercofl.portal.civicclerk.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:county-2027-02-01-0900@publicdocket.coastalenterprises386.workers.dev
-DTSTAMP:20270101T105028Z
+DTSTAMP:20270102T104845Z
 DTSTART;TZID=America/New_York:20270201T090000
 DURATION:PT2H
 SUMMARY:Flagler County Board of County Commissioners — Regular meeting
