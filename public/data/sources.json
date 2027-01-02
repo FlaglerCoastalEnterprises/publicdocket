@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -475,7 +475,7 @@
    "tier_label": "Official data and notices",
    "covers": "Weather warnings for Flagler County",
    "watch": "Warnings, storm outlooks",
-   "verified": "2026-12-19"
+   "verified": "2027-01-01"
   },
   {
    "name": "News4JAX (WJXT)",
@@ -497,7 +497,7 @@
    "tier_label": "Established newsroom",
    "covers": "Jacksonville and Northeast Florida TV news",
    "watch": "Regional leads",
-   "verified": "2026-12-21",
+   "verified": "2027-01-01",
    "note": "Automated reader got only an outdated cached copy on 2026-12-07; check the live site by hand."
   },
   {
@@ -520,7 +520,7 @@
    "tier_label": "Established newsroom",
    "covers": "Public radio news for Northeast Florida",
    "watch": "Regional leads",
-   "verified": "2026-12-19"
+   "verified": "2027-01-01"
   },
   {
    "name": "The St. Augustine Record",
@@ -543,7 +543,7 @@
    "tier_label": "Established newsroom",
    "covers": "Public radio news for Central Florida",
    "watch": "Regional leads",
-   "verified": "2026-12-19"
+   "verified": "2027-01-01"
   },
   {
    "name": "WESH 2",
@@ -610,7 +610,7 @@
    "tier_label": "Official record",
    "covers": "City Council, mayor, budget",
    "watch": "Decisions with regional reach",
-   "verified": "2026-12-19",
+   "verified": "2027-01-01",
    "note": "coj.net now redirects to https://www.jacksonville.gov (checked 2026-12-07)."
   },
   {
@@ -634,7 +634,7 @@
    "tier_label": "Official record",
    "covers": "City Council and news",
    "watch": "Regional reach",
-   "verified": "2026-12-21"
+   "verified": "2027-01-01"
   },
   {
    "name": "Orlando Sentinel",
@@ -657,7 +657,7 @@
    "tier_label": "Official record",
    "covers": "City Council and news",
    "watch": "Statewide trends",
-   "verified": "2026-12-21"
+   "verified": "2027-01-01"
   },
   {
    "name": "Tampa Bay Times",
@@ -668,7 +668,7 @@
    "tier_label": "Established newsroom",
    "covers": "Florida daily with statewide coverage",
    "watch": "State government leads",
-   "verified": "2026-12-21"
+   "verified": "2027-01-01"
   },
   {
    "name": "WUSF Public Media",
@@ -679,7 +679,7 @@
    "tier_label": "Established newsroom",
    "covers": "Public radio news, statewide reporting",
    "watch": "State leads",
-   "verified": "2026-12-21"
+   "verified": "2027-01-01"
   },
   {
    "name": "Miami-Dade County",
@@ -750,7 +750,7 @@
    "tier_label": "Official record",
    "covers": "Bills, votes, Florida Statutes",
    "watch": "Bills affecting local governments",
-   "verified": "2026-12-21"
+   "verified": "2027-01-01"
   },
   {
    "name": "Florida House of Representatives",
@@ -1332,7 +1332,8 @@
    "tier_label": "Official record",
    "covers": "Public health notices, advisories, clinics and county health data",
    "watch": "Health advisories (water, mosquito-borne illness, beach water quality) and news at https://flagler.floridahealth.gov/news/",
-   "verified": "2026-12-19"
+   "verified": "2027-01-01",
+   "note": "Site returns HTTP 403 to automated fetches (checked 2027-01-01); newsroom pages still live in search results."
   },
   {
    "name": "East Flagler Mosquito Control District",
@@ -1431,7 +1432,7 @@
    "tier_label": "Official record",
    "covers": "Enrolled session laws by chapter number, including the General Appropriations Act and bills signed or vetoed",
    "watch": "New chapter laws and effective dates that change what Flagler local governments, schools or residents must do; local project lines in the budget",
-   "verified": "2026-12-19",
+   "verified": "2027-01-01",
    "bot_access": "open",
    "note": "Official chapter-law texts (e.g. Ch. 2026-169, electronic payments to local governments, effective Jan. 1, 2027). Loaded for an automated reader on 2026-12-19."
   },
